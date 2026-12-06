@@ -1,0 +1,236 @@
+# Fractional Kinetic Kernel
+
+Area `PaperLib.Analysis.FractionalKineticKernel` of DeepMind's PaperLib: 10 modules, 305 public theorems, 59 definitions.
+
+[← All areas](../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
+
+| Module | Public theorems | Title |
+|---|---:|---|
+| `AnisotropicSemigroup` | 55 | Anisotropic Fractional Kinetic Semigroup, Resolvent, and Product Bessel Kernels |
+| `BalakrishnanFactorization` | 25 | Balakrishnan `L¹` Factorization and Bessel-Damped Semigroup Domination |
+| `Basic` | 55 | The Fractional Kinetic Symbol, Heat Kernel, and $L^1$ Interpolation |
+| `FractionalDifferenceEstimates` | 10 | Mixed Fractional-Laplacian Interpolation and Translated Difference Estimates |
+| `FractionalDriftCommutation` | 15 | Fractional Drift Derivative Commutation and Sharpness Witnesses |
+| `FractionalDriftHolder` | 4 | Fractional Drift Schauder Estimates |
+| `HomogeneousHolder` | 57 | Homogeneous Anisotropic Hölder Calculus and Mixed-Derivative Interpolation |
+| `KernelEstimates` | 45 | Mixed Kinetic Derivatives, Hou--Zhang Majorant, Integrability, and Base Cases |
+| `RieszPotentialDrift` | 27 | Riesz Potential Gradient Identity and $L^{\infty}$ Fractional Drift Estimates |
+| `TranslatedEstimates` | 12 | Weighted, Fourier, Zero-Mean, and Translated $L^1$ Kernel Estimates |
+
+### Anisotropic Fractional Kinetic Semigroup, Resolvent, and Product Bessel Kernels
+
+`PaperLib.Analysis.FractionalKineticKernel.AnisotropicSemigroup` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FractionalKineticKernel/AnisotropicSemigroup.lean) · 55 public theorems · 6 definitions · 1,415 lines
+
+Flags: 3 formalization caveats
+
+For `d : ℕ` and `0 < α < 2` on `EuclideanSpace ℝ (Fin d)`, this module develops the anisotropic fractional kinetic operator `P = ((-Δ_x)^{1/(1+α)} - Δ_v)^{α/2}` with Fourier symbol `((2π ‖ξ‖)^{2/(1+α)} + (2π ‖η‖)²)^{α/2}` under standard Lean axioms:
+
+1. **Anisotropic symbol** (`anisoSymbol`): nonnegativity, parity, continuity, and kinetic scaling.
+2. **Product heat kernel** (`anisoHeatProductKernel`): tensor product of the `1/(1 + α)`-stable fractional heat kernel in `x` and the Euclidean heat kernel in `v`.
+3. **Subordinated semigroup kernel** (`anisoSemigroupKernel`): Bochner subordination against `fracSubordinatorMeasure (α / 2) t`, Fourier transform, convolution semigroup law, and anisotropic kinetic scaling.
+4. **Semigroup action** (`anisoSemigroupOp`): `L^∞` contractivity, semigroup composition, and kinetic rescaling invariance.
+5. **Unit-parameter resolvent and product Bessel kernels** (`anisoResolventKernel`, `besselProductKernel`): nonnegativity, parity, `L¹` integrability, unit integral, Fourier transforms, and the convolution semigroup law for `besselProductKernel`.
+
+**Main declarations**
+
+- `FractionalKineticKernel.anisoSymbol`, `FractionalKineticKernel.anisoSymbol_scaling`
+- `FractionalKineticKernel.anisoHeatProductKernel`, `FractionalKineticKernel.fourier_anisoHeatProductKernel`, `FractionalKineticKernel.anisoHeatProductKernel_convolution`
+- `FractionalKineticKernel.anisoSemigroupKernel`, `FractionalKineticKernel.fourier_anisoSemigroupKernel`, `FractionalKineticKernel.anisoSemigroupKernel_convolution`, `FractionalKineticKernel.anisoSemigroupKernel_scaling`
+- `FractionalKineticKernel.anisoSemigroupOp`, `FractionalKineticKernel.abs_anisoSemigroupOp_le`, `FractionalKineticKernel.anisoSemigroupOp_add`, `FractionalKineticKernel.anisoSemigroupOp_scaling`
+- `FractionalKineticKernel.anisoResolventKernel`, `FractionalKineticKernel.fourier_anisoResolventKernel`
+- `FractionalKineticKernel.besselProductKernel`, `FractionalKineticKernel.fourier_besselProductKernel`, `FractionalKineticKernel.besselProductKernel_convolution_besselProductKernel`
+
+**Literature-linked results**
+
+- *theorem, close match* — Proves positivity, unit mass, Fourier-transform identities, convolution semigroup laws, L-infinity contractivity, and anisotropic kinetic scaling for the subordinated kinetic semigroup, resolvent, and product Bessel kernels. (55 declarations; Bouchut 2002; Imbert & Silvestre 2021; Balakrishnan 1960)
+
+**Sources**: [Schilling, Song & Vondracek 2012](https://doi.org/10.1515/9783110269338), *Bernstein Functions*; [Grafakos 2014](https://doi.org/10.1007/978-1-4939-1194-3), *Classical Fourier Analysis*; [Bouchut 2002](https://doi.org/10.1016/s0021-7824(02)01264-3), *Hypoelliptic regularity in kinetic equations*; [Imbert & Silvestre 2021](https://doi.org/10.2140/apde.2021.14.171), *The Schauder estimate for kinetic integral equations*; [Balakrishnan 1960](https://doi.org/10.2140/pjm.1960.10.419), *Fractional powers of closed operators and the semigroups generated by them*
+
+
+### Balakrishnan `L¹` Factorization and Bessel-Damped Semigroup Domination
+
+`PaperLib.Analysis.FractionalKineticKernel.BalakrishnanFactorization` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FractionalKineticKernel/BalakrishnanFactorization.lean) · 25 public theorems · 4 definitions · 1,436 lines
+
+For `d : ℕ` and `0 < α < 2` on `EuclideanSpace ℝ (Fin d)`, this module establishes the Balakrishnan `L¹` factorization of `(1 + P)(1 - Δ_x)^{-2}(1 - Δ_v)^{-2}` and deduces `L^∞` domination of Bessel-damped initial data by time-weighted norms of the anisotropic kinetic semigroup `e^{-tP}` under standard Lean axioms:
+
+1. **`L¹` heat-perturbation bounds on product Bessel kernels** (`exists_integral_norm_anisoHeatProductKernel_convolution_besselProduct_sub_le`): `‖K_A(t) ⋆ B₄ - B₄‖_{L¹} ≤ C min(1, t)` for all `t > 0`.
+2. **Scalar Balakrishnan integral and `L¹` multiplier kernel** (`balakrishnanGammaConst`, `balakrishnanAnisoBesselKernel`): absolute `L¹` integrability of `M_P = B₄ + c(α/2) ∫₀^∞ t^{-1-α/2} (B₄ - K_A(t) ⋆ B₄) dt`, Fourier identity `𝓕 M_P = (1 + P) 𝓕 B₄`, and single-step factorization `M_P ⋆ R₁ =ᵐ B₄`.
+3. **Iterated convolutions, resolvent powers, and `L^∞` domination** (`iterConv`, `anisoResolventPowerKernel`, `besselProductKernel_four_mul_convolution_le`, `anisoSemigroupKernel_one_mem_l1_and_bessel_dom`): `M`-fold `L¹` factorization `M_P^{*M} ⋆ R₁^{*M} =ᵐ B_{4M}`, identification `R₁^{*M} =ᵐ R_M`, and pointwise bound `|(B_{4M} ⋆ f₀)(q)| ≤ ‖M_P‖₁^M (Γ(M - κ) / (M - 1)!) K`.
+
+**Main declarations**
+
+- `exists_integral_norm_anisoHeatProductKernel_convolution_besselProduct_sub_le`
+- `balakrishnanGammaConst`, `balakrishnanGammaConst_pos`, `balakrishnanGammaConst_mul_integral_eq_rpow`
+- `balakrishnanAnisoBesselKernel`, `integrable_balakrishnanAnisoBesselKernel`, `fourier_balakrishnanAnisoBesselKernel`, `balakrishnanAnisoBesselKernel_convolution_anisoResolventKernel`
+- `iterConv`, `iterConv_balakrishnanAnisoBesselKernel_convolution_anisoResolventKernel`, `anisoResolventPowerKernel`, `fourier_anisoResolventPowerKernel`, `iterConv_anisoResolventKernel_ae_eq`, `anisoResolventPowerKernel_convolution_le`, `besselProductKernel_four_mul_convolution_le`, `anisoSemigroupKernel_one_mem_l1_and_bessel_dom`
+
+**Literature-linked results**
+
+- *theorem, close match* — Establishes L1 heat-perturbation estimates on product Bessel kernels, Balakrishnan L1 factorization against the anisotropic resolvent, and pointwise domination of Bessel-damped data by time-weighted kinetic semigroup norms. (25 declarations; Balakrishnan 1960; Bouchut 2002; Imbert & Silvestre 2021)
+
+**Sources**: [Schilling, Song & Vondracek 2012](https://doi.org/10.1515/9783110269338), *Bernstein Functions*; [Bahouri, Chemin & Danchin 2011](https://doi.org/10.1007/978-3-642-16830-7), *Fourier Analysis and Nonlinear Partial Differential Equations*; [Balakrishnan 1960](https://doi.org/10.2140/pjm.1960.10.419), *Fractional powers of closed operators and the semigroups generated by them*; [Bouchut 2002](https://doi.org/10.1016/s0021-7824(02)01264-3), *Hypoelliptic regularity in kinetic equations*; [Imbert & Silvestre 2021](https://doi.org/10.2140/apde.2021.14.171), *The Schauder estimate for kinetic integral equations*
+
+
+### The Fractional Kinetic Symbol, Heat Kernel, and $L^1$ Interpolation
+
+`PaperLib.Analysis.FractionalKineticKernel.Basic` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FractionalKineticKernel/Basic.lean) · 55 public theorems · 9 definitions · 1,425 lines
+
+On a finite-dimensional real inner product space $V$ ($d = \dim_{\mathbb{R}} V$) with $\alpha > 0$, this module develops the kinetic Fourier symbol $\Phi_{t,\alpha}(\xi, \eta) = \int_0^t \|s \xi - \eta\|^{\alpha}\,ds$, the fractional kinetic heat kernel $H_{\alpha}(t, x, v)$, the classical $\alpha = 2$ Kolmogorov Gaussian closed-form evaluation under standard Lean axioms, and the singular-integral fractional Laplacian $\Lambda^{\gamma}$ ($\gamma \in (0, 1)$) with its $L^1$ Gagliardo--Nirenberg interpolation inequality on $W^{1,1}(V)$, $C^1(V)$, and slicewise on $V \times V$.
+
+**Main declarations**
+
+- `FractionalKineticKernel.kineticFourierSymbol`, `FractionalKineticKernel.kineticHeatSymbol`, `FractionalKineticKernel.kineticFourierSymbol_bounds`, `FractionalKineticKernel.integrable_one_add_norm_pow_mul_kineticHeatSymbol`.
+- `FractionalKineticKernel.kineticHeatKernel`, `FractionalKineticKernel.kineticHeatKernel_scaling`, `FractionalKineticKernel.contDiff_kineticHeatKernel`, `FractionalKineticKernel.iteratedFDeriv_kineticHeatKernel_eq`, `FractionalKineticKernel.exists_norm_iteratedFDeriv_kineticHeatKernel_le`, `FractionalKineticKernel.kineticHeatKernel_zero_pos`, `FractionalKineticKernel.abs_kineticHeatKernel_le_zero`.
+- `FractionalKineticKernel.kineticHeatKernel_two_eq`, `FractionalKineticKernel.integral_kineticHeatKernel_two`.
+- `FractionalKineticKernel.singularFracLaplacian`, `FractionalKineticKernel.integrable_and_norm_singularFracLaplacian_w1p_le`, `FractionalKineticKernel.integrable_and_norm_singularFracLaplacian_le`, `FractionalKineticKernel.norm_singularFracLaplacian_slice_fst_le`, `FractionalKineticKernel.norm_singularFracLaplacian_slice_snd_le`.
+
+**Literature-linked results**
+
+- *theorem, close match* — Proves coercivity, scaling, smoothness, and derivative bounds for the fractional kinetic heat kernel, the closed-form Kolmogorov Gaussian evaluation at alpha = 2, and single-variable and slicewise L1 Gagliardo-Nirenberg interpolation for the fractional Laplacian. (55 declarations; Hörmander 1967; Bouchut 2002; Di Nezza, Palatucci & Valdinoci 2011)
+
+**Sources**: [Hörmander 2003](https://doi.org/10.1007/978-3-642-61497-2), *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*; [Bahouri, Chemin & Danchin 2011](https://doi.org/10.1007/978-3-642-16830-7), *Fourier Analysis and Nonlinear Partial Differential Equations*; [Hörmander 1967](https://doi.org/10.1007/bf02392081), *Hypoelliptic second order differential equations*; [Bouchut 2002](https://doi.org/10.1016/s0021-7824(02)01264-3), *Hypoelliptic regularity in kinetic equations*; [Di Nezza, Palatucci & Valdinoci 2011](https://doi.org/10.1016/j.bulsci.2011.12.004), *Hitchhiker's guide to the fractional Sobolev spaces*
+
+
+### Mixed Fractional-Laplacian Interpolation and Translated Difference Estimates
+
+`PaperLib.Analysis.FractionalKineticKernel.FractionalDifferenceEstimates` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FractionalKineticKernel/FractionalDifferenceEstimates.lean) · 10 public theorems · 2 definitions · 1,474 lines
+
+Building on `PaperLib.Analysis.FractionalKineticKernel.TranslatedEstimates`, this module defines the mixed spatial-velocity singular fractional Laplacian `mixedFracLaplacian`, proves a two-dimensional $L^1$ Gagliardo--Nirenberg interpolation inequality for it, establishes spatial and velocity translated-difference $L^1$ bounds for mixed integer-plus-fractional derivatives of `kineticHeatKernel`, and proves asymptotic sharpness of the linear spatial increment exponent $\|a\|^{l_1}$ in the weighted spatial translated-difference estimate.
+
+**Main declarations**
+
+- `FractionalKineticKernel.mixedFracLaplacian`, `FractionalKineticKernel.mixedFracLaplacian_def`, `FractionalKineticKernel.mixedFracLaplacian_zero`, `FractionalKineticKernel.singularFracLaplacian_translate`.
+- `FractionalKineticKernel.integrable_and_norm_mixedFracLaplacian_le`.
+- `FractionalKineticKernel.exists_spatial_transDiff_fracLaplacian_kineticHeatKernel_le`, `FractionalKineticKernel.exists_velocity_transDiff_fracLaplacian_kineticHeatKernel_le`.
+- `FractionalKineticKernel.tendsto_weighted_spatial_transDiff_div_sublinear_atTop`, `FractionalKineticKernel.not_weighted_spatial_transDiff_sublinear_le`, `FractionalKineticKernel.tendsto_weighted_spatial_transDiff_two_div_sublinear_atTop`, `FractionalKineticKernel.not_weighted_spatial_transDiff_two_sublinear_le`.
+
+**Literature-linked results**
+
+- *theorem, close match* — Proves two-dimensional L1 Gagliardo-Nirenberg interpolation for the mixed fractional Laplacian, spatial and velocity translated-difference L1 bounds for fractional derivatives of the kinetic heat kernel, and asymptotic sharpness of the spatial increment exponent. (10 declarations; Bouchut 2002; Imbert & Silvestre 2021; Di Nezza, Palatucci & Valdinoci 2011)
+
+**Sources**: [Bahouri, Chemin & Danchin 2011](https://doi.org/10.1007/978-3-642-16830-7), *Fourier Analysis and Nonlinear Partial Differential Equations*; [Hörmander 2003](https://doi.org/10.1007/978-3-642-61497-2), *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*; [Bouchut 2002](https://doi.org/10.1016/s0021-7824(02)01264-3), *Hypoelliptic regularity in kinetic equations*; [Imbert & Silvestre 2021](https://doi.org/10.2140/apde.2021.14.171), *The Schauder estimate for kinetic integral equations*; [Di Nezza, Palatucci & Valdinoci 2011](https://doi.org/10.1016/j.bulsci.2011.12.004), *Hitchhiker's guide to the fractional Sobolev spaces*
+
+
+### Fractional Drift Derivative Commutation and Sharpness Witnesses
+
+`PaperLib.Analysis.FractionalKineticKernel.FractionalDriftCommutation` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FractionalKineticKernel/FractionalDriftCommutation.lean) · 15 public theorems · 1 definitions · 1,115 lines
+
+Building on `PaperLib.Analysis.FractionalKineticKernel.FractionalDriftHolder` and `PaperLib.Analysis.FractionalKineticKernel.KernelEstimates`, this module develops first-order and higher-order $C^{k, \mu}$ ($1 - \beta < \mu$) derivative commutation for the singular-integral fractional drift operators `singularFracDrift` and `singularFracDriftSnd`, mixed-partial lifting lemmas on product spaces $E \times E$, and concrete non-vanishing and endpoint sharpness witnesses under standard Lean axioms:
+
+1. **First-order Fréchet commutation**: `hasFDerivAt_singularFracDrift`, `fderiv_singularFracDrift_apply`, and `hasFDerivAt_singularFracDriftSnd_fst`.
+2. **Higher-order $C^{k,\mu}$ ($1 - \beta < \mu$) derivative commutation**: `iteratedFDeriv_singularFracDrift_of_holder`, `iteratedFDeriv_singularFracDrift_apply`, `iteratedFDeriv_singularFracDriftSnd_of_holder`, `iteratedPartialFDeriv_singularFracDriftSnd_of_holder`, and `mixedIteratedFDeriv_singularFracDriftSnd_of_holder`.
+3. **Mixed-partial lifting on $E \times E$**: `mixedIteratedFDeriv_eq_iteratedPartialFDeriv`, `eSupNorm_iteratedFDeriv_lt_top_of_mixed`, `eHomHolderSnd_iteratedFDeriv_lt_top_of_mixed`, `eSupNorm_iteratedFDeriv_lt_top_of_iteratedPartialFDeriv`, and `eHomHolderSnd_iteratedFDeriv_lt_top_of_iteratedPartialFDeriv`.
+4. **Concrete benchmark and endpoint sharpness witnesses**: `singularFracDrift_gaussian_ne_zero` and `not_integrable_fracDriftIntegrand_of_one_le`.
+
+**Public declarations** (extracted from source; the module docstring lists none)
+
+`hasFDerivAt_singularFracDrift`, `fderiv_singularFracDrift_apply`, `hasFDerivAt_singularFracDriftSnd_fst`, `iteratedFDeriv_singularFracDrift_of_holder`, `iteratedFDeriv_singularFracDrift_apply`, `iteratedFDeriv_singularFracDriftSnd_of_holder`, `iteratedPartialFDeriv_singularFracDriftSnd_of_holder`, `mixedIteratedFDeriv_eq_iteratedPartialFDeriv`, `mixedIteratedFDeriv_singularFracDriftSnd_of_holder`, `eSupNorm_iteratedFDeriv_lt_top_of_mixed`, `eHomHolderSnd_iteratedFDeriv_lt_top_of_mixed`, `eSupNorm_iteratedFDeriv_lt_top_of_iteratedPartialFDeriv`, `eHomHolderSnd_iteratedFDeriv_lt_top_of_iteratedPartialFDeriv`, `singularFracDrift_gaussian_ne_zero`, `not_integrable_fracDriftIntegrand_of_one_le`
+
+**Literature-linked results**
+
+- *theorem, close match* — Establishes first-order and higher-order Holder derivative commutation for singular fractional drift operators, mixed-partial lifting estimates on product spaces, and Gaussian non-vanishing and endpoint non-integrability witnesses. (15 declarations; Imbert & Silvestre 2021; Barrios Barrera, Figalli & Valdinoci 2014; Bouchut 2002)
+
+**Sources**: [Hörmander 2003](https://doi.org/10.1007/978-3-642-61497-2), *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*; [Gilbarg & Trudinger 2001](https://doi.org/10.1007/978-3-642-61798-0), *Elliptic Partial Differential Equations of Second Order*; [Imbert & Silvestre 2021](https://doi.org/10.2140/apde.2021.14.171), *The Schauder estimate for kinetic integral equations*; [Barrios Barrera, Figalli & Valdinoci 2014](https://doi.org/10.2422/2036-2145.201202_007), *Bootstrap regularity for integro-differential operators and its application to nonlocal minimal surfaces*; [Bouchut 2002](https://doi.org/10.1016/s0021-7824(02)01264-3), *Hypoelliptic regularity in kinetic equations*
+
+
+### Fractional Drift Schauder Estimates
+
+`PaperLib.Analysis.FractionalKineticKernel.FractionalDriftHolder` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FractionalKineticKernel/FractionalDriftHolder.lean) · 4 public theorems · 2 definitions · 841 lines
+
+Building on `PaperLib.Analysis.FractionalKineticKernel.RieszPotentialDrift` and `PaperLib.Analysis.FractionalKineticKernel.HomogeneousHolder`, this module establishes anisotropic homogeneous Hölder Schauder estimates for the singular-integral fractional drift operator $\nabla \Lambda^{-\beta}$ ($\beta \in (0, 1)$, order $1 - \beta \in (0, 1)$) under standard Lean axioms:
+
+1. **Spatial $x$-Hölder bound on $X \times V$**: `eHomHolderFst_singularFracDriftSnd_le`, bounding $[\nabla_v \Lambda_v^{-\beta} f]_{\dot{C}_x^{(\gamma + \beta - 1)/(1 + \alpha)}}$ by $[f]_{\dot{C}_v^{\gamma}} + [f]_{\dot{C}_x^{\gamma / (1 + \alpha)}}$ via annulus splitting at scale $R = \|b\|^{1/(1+\alpha)}$.
+2. **Velocity $v$-Hölder Schauder estimate**: `fracDriftHolderConst`, `fracDriftHolderConst_nonneg`, `eHomHolderSeminorm_singularFracDrift_le`, and slicewise `eHomHolderSnd_singularFracDriftSnd_le`, proving $[\nabla \Lambda^{-\beta} u]_{\dot{C}^{\theta}} \le C_{\mathrm{vH}}(d, \beta, \theta) [u]_{\dot{C}^{1 - \beta + \theta}}$ for $1 - \beta + \theta < 1$ via annulus decomposition, odd-kernel cancellation, and kernel mean-value estimates.
+
+**Public declarations** (extracted from source; the module docstring lists none)
+
+`eHomHolderFst_singularFracDriftSnd_le`, `fracDriftHolderConst`, `fracDriftHolderConst_nonneg`, `eHomHolderSeminorm_singularFracDrift_le`, `eHomHolderSnd_singularFracDriftSnd_le`
+
+**Literature-linked results**
+
+- *theorem, close match* — Proves spatial and velocity homogeneous anisotropic Holder Schauder estimates for the fractional drift operator via dyadic annulus splitting and odd-kernel cancellation. (4 declarations; Imbert & Silvestre 2021; Barrios Barrera, Figalli & Valdinoci 2014; Ros-Oton & Serra 2013)
+
+**Sources**: [Gilbarg & Trudinger 2001](https://doi.org/10.1007/978-3-642-61798-0), *Elliptic Partial Differential Equations of Second Order*; [Bahouri, Chemin & Danchin 2011](https://doi.org/10.1007/978-3-642-16830-7), *Fourier Analysis and Nonlinear Partial Differential Equations*; [Imbert & Silvestre 2021](https://doi.org/10.2140/apde.2021.14.171), *The Schauder estimate for kinetic integral equations*; [Barrios Barrera, Figalli & Valdinoci 2014](https://doi.org/10.2422/2036-2145.201202_007), *Bootstrap regularity for integro-differential operators and its application to nonlocal minimal surfaces*; [Ros-Oton & Serra 2013](https://doi.org/10.1016/j.matpur.2013.06.003), *The Dirichlet problem for the fractional Laplacian: Regularity up to the boundary*
+
+
+### Homogeneous Anisotropic Hölder Calculus and Mixed-Derivative Interpolation
+
+`PaperLib.Analysis.FractionalKineticKernel.HomogeneousHolder` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FractionalKineticKernel/HomogeneousHolder.lean) · 57 public theorems · 17 definitions · 621 lines
+
+This module develops homogeneous anisotropic Hölder seminorms on product spaces $X \times V$ and quantitative interpolation inequalities for functions and mixed partial Fréchet derivatives:
+
+1. **Directional translation differences and homogeneous anisotropic Hölder seminorms**: extended-nonnegative (`ℝ≥0∞`) and real-valued supremum norms and homogeneous Hölder seminorms along single variables and phase-space slices (`eSupNorm`, `eHomHolderSeminorm`, `eHomHolderFst`, `eHomHolderSnd`, `eAnisoHomHolder`, `supNorm`, `homHolderSeminorm`, `homHolderFst`, `homHolderSnd`, `anisoHomHolder`, `MemAnisoHomHolder`, `HasAnisoHomHolderBound`), exact equivalence with `HolderWith`, and continuity from finite seminorms.
+2. **Bilinear Leibniz rules and log-convexity interpolation**: multiplicative product bounds in single-variable and slicewise homogeneous Hölder seminorms and interpolation between $L^{\infty}$ (`0`) and $\dot{C}^{\mu_1}$ seminorms.
+3. **Mixed partial Fréchet derivatives and higher-order derivative interpolation**: Landau--Kolmogorov--Hölder interpolation bounds for `iteratedFDeriv` and `iteratedPartialFDeriv` on $X \times V$ via the recursive constants `derivInterpConst`.
+
+**Public declarations** (extracted from source; the module docstring lists none)
+
+`transDiff`, `transDiff_def`, `transDiff_apply`, `transDiff_zero`, `transDiffFst`, `transDiffFst_def`, `transDiffFst_apply`, `transDiffSnd`, `transDiffSnd_def`, `transDiffSnd_apply`, `eSupNorm`, `eSupNorm_def`, `enorm_le_eSupNorm`, `eSupNorm_le_iff`, `eSupNorm_zero`, `eSupNorm_const`, `eSupNorm_transDiff_le`, `supNorm`, `supNorm_def`, `supNorm_nonneg`, `norm_le_supNorm`, `eSupNorm_le_ofReal_iff`, `eHomHolderSeminorm`, `eHomHolderSeminorm_def`, `eHomHolderSeminorm_le_iff`, `enorm_transDiff_le_eHomHolderSeminorm_mul`, `holderWith_iff_eHomHolderSeminorm_le`, `eHomHolderSeminorm_zero`, `eHomHolderSeminorm_const`, `homHolderSeminorm`, `homHolderSeminorm_def`, `homHolderSeminorm_nonneg`, `eHomHolderSeminorm_le_ofReal_iff`, `norm_transDiff_le_homHolderSeminorm_mul`, `norm_transDiff_le_homHolderSeminorm_mul_of_pos`, `continuous_of_eHomHolderSeminorm_lt_top`, `eHomHolderFst`, `eHomHolderFst_def`, `eHomHolderFst_le_iff`, `eHomHolderSnd` …
+
+**Literature-linked results**
+
+- *theorem, close match* — Establishes HolderWith equivalence, bilinear Leibniz product inequalities, log-convexity Holder interpolation, and inductive Landau-Kolmogorov-Holder bounds for iterated and mixed partial Frechet derivatives on product spaces. (57 declarations; Imbert & Silvestre 2021; Bouchut 2002; Barrios Barrera, Figalli & Valdinoci 2014)
+
+**Sources**: [Bahouri, Chemin & Danchin 2011](https://doi.org/10.1007/978-3-642-16830-7), *Fourier Analysis and Nonlinear Partial Differential Equations*; [Gilbarg & Trudinger 2001](https://doi.org/10.1007/978-3-642-61798-0), *Elliptic Partial Differential Equations of Second Order*; [Imbert & Silvestre 2021](https://doi.org/10.2140/apde.2021.14.171), *The Schauder estimate for kinetic integral equations*; [Bouchut 2002](https://doi.org/10.1016/s0021-7824(02)01264-3), *Hypoelliptic regularity in kinetic equations*; [Barrios Barrera, Figalli & Valdinoci 2014](https://doi.org/10.2422/2036-2145.201202_007), *Bootstrap regularity for integro-differential operators and its application to nonlocal minimal surfaces*
+
+
+### Mixed Kinetic Derivatives, Hou--Zhang Majorant, Integrability, and Base Cases
+
+`PaperLib.Analysis.FractionalKineticKernel.KernelEstimates` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FractionalKineticKernel/KernelEstimates.lean) · 45 public theorems · 10 definitions · 1,333 lines
+
+On Euclidean phase space $\mathbb{R}^d \times \mathbb{R}^d$ ($d \ge 1$), this module develops the mixed spatial-velocity iterated Fr\'echet calculus $D_x^m D_v^n$, the anisotropic Hou--Zhang pointwise derivative majorant and canonical hypothesis (`HouZhangKernelEstimateHypothesis`), unconditional tube integrability and sharpness of the weighted majorant (`integrable_weighted_houZhangMajorant` for $l_1 + l_2 < \alpha$ and `not_integrable_houZhangMajorant_of_le` for $l_1 + l_2 \ge \alpha$), and the unconditional $\alpha = 2$ Kolmogorov Gaussian verification (`houZhangKernelEstimateHypothesis_two`) under standard Lean axioms.
+
+**Main declarations**
+
+- `FractionalKineticKernel.mixedIteratedFDeriv`, `FractionalKineticKernel.norm_mixedIteratedFDeriv_le_iteratedFDeriv`, `FractionalKineticKernel.norm_iteratedFDeriv_le_sum_mixedIteratedFDeriv`, `FractionalKineticKernel.mixedIteratedFDeriv_kineticHeatKernel_scaling`.
+- `FractionalKineticKernel.japaneseBracketProd`, `FractionalKineticKernel.kineticSegmentDist`, `FractionalKineticKernel.houZhangMajorant`, `FractionalKineticKernel.HouZhangKernelEstimateHypothesis`.
+- `FractionalKineticKernel.integrable_weighted_houZhangMajorant`, `FractionalKineticKernel.integrable_houZhangMajorant`, `FractionalKineticKernel.not_integrable_houZhangMajorant_of_le`.
+- `FractionalKineticKernel.houZhangKernelEstimateHypothesis_two`.
+
+**Literature-linked results**
+
+- *theorem, close match* — Establishes mixed-derivative norm equivalences and kinetic scaling, weighted L1 tube integrability and exponent sharpness of the anisotropic majorant, and unconditional verification of the pointwise kernel estimate for the Kolmogorov Gaussian case. (45 declarations; Hörmander 1967; Imbert & Silvestre 2021; Bouchut 2002)
+
+**Sources**: [Hörmander 2003](https://doi.org/10.1007/978-3-642-61497-2), *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*; [Bahouri, Chemin & Danchin 2011](https://doi.org/10.1007/978-3-642-16830-7), *Fourier Analysis and Nonlinear Partial Differential Equations*; [Hörmander 1967](https://doi.org/10.1007/bf02392081), *Hypoelliptic second order differential equations*; [Imbert & Silvestre 2021](https://doi.org/10.2140/apde.2021.14.171), *The Schauder estimate for kinetic integral equations*; [Bouchut 2002](https://doi.org/10.1016/s0021-7824(02)01264-3), *Hypoelliptic regularity in kinetic equations*
+
+
+### Riesz Potential Gradient Identity and $L^{\infty}$ Fractional Drift Estimates
+
+`PaperLib.Analysis.FractionalKineticKernel.RieszPotentialDrift` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FractionalKineticKernel/RieszPotentialDrift.lean) · 27 public theorems · 7 definitions · 852 lines
+
+This module defines the Euclidean Riesz potential $\Lambda^{-\beta}$, the directional and full singular-integral fractional drift operators $\nabla \Lambda^{-\beta}$ ($\beta \in (0, 1)$, order $1 - \beta \in (0, 1)$) on finite-dimensional real inner product spaces $V$ and product phase spaces $X \times V$, and establishes their $C_c^1(V)$ integration-by-parts gradient identity together with $L^{\infty}$ interpolation estimates:
+
+1. **Normalization constants and operators**: `rieszPotentialConst`, `fracDriftConst`, `fracDriftIntegrand`, `rieszPotentialReal`, `directionalFracDrift`, `singularFracDrift`, and `singularFracDriftSnd`, together with scaling, translation, and inner-product duality lemmas (`inner_singularFracDrift_eq_directionalFracDrift`).
+2. **Annulus tail integrability and $L^{\infty}$ interpolation bounds**: `integrable_and_norm_fracDriftIntegrand_le`, symmetric homogeneous Hölder interpolation `norm_singularFracDrift_le_symm_holder`, and $L^{\infty}$--$\dot{C}^{\gamma}$ interpolation `norm_singularFracDrift_le_supNorm_holder`.
+3. **Integration by parts on $C_c^1(V)$**: `hasGradientAt_rieszPotentialReal` and `gradient_rieszPotentialReal_eq_singularFracDrift`, identifying $\nabla (\Lambda^{-\beta} u) = \mathrm{singularFracDrift}(\beta, u)$ via orthonormal coordinate slicing and improper one-dimensional integration by parts.
+
+**Public declarations** (extracted from source; the module docstring lists none)
+
+`rieszPotentialConst`, `rieszPotentialConst_def`, `rieszPotentialConst_pos`, `fracDriftConst`, `fracDriftConst_def`, `fracDriftConst_eq_mul_rieszPotentialConst`, `fracDriftConst_eq_gamma_succ`, `fracDriftConst_pos`, `fracDriftIntegrand`, `fracDriftIntegrand_def`, `rieszPotentialReal`, `rieszPotentialReal_def`, `rieszPotentialReal_apply`, `directionalFracDrift`, `directionalFracDrift_def`, `directionalFracDrift_apply`, `singularFracDrift`, `singularFracDrift_def`, `singularFracDrift_apply`, `singularFracDrift_const`, `singularFracDrift_zero`, `singularFracDrift_smul`, `singularFracDrift_translate`, `singularFracDriftSnd`, `singularFracDriftSnd_def`, `singularFracDriftSnd_apply`, `inner_singularFracDrift_eq_directionalFracDrift`, `integrableOn_norm_rpow_compl_ball`, `integral_norm_rpow_compl_ball`, `integrable_and_norm_fracDriftIntegrand_le`, `norm_singularFracDrift_le_symm_holder`, `norm_singularFracDrift_le_supNorm_holder`, `hasGradientAt_rieszPotentialReal`, `gradient_rieszPotentialReal_eq_singularFracDrift`
+
+**Literature-linked results**
+
+- *theorem, close match* — Proves annulus integrability, symmetric and L-infinity-Holder interpolation bounds for the singular fractional drift operator, and the C1 compact-support integration-by-parts identity equating the gradient of the Riesz potential with the fractional drift. (27 declarations; Imbert & Silvestre 2021; Barrios Barrera, Figalli & Valdinoci 2014; Di Nezza, Palatucci & Valdinoci 2011)
+
+**Sources**: [Grafakos 2014](https://doi.org/10.1007/978-1-4939-1194-3), *Classical Fourier Analysis*; [Hörmander 2003](https://doi.org/10.1007/978-3-642-61497-2), *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*; [Imbert & Silvestre 2021](https://doi.org/10.2140/apde.2021.14.171), *The Schauder estimate for kinetic integral equations*; [Di Nezza, Palatucci & Valdinoci 2011](https://doi.org/10.1016/j.bulsci.2011.12.004), *Hitchhiker's guide to the fractional Sobolev spaces*; [Barrios Barrera, Figalli & Valdinoci 2014](https://doi.org/10.2422/2036-2145.201202_007), *Bootstrap regularity for integro-differential operators and its application to nonlocal minimal surfaces*
+
+
+### Weighted, Fourier, Zero-Mean, and Translated $L^1$ Kernel Estimates
+
+`PaperLib.Analysis.FractionalKineticKernel.TranslatedEstimates` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FractionalKineticKernel/TranslatedEstimates.lean) · 12 public theorems · 1 definitions · 1,173 lines
+
+Building on `PaperLib.Analysis.FractionalKineticKernel.KernelEstimates`, this module establishes weighted $L^1$ moment--derivative bounds, the Fourier transform, unit mass, zero-mean derivative identities, and spatial and velocity translated-difference weighted $L^1$ bounds for the fractional kinetic heat kernel $H_{\alpha}(t, x, v)$ under standard Lean axioms.
+
+**Main declarations**
+
+- `FractionalKineticKernel.exists_weighted_l1_mixedIteratedFDeriv_kineticHeatKernel_le`, `FractionalKineticKernel.integrable_weighted_mixedIteratedFDeriv_kineticHeatKernel`, `FractionalKineticKernel.integrable_mixedIteratedFDeriv_kineticHeatKernel`, `FractionalKineticKernel.integrable_iteratedFDeriv_kineticHeatKernel`, `FractionalKineticKernel.integrable_kineticHeatKernel`.
+- `FractionalKineticKernel.fourier_kineticHeatKernel`, `FractionalKineticKernel.integral_kineticHeatKernel`, `FractionalKineticKernel.integral_mixedIteratedFDeriv_kineticHeatKernel_eq_zero`, `FractionalKineticKernel.integral_fderiv_snd_kineticHeatKernel_eq_zero`, `FractionalKineticKernel.integral_fderiv_fst_kineticHeatKernel_eq_zero`.
+- `FractionalKineticKernel.exists_weighted_spatial_transDiff_kineticHeatKernel_le`, `FractionalKineticKernel.exists_weighted_velocity_transDiff_kineticHeatKernel_le`.
+
+**Literature-linked results**
+
+- *theorem, close match* — Establishes weighted L1 moment-derivative bounds, Fourier-transform recovery, unit mass, vanishing integrals of nonzero mixed derivatives, and spatial and velocity translated-difference weighted L1 bounds for the fractional kinetic heat kernel. (12 declarations; Hörmander 1967; Bouchut 2002; Imbert & Silvestre 2021)
+
+**Sources**: [Hörmander 2003](https://doi.org/10.1007/978-3-642-61497-2), *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*; [Grafakos 2014](https://doi.org/10.1007/978-1-4939-1194-3), *Classical Fourier Analysis*; [Hörmander 1967](https://doi.org/10.1007/bf02392081), *Hypoelliptic second order differential equations*; [Bouchut 2002](https://doi.org/10.1016/s0021-7824(02)01264-3), *Hypoelliptic regularity in kinetic equations*; [Imbert & Silvestre 2021](https://doi.org/10.2140/apde.2021.14.171), *The Schauder estimate for kinetic integral equations*
+
+
