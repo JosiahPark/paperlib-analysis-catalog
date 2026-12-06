@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 import sys
 tpl, meta, out = sys.argv[1:4]
 t = open(tpl, encoding='utf-8').read()

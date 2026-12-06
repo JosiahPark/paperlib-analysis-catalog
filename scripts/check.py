@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Check this repository against itself and against a checkout of google-deepmind/formal-papers.
 
 Usage: python3 scripts/check.py /path/to/formal-papers

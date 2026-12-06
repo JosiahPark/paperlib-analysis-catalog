@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Extract module-level metadata from PaperLib/Analysis (read-only over the cloned repo).
 
 Usage: python3 -I extract.py <repo_root> <out_jsonl>

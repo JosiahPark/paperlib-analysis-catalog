@@ -1,20 +1,13 @@
 PaperLib Analysis Catalog
 
-This repository is an unofficial index of the PaperLib/Analysis directory of
-https://github.com/google-deepmind/formal-papers, taken at commit
-91adefe6461210c45db016e24d90cbff62062886 (2026-12-05).
+Scripts and original documentation: MIT License (LICENSE).
 
-It contains material derived from that repository, which is copyright 2026
-Google LLC and the PaperLib contributors and licensed under the Apache License,
-Version 2.0 (see LICENSE). The derived material is: module titles, module
-descriptions and declaration lists taken from Lean module docstrings; Lean
-declaration names and the theorem titles given in declaration docstrings; and
-notes, caveats and bibliographic records taken from the annotations/PaperLib
-sidecar files.
+Catalog content (results/, RESULTS.md, MEGATHEOREMS.md, data/, docs/data/, the
+table of results in README.md and the metadata embedded in docs/index.html) is
+derived from https://github.com/google-deepmind/formal-papers at commit
+91adefe6461210c45db016e24d90cbff62062886, copyright 2026 Google LLC and the
+PaperLib contributors, under the Apache License, Version 2.0 (LICENSE-APACHE).
+It was extracted by script, excerpted and reformatted. No Lean source files are
+redistributed.
 
-Changes made: the material was extracted by script, excerpted, truncated in
-places, reformatted as Markdown, CSV and JSON, and combined with counts computed
-by scanning the Lean source text. No Lean source files are redistributed here.
-
-This project is not affiliated with, endorsed by, or supported by Google or
-Google DeepMind.
+Not affiliated with or endorsed by Google or Google DeepMind.

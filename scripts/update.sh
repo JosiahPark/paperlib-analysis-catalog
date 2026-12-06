@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
 # Rebuild the catalog, the list of results and the data against a checkout of
 # google-deepmind/formal-papers (for example a newer commit than the one indexed here).
 #

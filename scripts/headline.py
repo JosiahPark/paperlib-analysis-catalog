@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Pick headline results per area from the library's own named theorems.
 
 A "named theorem" is a public `theorem`/`lemma` whose docstring opens with a bold title, for example

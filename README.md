@@ -13,7 +13,8 @@ This is an unofficial index. It describes the upstream repository as of commit
 [Megatheorems](MEGATHEOREMS.md) ·
 [Instructions](INSTRUCTIONS.md) ·
 [What is here](#what-is-here) ·
-[Data files](#data-files)
+[Data files](#data-files) ·
+[License](#license)
 
 <!-- stats:start -->
 | | |
@@ -506,10 +507,11 @@ the list shows up to 40 public declaration names read from the source instead. T
 areas are PaperLib's directory names with spaces added, apart from 14 that are spelled out by hand
 (for example `CStarAlgebra` as "C*-Algebra").
 
-## License and attribution
+## License
 
-The titles, descriptions, declaration names, notes and bibliographic records are derived from
-[google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers), copyright 2026
-Google LLC and the PaperLib contributors, licensed under the Apache License 2.0. This repository is
-distributed under the same license; see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE) for the list of
-changes. It is not affiliated with or endorsed by Google or Google DeepMind.
+- **Scripts and original documentation:** [MIT](LICENSE).
+- **Catalog content derived from PaperLib** (the lists, the data files, the table of results and the
+  search page's data): [Apache 2.0](LICENSE-APACHE), copyright 2026 Google LLC and the PaperLib
+  contributors. [`NOTICE`](NOTICE) says what was derived and how.
+
+Not affiliated with or endorsed by Google or Google DeepMind.

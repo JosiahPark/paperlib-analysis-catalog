@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Build the catalog datasets from raw/modules.jsonl.
 
 Usage: python3 -I build.py <raw_jsonl> <out_dir> <commit_sha> <commit_date>
