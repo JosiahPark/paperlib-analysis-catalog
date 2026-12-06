@@ -1,6 +1,6 @@
 # Real
 
-Area `PaperLib.Analysis.Real` of DeepMind's PaperLib: 35 modules, 1,580 public theorems, 135 definitions.
+Area `PaperLib.Analysis.Real` of DeepMind's PaperLib: 35 modules, 1,579 public theorems, 135 definitions.
 
 [← All areas](../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -35,7 +35,7 @@ Area `PaperLib.Analysis.Real` of DeepMind's PaperLib: 35 modules, 1,580 public t
 | `RadixExpansion` | 68 | Radix Expansions, Bernoulli Shifts, and the Euler–Lagrange Periodicity Theorem |
 | `Radon` | 35 | Radon's Inequality, Titu's Lemma, and the Weighted AM–HM Inequality |
 | `StolarskyMean` | 39 | The Stolarsky Mean, Ratio-Integral Monotonicity, and Sharp Mean Comparisons |
-| `StratifiedMinimax` | 12 | Stratified Function Families and Minimax Approximation |
+| `StratifiedMinimax` | 11 | Stratified Function Families and Minimax Approximation |
 | `SubsumDensity` | 31 | Subsum Density, Limit Comparison, and Odd Prime Reciprocals |
 | `SymmetricCubicExtremum` | 25 | Symmetric Cubic Extrema for Fixed Sum and Product (Barbara 2005) |
 | `ThresholdDecay` | 11 | Continuous-Threshold Nonlinear Decay and Optimal Power Balancing |
@@ -608,7 +608,7 @@ This module develops the real-analytic theory of the **Stolarsky power-differenc
 
 ### Stratified Function Families and Minimax Approximation
 
-`PaperLib.Analysis.Real.StratifiedMinimax` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Real/StratifiedMinimax.lean) · 12 public theorems · 3 definitions · 875 lines
+`PaperLib.Analysis.Real.StratifiedMinimax` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Real/StratifiedMinimax.lean) · 11 public theorems · 3 definitions · 875 lines
 
 This module develops the real-analysis theory of increasingly and decreasingly stratified families of functions `φ : ℝ → ℝ → ℝ` on parameter sets `P` and spatial domains `S`, together with the repaired Malešević–Mihailović (2021) minimax existence, uniqueness, and optimality theorems.
 

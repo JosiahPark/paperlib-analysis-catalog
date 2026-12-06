@@ -159,7 +159,7 @@ This module establishes the WOT-intertwining adjoint-of-sum theorem together wit
 
 - *theorem, close match* — Establishes general adjoint inclusion and proves exact adjoint-of-sum closure formulas under WOT intertwining and commuting resolvents for m-accretive operators. (11 declarations; Kato 1995)
 
-**Sources**: Weidmann 1980, *Linear operators in Hilbert spaces*; [Kato 1995](https://doi.org/10.1007/978-3-642-66282-9), *Perturbation Theory for Linear Operators*
+**Sources**: [Weidmann 1980](https://doi.org/10.1007/978-1-4612-6027-1), *Linear Operators in Hilbert Spaces*; [Kato 1995](https://doi.org/10.1007/978-3-642-66282-9), *Perturbation Theory for Linear Operators*
 
 
 ### M-Accretive Unbounded Operators on Real Hilbert Spaces
@@ -211,7 +211,7 @@ This module develops commutation between bounded self-adjoint operators `M : H �
 
 - *theorem, close match* — Transfers commutation of bounded self-adjoint operators with m-accretive unbounded operators through resolvents, continuous functional calculus, and inverse square roots. (7 declarations; Kato 1995)
 
-**Sources**: Weidmann 1980, *Linear operators in Hilbert spaces*; [Kato 1995](https://doi.org/10.1007/978-3-642-66282-9), *Perturbation Theory for Linear Operators*
+**Sources**: [Weidmann 1980](https://doi.org/10.1007/978-1-4612-6027-1), *Linear Operators in Hilbert Spaces*; [Kato 1995](https://doi.org/10.1007/978-3-642-66282-9), *Perturbation Theory for Linear Operators*
 
 
 ### Linear Relations and Adjoints of Bounded-Factor Compositions
@@ -247,7 +247,7 @@ This module develops linear-relation composition on `Submodule 𝕜 (E × F)` an
 
 - *theorem, close match* — Proves linear-relation graph composition and exact adjoint identities for bounded-factor compositions of closed unbounded operators. (23 declarations; Arens 1961)
 
-**Sources**: Weidmann 1980, *Linear operators in Hilbert spaces*; [Arens 1961](https://doi.org/10.2140/pjm.1961.11.9), *Operational calculus of linear relations*
+**Sources**: [Weidmann 1980](https://doi.org/10.1007/978-1-4612-6027-1), *Linear Operators in Hilbert Spaces*; [Arens 1961](https://doi.org/10.2140/pjm.1961.11.9), *Operational calculus of linear relations*
 
 
 ### Anisotropic Weighted Laplacians on $L^2(\mathbb{R}^d)$

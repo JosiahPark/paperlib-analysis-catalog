@@ -1,6 +1,6 @@
 # Orthogonal Polynomials — MultipleOrthogonal – UnitCircleKernel
 
-Area `PaperLib.Analysis.OrthogonalPolynomials` of DeepMind's PaperLib: 343 modules, 12,163 public theorems, 1,660 definitions. This file is part 4 of 5 (80 modules).
+Area `PaperLib.Analysis.OrthogonalPolynomials` of DeepMind's PaperLib: 343 modules, 12,118 public theorems, 1,660 definitions. This file is part 4 of 5 (80 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -46,7 +46,7 @@ Area `PaperLib.Analysis.OrthogonalPolynomials` of DeepMind's PaperLib: 343 modul
 | `QRacah` | 34 | $q$-Racah and $q$-Hahn Orthogonal Polynomials |
 | `RadialZernike` | 42 | 3D Radial Zernike Polynomials, Weighted `L²_{r²}((0, 1))` Hilbert Basis, and Monomial Expansions |
 | `ReciprocalFactorial` | 83 | Shifted Reciprocal-Factorial Moment Functionals and Exponential-Step Orthogonal Polynomials |
-| `RenormalizedHermite` | 35 | Orthonormal Physicists' Hermite Polynomials, Gauss–Hermite Inversion, and Differentiation Kernel |
+| `RenormalizedHermite` | 19 | Orthonormal Physicists' Hermite Polynomials, Gauss–Hermite Inversion, and Differentiation Kernel |
 | `RodriguesHankel` | 25 | Hankel Determinantal Polynomials, Rodrigues Formulas, and Bochner Rigidity |
 | `Romanovski` | 48 | Romanovski (Pseudo-Jacobi) Polynomials |
 | `SemiClassical/ChristoffelRepulsion` | 32 | Christoffel--Darboux Repulsion, Graded-Lex Prefixes, and Multivariate OP Kernels |
@@ -924,7 +924,7 @@ This module develops the algebraic theory of shifted reciprocal-factorial moment
 
 ### Orthonormal Physicists' Hermite Polynomials, Gauss–Hermite Inversion, and Differentiation Kernel
 
-`PaperLib.Analysis.OrthogonalPolynomials.RenormalizedHermite` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/OrthogonalPolynomials/RenormalizedHermite.lean) · 35 public theorems · 5 definitions · 653 lines
+`PaperLib.Analysis.OrthogonalPolynomials.RenormalizedHermite` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/OrthogonalPolynomials/RenormalizedHermite.lean) · 19 public theorems · 5 definitions · 653 lines
 
 Develops the orthonormalized (renormalized) physicists' Hermite polynomials `\tilde{H}_n = (2^n n! \sqrt{\pi})^{-1/2} H_n` in `ℝ[X]`, their normalized three-term recurrence and lowering derivative formulas, continuous `L²(ℝ, e^{-x^2} dx)` and discrete Gauss–Hermite orthonormality, exact finite Hermite expansion and nodal-to-modal inversion, and the Gauss–Hermite spectral differentiation kernel `C_j(v)` recovering derivatives of polynomials of degree `≤ N` from nodal values at the `N + 1` Gauss–Hermite zeros.
 

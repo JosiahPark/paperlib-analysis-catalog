@@ -1,6 +1,6 @@
 # Approximation — AbsoluteLinearWidth – Korovkin
 
-Area `PaperLib.Analysis.Approximation` of DeepMind's PaperLib: 233 modules, 7,552 public theorems, 1,379 definitions. This file is part 1 of 3 (91 modules).
+Area `PaperLib.Analysis.Approximation` of DeepMind's PaperLib: 233 modules, 7,525 public theorems, 1,379 definitions. This file is part 1 of 3 (91 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -57,7 +57,7 @@ Area `PaperLib.Analysis.Approximation` of DeepMind's PaperLib: 233 modules, 7,55
 | `FiniteDimWidth` | 13 | Kolmogorov $n$-Widths of Finite-Dimensional $\ell^p$ Identity Operators |
 | `FourierBarron/Basic` | 38 | Fourier-Analytic Barron Spaces, Domain Norms, and Derivative Spectral Bounds |
 | `FourierBarron/DerivativeBridge` | 9 | Derivative and Gradient Fourier Bridges for Barron Spaces |
-| `FourierBarron/SigmoidalApprox` | 14 | Sigmoidal Two-Layer Networks and Barron's $O(k^{-1})$ Approximation Theorem |
+| `FourierBarron/SigmoidalApprox` | 3 | Sigmoidal Two-Layer Networks and Barron's $O(k^{-1})$ Approximation Theorem |
 | `FullMuntz` | 8 | Full Müntz–Szász Completeness Theorem on $C([0, 1], \mathbb{R})$ |
 | `GaussianShift` | 6 | Zalik's Shifted-Gaussian and Complex Exponential Completeness Theorem in $L^p([a, b])$ |
 | `GaussianShift/Modes` | 12 | Universal Sinc Growth Estimate and $L^p([a, b])$ Exponential/Gaussian Modes |
@@ -1129,7 +1129,7 @@ Extends `PaperLib.Analysis.Approximation.FourierBarron.Basic` with the classical
 
 ### Sigmoidal Two-Layer Networks and Barron's $O(k^{-1})$ Approximation Theorem
 
-`PaperLib.Analysis.Approximation.FourierBarron.SigmoidalApprox` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Approximation/FourierBarron/SigmoidalApprox.lean) · 14 public theorems · 6 definitions · 882 lines
+`PaperLib.Analysis.Approximation.FourierBarron.SigmoidalApprox` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Approximation/FourierBarron/SigmoidalApprox.lean) · 3 public theorems · 6 definitions · 882 lines
 
 Develops symmetric sigmoidal activations, two-layer neural networks, and Barron's dimension-free $L^2(P)$ superposition approximation theorem on bounded sets $B \subset V$ containing $0$ in a finite-dimensional real inner product space $V$.
 

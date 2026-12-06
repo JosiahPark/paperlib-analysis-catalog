@@ -710,7 +710,7 @@ This module develops multivariate coordinate differentiation (`partialDerivVec`)
 
 - *theorem, close match* — Establishes multi-index coordinate partial derivative laws for smooth products, multivariate polynomials, and exponential plane waves. (46 declarations; Rudin 1991)
 
-**Sources**: Hörmander 2003, *The analysis of linear partial differential operators. I: Distribution theory and Fourier analysis*; Rudin 1991, *Functional Analysis*
+**Sources**: [Hörmander 2003](https://doi.org/10.1007/978-3-642-61497-2), *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*; Rudin 1991, *Functional Analysis*
 
 
 ### Real-Analytic Nemytskii Composition Operators on `C(K, ℝ)`
@@ -736,7 +736,7 @@ This module establishes real-analyticity and Fréchet differentiability of the N
 
 - *theorem, close match* — Proves real-analyticity and Frechet differentiability of the Nemytskii operator on C(K, R) and existence of open-interval analytic antiderivatives. (7 declarations; Deimling 1985)
 
-**Sources**: Rudin 1991, *Functional Analysis*; Deimling 1985, *Nonlinear Functional Analysis*
+**Sources**: Rudin 1991, *Functional Analysis*; [Deimling 1985](https://doi.org/10.1007/978-3-662-00547-7), *Nonlinear Functional Analysis*
 
 
 ### Scalar Complexification, Coordinate Partial Derivatives, and Constant-Rank Factorization
@@ -972,7 +972,7 @@ Every `C^k` function `f : E → F` on an open subset `U` of a finite-dimensional
 - *theorem, close match* — Proves finite-dimensional C^k approximation by real-analytic maps on open subsets. (2 declarations; Whitney 1934)
 - *theorem, close match* — Establishes strong Whitney C^k-topology density of real-analytic maps on coordinate open sets and the unit interval. (4 declarations; Grauert 1958)
 
-**Sources**: Hörmander 2003, *The analysis of linear partial differential operators. I: Distribution theory and Fourier analysis*; [Whitney 1934](https://doi.org/10.1090/s0002-9947-1934-1501735-3), *Analytic extensions of differentiable functions defined in closed sets*; [Grauert 1958](https://doi.org/10.2307/1970257), *On Levi's Problem and the Imbedding of Real-Analytic Manifolds*
+**Sources**: [Hörmander 2003](https://doi.org/10.1007/978-3-642-61497-2), *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*; [Whitney 1934](https://doi.org/10.1090/s0002-9947-1934-1501735-3), *Analytic extensions of differentiable functions defined in closed sets*; [Grauert 1958](https://doi.org/10.2307/1970257), *On Levi's Problem and the Imbedding of Real-Analytic Manifolds*
 
 
 ### Wronskian Determinants, Sylvester Reduction, and Bôcher's Analytic Criterion

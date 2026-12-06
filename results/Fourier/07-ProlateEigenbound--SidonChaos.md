@@ -1,6 +1,6 @@
 # Fourier — ProlateEigenbound – SidonChaos
 
-Area `PaperLib.Analysis.Fourier` of DeepMind's PaperLib: 784 modules, 26,255 public theorems, 4,888 definitions. This file is part 7 of 10 (91 modules).
+Area `PaperLib.Analysis.Fourier` of DeepMind's PaperLib: 784 modules, 26,216 public theorems, 4,888 definitions. This file is part 7 of 10 (91 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -60,7 +60,7 @@ Area `PaperLib.Analysis.Fourier` of DeepMind's PaperLib: 784 modules, 26,255 pub
 | `RaisedCosine/Pulse` | 19 | Raised-Cosine Pulse and Spectrum |
 | `RaisedCosine/PulseTrain` | 18 | Deterministic-Epoch Raised-Cosine Pulse Trains |
 | `RaisedCosine/StationaryPulseTrain` | 14 | Random-Epoch Stationarized Raised-Cosine Pulse Trains |
-| `RajchmanMeasure` | 22 | Rajchman Measures and Sets of Multiplicity on the Additive Circle |
+| `RajchmanMeasure` | 15 | Rajchman Measures and Sets of Multiplicity on the Additive Circle |
 | `RandomFourier` | 32 | Random Fourier Features, Centered Kernel Maps, and Gaussian Spectral Measures |
 | `RandomFourierFeatures` | 30 | Random Fourier Features and Spectral Unbiasedness |
 | `RandomFourierFeaturesExt` | 6 | Cosine Bochner Representation and Empirical Fourier Feature Approximation |
@@ -1218,7 +1218,7 @@ This module constructs the Proakis random-epoch stationarization of a linearly m
 
 ### Rajchman Measures and Sets of Multiplicity on the Additive Circle
 
-`PaperLib.Analysis.Fourier.RajchmanMeasure` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Fourier/RajchmanMeasure.lean) · 22 public theorems · 5 definitions · 698 lines
+`PaperLib.Analysis.Fourier.RajchmanMeasure` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Fourier/RajchmanMeasure.lean) · 15 public theorems · 5 definitions · 698 lines
 
 Theory of Rajchman measures, iterated self-convolutions, $M_0$-sets, and trigonometric sets of multiplicity and uniqueness on the compact additive circle `AddCircle T = ℝ / ℤ • T` (`0 < T`).
 

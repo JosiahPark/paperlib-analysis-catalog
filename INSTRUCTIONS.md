@@ -22,7 +22,7 @@ few named theorems for every area, each linked to its Lean statement. Beyond tha
 ways in. Pick by what you already know.
 
 **You know the area.** Open [`RESULTS.md`](RESULTS.md), find the area in the table, and follow its
-link. Small areas are one file (`results/Gabor.md`); large ones are split into numbered files
+link. Small areas are one file (`results/Interpolation.md`); large ones are split into numbered files
 (`results/PDE/01-AiryPropagator--Brinkman.md`), and hovering a number shows which sub-areas it covers.
 Each file starts with a table of its modules.
 
@@ -33,21 +33,21 @@ keep it together. Case, accents and dash style are ignored.
 
 | To find | Type |
 |---|---|
-| a theorem by its usual name | `balian-low` |
-| a Lean declaration | `isGaborFrameLp_of_orthonormal_critical` |
-| everything citing an author | `daubechies` |
-| an exact phrase | `"tight frame"` |
+| a theorem by its usual name | `riesz-thorin` |
+| a Lean declaration | `norm_lp_rieszThorin_le_of_finsupp` |
+| everything citing an author | `calderon` |
+| an exact phrase | `"complex interpolation"` |
 | a topic within an area | choose the area in the filter bar, then type |
 
-The **Cited works** tab searches the 12,470 books and papers instead of modules; the link beside
+The **Cited works** tab searches the 12,453 books and papers instead of modules; the link beside
 each one lists the modules that cite it.
 
 **You are working from a terminal or a script.** The lists are plain text, so `grep` works:
 
 ```bash
-grep -rl "Balian" results/                       # which list files mention it
-grep -rn "isGaborFrame" results/Gabor.md          # where a declaration is listed
-zcat data/modules.jsonl.gz | grep -i steklov | wc -l    # 102 module records mention Steklov
+grep -rl "Riesz–Thorin" results/                        # which list files mention it (25 files)
+grep -n "lpOfFinsupp" results/Interpolation.md           # where a declaration is listed
+zcat data/modules.jsonl.gz | grep -ci "riesz–thorin"     # 48 module records mention it
 ```
 
 For anything more structured, use the data files (section 5).
@@ -59,8 +59,8 @@ One entry is one Lean module. Reading top to bottom:
 | Part | What it is | Where it comes from |
 |---|---|---|
 | Title | The module's own heading | The module's header docstring |
-| Module name | What you import, e.g. `PaperLib.Analysis.Gabor.BalianLow` | The file path |
-| Counts | Public theorems and lemmas, definitions, lines | A scan of the source text |
+| Module name | What you import, e.g. `PaperLib.Analysis.Interpolation.BochnerRieszThorin` | The file path |
+| Counts | Public (exported) theorems and lemmas, definitions, lines | A scan of the source text |
 | Flags | Megatheorems, megatheorem dependence, caveats, conjectures | Source and annotation files |
 | Description | The first paragraph of the header | The header docstring |
 | Main declarations | Declaration names grouped with a short gloss | The header docstring |
@@ -69,10 +69,12 @@ One entry is one Lean module. Reading top to bottom:
 
 Three details save time:
 
-- **Names in "Main declarations" are often relative to a namespace.** A line such as
-  "Critical Zak & completeness (`Gabor`): `isHilbertFrame_zakTransformLp_critical_iff`" means the
-  full name is `Gabor.isHilbertFrame_zakTransformLp_critical_iff`. The fully qualified names are in
-  `data/results.jsonl.gz`.
+- **Names in "Main declarations" are often relative to a namespace.** The entry may list
+  `lpOfFinsupp` where the full name is `Interpolation.lpOfFinsupp`. The fully qualified names are
+  in `data/results.jsonl.gz`.
+- **"Public" means the module exports the theorem**: it is marked `public`, or it sits inside a
+  `public section` and is not marked `private`. Only exported declarations can be used from another
+  file.
 - **The match label says how close the Lean statement is meant to be to the cited one**: *exact
   match*, *close match*, *related*, *narrower than source* or *broader than source*. These labels were
   assigned by the same automated process that wrote the library.
@@ -130,7 +132,7 @@ lake build
 **Import the module.** The catalog entry gives the name:
 
 ```lean
-import PaperLib.Analysis.Gabor.BalianLow
+import PaperLib.Analysis.Interpolation.BochnerRieszThorin
 ```
 
 **Try a module without a project of your own.** Upstream's README builds a single library module
@@ -139,14 +141,14 @@ from a clone of formal-papers; this is its command with the module name swapped 
 ```bash
 git clone --filter=blob:none https://github.com/google-deepmind/formal-papers
 cd formal-papers && bash scripts/bootstrap.sh
-lake build --no-ansi -q PaperLib.Analysis.Gabor.BalianLow
+lake build --no-ansi -q PaperLib.Analysis.Interpolation.BochnerRieszThorin
 ```
 
 **Check a result's axioms.** In the pattern upstream's README uses, with the fully qualified
 declaration name from `data/results.jsonl.gz`:
 
 ```bash
-printf 'import PaperLib.Analysis.Gabor.BalianLow\n#print axioms Gabor.isHilbertFrame_zakTransformLp_critical_iff\n' | lake env lean --stdin
+printf 'import PaperLib.Analysis.Interpolation.BochnerRieszThorin\n#print axioms Interpolation.lpOfFinsupp_apply\n' | lake env lean --stdin
 ```
 
 PaperLib is large: `PaperLib/Analysis` alone is 18,940 files and about 1.1 GB of source. Depend on
@@ -166,6 +168,7 @@ what they print.
 | `results.jsonl.gz` | a literature-linked group of declarations | `module`, `kind`, `relation`, `note`, `declarations`, `works` |
 | `works.csv` | a cited book or paper | `id`, `authors`, `year`, `title`, `doi`, `modules_citing` |
 | `megatheorems.csv` | a megatheorem | `declaration`, `title`, `module`, `sources` |
+| `stats.json` | (one object) | the headline counts |
 | `named_results.csv.gz` | a public theorem with a name in its docstring | `module`, `declaration`, `title`, `line`, `stated_not_proved`, `depends_on_megatheorem`, `source_url` |
 
 A work's `id` is its DOI where it has one, and is the key that links `works.csv` to the `works`
@@ -176,8 +179,8 @@ fields of the two JSON files.
 ```python
 import csv
 rows = list(csv.DictReader(open("data/modules.csv", encoding="utf-8")))
-hits = [r for r in rows if "gabor" in r["title"].lower()]
-print(len(hits))                      # 37
+hits = [r for r in rows if "interpolation" in r["title"].lower()]
+print(len(hits))                      # 219
 ```
 
 **The full record for one module**
@@ -187,25 +190,25 @@ import gzip, json
 with gzip.open("data/modules.jsonl.gz", "rt", encoding="utf-8") as fh:
     for line in fh:
         m = json.loads(line)
-        if m["module"] == "PaperLib.Analysis.Gabor.BalianLow":
+        if m["module"] == "PaperLib.Analysis.Interpolation.BochnerRieszThorin":
             break
 print(m["title"])
 print([s["heading"] for s in m["main_sections"]])   # ['Main declarations']
 print([w["id"] for w in m["works"]])                # DOIs of the cited works
 ```
 
-**Every declaration linked to one paper**, here Battle's 1988 proof of the Balian–Low theorem
+**Every declaration linked to one paper**, here Stein's 1956 paper "Interpolation of linear operators"
 
 ```python
 import gzip, json
-doi = "10.1007/bf00397840"
+doi = "10.1090/s0002-9947-1956-0082586-0"
 decls = []
 with gzip.open("data/results.jsonl.gz", "rt", encoding="utf-8") as fh:
     for line in fh:
         r = json.loads(line)
         if any(w["id"] == doi for w in r["works"]):
             decls += [(r["module"], d) for d in r["declarations"]]
-print(len(decls))                     # 10
+print(len(decls))                     # 420
 ```
 
 **Modules that state or depend on a megatheorem**
@@ -223,10 +226,10 @@ print(len(risky))                     # 109
 import csv, gzip
 with gzip.open("data/named_results.csv.gz", "rt", encoding="utf-8", newline="") as fh:
     rows = list(csv.DictReader(fh))
-hits = [r for r in rows if "Balian" in r["title"]]
-print(len(rows), len(hits))           # 63013 5
-print(hits[0]["declaration"], hits[0]["title"])
-# not_memWienerAmalgamCont_of_isGaborFrame Wiener amalgam Balian–Low theorem
+hits = [r for r in rows if "Riesz–Thorin" in r["title"]]
+print(len(rows), len(hits))           # 62915 49
+print(hits[0]["declaration"], "|", hits[0]["title"])
+# opNorm_piLpCLM_le_rpow_mul_rpow | Complex Riesz–Thorin interpolation for matrices
 ```
 
 `stated_not_proved` is 1 for the 103 megatheorems in this file and `depends_on_megatheorem` is 1 for
@@ -266,7 +269,7 @@ it. Math is rendered with KaTeX and fonts come from Google Fonts, both fetched f
 those are blocked the page still works and shows the TeX source instead.
 
 Links to a view or a module use the address fragment: `#areas`, `#modules`, `#sources`,
-`#megatheorems`, `#about`, `#a-Gabor` for an area, and `#m-1234` for a module. Module numbers are
+`#megatheorems`, `#about`, `#a-Interpolation` for an area, and `#m-1234` for a module. Module numbers are
 positions in this snapshot's alphabetical list, so they change when the catalog is rebuilt.
 
 ## 7. Rebuild against a newer PaperLib
@@ -289,10 +292,17 @@ confirm the scripts work on your machine.
 
 Afterwards, update by hand the things the script does not touch:
 
-- the commit hash, date and counts in `README.md` outside its table of results, in `NOTICE` and in
-  this file;
+- the commit hash and date in `README.md`, `NOTICE` and this file, and the counts quoted in their
+  prose (the numbers table and the table of results at the top of the README are regenerated);
 - the example numbers in section 5, by re-running the snippets;
 - the "about 41 MB" figure in `scripts/index.template.html` and section 6, if the data has grown.
+
+Then run the checks. They recount the data, compare the numbers quoted in the documentation with
+it, and test every link in the README's table of results against the checkout:
+
+```bash
+python3 scripts/check.py /tmp/formal-papers
+```
 
 To index a different part of PaperLib, change the two `Analysis` paths at the top of
 `scripts/extract.py` (`SRC` and `ANN`), and the `SRC_URL` and the `PaperLib.Analysis.` prefix in
@@ -312,3 +322,4 @@ What the scripts do, in order:
 | `scripts/build.py` | those records | the Markdown lists, the data exports, the page data, the README table |
 | `scripts/headline.py` | the named theorems of each area | the few shown per area in the README table |
 | `scripts/assemble.py` | `scripts/index.template.html` and the page metadata | `docs/index.html` |
+| `scripts/check.py` | the repository and an upstream checkout | a pass or fail report |

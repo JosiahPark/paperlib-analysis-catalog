@@ -1,6 +1,6 @@
 # Fractional Calculus — AlikhanovInequality – PsiHilfer
 
-Area `PaperLib.Analysis.FractionalCalculus` of DeepMind's PaperLib: 95 modules, 3,869 public theorems, 423 definitions. This file is part 1 of 2 (76 modules).
+Area `PaperLib.Analysis.FractionalCalculus` of DeepMind's PaperLib: 95 modules, 3,835 public theorems, 423 definitions. This file is part 1 of 2 (76 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -62,7 +62,7 @@ Area `PaperLib.Analysis.FractionalCalculus` of DeepMind's PaperLib: 95 modules, 
 | `KochubeiKernel` | 59 | Kochubei Memory Kernels, Sonine Conjugates, and Power-Law Caputo Specialization |
 | `LeftTailCaputo` | 43 | Left-Tail Caputo Fractional Derivative and Regularity Space |
 | `MDerivative` | 107 | Local M-Derivative and M-Integral of Sousa and Capelas de Oliveira |
-| `Marchaud` | 36 | One-Sided Marchaud Fractional Derivative and Weighted Past-Tail Space |
+| `Marchaud` | 2 | One-Sided Marchaud Fractional Derivative and Weighted Past-Tail Space |
 | `MarchaudCaputo/Basic` | 24 | Marchaud–Caputo Fractional Derivatives, Hölder Regularity, and Order Sensitivity |
 | `MarchaudCaputo/Convolution` | 15 | Mittag-Leffler Fractional Differential Equations and Forced Convolutions |
 | `MarchaudCaputo/Equivalence` | 3 | Equivalence of Marchaud–Caputo, Caputo, and Riemann–Liouville Fractional Derivatives |
@@ -1374,7 +1374,7 @@ Formalizes the two-parameter local $M$-derivative ${}_i\mathcal{D}_M^{\alpha,\be
 
 ### One-Sided Marchaud Fractional Derivative and Weighted Past-Tail Space
 
-`PaperLib.Analysis.FractionalCalculus.Marchaud` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FractionalCalculus/Marchaud.lean) · 36 public theorems · 3 definitions · 1,005 lines
+`PaperLib.Analysis.FractionalCalculus.Marchaud` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FractionalCalculus/Marchaud.lean) · 2 public theorems · 3 definitions · 1,005 lines
 
 Develops the one-sided Marchaud fractional derivative of order $\alpha \in (0, 1)$ on $\mathbb{R}$, its associated weighted past-tail integrability space $\mathcal{L}_\alpha^-(\mathbb{R})$, sufficient local regularity conditions for kernel integrability, linearity, translation and scaling invariance, temporal extremum and strong minimum principles, uniform bounds for bounded globally Lipschitz functions, and smooth compactly supported cutoff witnesses.
 

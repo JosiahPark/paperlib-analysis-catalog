@@ -1,4 +1,4 @@
-# Painleve I
+# Painlevé I
 
 Area `PaperLib.Analysis.PainleveI` of DeepMind's PaperLib: 6 modules, 119 public theorems, 27 definitions.
 

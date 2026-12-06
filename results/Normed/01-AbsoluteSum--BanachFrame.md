@@ -57,7 +57,7 @@ This module introduces absolute norms on $\mathbb{R}^2$, the associated two-dime
 
 - *theorem, close match* — Establishes monotonicity, Lipschitz continuity, duality, biduality, and l_1/l_2/l_infty comparisons for absolute norms on R^2. (109 declarations; Takahashi, Kato & Saito 2002)
 
-**Sources**: Albiac & Kalton 2016, *Topics in Banach Space Theory*; [Takahashi, Kato & Saito 2002](https://doi.org/10.1155/s1025583402000115), *Strict convexity of absolute norms on and direct sums of banach spaces*
+**Sources**: [Albiac & Kalton 2016](https://doi.org/10.1007/978-3-319-31557-7), *Topics in Banach Space Theory*; [Takahashi, Kato & Saito 2002](https://doi.org/10.1155/s1025583402000115), *Strict convexity of absolute norms on and direct sums of banach spaces*
 
 
 ### Absolute Sums of Normed Spaces, Duality, and Numerical Radius Extensions
@@ -135,7 +135,7 @@ This module formulates as canonical `Prop` predicates the two open summand-inher
 - *conjecture, close match* — States the universal summand-inheritance conjecture for density of numerical-radius-attaining compact operators. (1 declaration; de Barra, Giles & Sims 1972)
 - *theorem, close match* — Unfolds the summand-inheritance conjecture predicates and verifies self-summand, subsingleton, congruence, and NRA sharpness witnesses. (30 declarations; Acosta, Aron, García & Maestre 2008)
 
-**Sources**: Albiac & Kalton 2016, *Topics in Banach Space Theory*; [Acosta, Aron, García & Maestre 2008](https://doi.org/10.1016/j.jfa.2008.02.014), *The Bishop–Phelps–Bollobás theorem for operators*; [Kim, Lee & Martín 2014](https://doi.org/10.1155/2014/479208), *On the Bishop-Phelps-Bollobás Property for Numerical Radius*; [Acosta 1993](https://doi.org/10.1007/bf02764831), *Every real Banach space can be renormed to satisfy the denseness of numerical radius attaining operators*; [de Barra, Giles & Sims 1972](https://doi.org/10.1112/jlms/s2-5.4.704), *On the Numerical Range of Compact Operators on Hilbert Spaces*; [Mena-Jurado, Payá-Albert & Rodríguez-Palacios 1989](https://doi.org/10.1093/qmath/40.1.43), *Absolute subspaces of Banach spaces*
+**Sources**: [Albiac & Kalton 2016](https://doi.org/10.1007/978-3-319-31557-7), *Topics in Banach Space Theory*; [Acosta, Aron, García & Maestre 2008](https://doi.org/10.1016/j.jfa.2008.02.014), *The Bishop–Phelps–Bollobás theorem for operators*; [Kim, Lee & Martín 2014](https://doi.org/10.1155/2014/479208), *On the Bishop-Phelps-Bollobás Property for Numerical Radius*; [Acosta 1993](https://doi.org/10.1007/bf02764831), *Every real Banach space can be renormed to satisfy the denseness of numerical radius attaining operators*; [de Barra, Giles & Sims 1972](https://doi.org/10.1112/jlms/s2-5.4.704), *On the Numerical Range of Compact Operators on Hilbert Spaces*; [Mena-Jurado, Payá-Albert & Rodríguez-Palacios 1989](https://doi.org/10.1093/qmath/40.1.43), *Absolute subspaces of Banach spaces*
 
 
 ### Bishop–Phelps–Bollobás Properties and Spatial Numerical Radius
@@ -178,7 +178,7 @@ This module formalizes absolute summands of normed spaces—including general ab
 
 - *theorem, close match* — Proves congruence invariance, completeness transfer, L/M implications, self-summands, and non-summand examples. (53 declarations; Mena-Jurado, Payá-Albert & Rodríguez-Palacios 1989)
 
-**Sources**: Albiac & Kalton 2016, *Topics in Banach Space Theory*; [Mena-Jurado, Payá-Albert & Rodríguez-Palacios 1989](https://doi.org/10.1093/qmath/40.1.43), *Absolute subspaces of Banach spaces*
+**Sources**: [Albiac & Kalton 2016](https://doi.org/10.1007/978-3-319-31557-7), *Topics in Banach Space Theory*; [Mena-Jurado, Payá-Albert & Rodríguez-Palacios 1989](https://doi.org/10.1093/qmath/40.1.43), *Absolute subspaces of Banach spaces*
 
 
 ### Geometry of the Unit Ball: Norming States, Vertices, Smooth Points, and Extreme Points
@@ -225,7 +225,7 @@ Building on `TauCeti.Analysis.AbsoluteValue.Action`, which defines the left acti
 
 - *theorem, close match* — Proves orbit-conjugacy equivalences, lying-over invariance, finiteness of orbits, and distinct non-conjugate quadratic witnesses. (65 declarations; Cassels 1986)
 
-**Sources**: Neukirch 1999, *Algebraic number theory*; Cassels 1986, *Local Fields*
+**Sources**: [Neukirch 1999](https://doi.org/10.1007/978-3-662-03983-0), *Algebraic number theory*; Cassels 1986, *Local Fields*
 
 
 ### Chevalley's Extension Theorem and Algebraicity via Nonarchimedean Absolute Values
@@ -251,7 +251,7 @@ This module establishes the real-valued nonarchimedean Chevalley extension theor
 
 - *theorem, close match* — Establishes Chevalley extension for real-valued nonarchimedean absolute values and the resulting algebraicity characterization. (21 declarations; Bourbaki 1989)
 
-**Sources**: Lang 2002, *Algebra*; Bourbaki 1989, *Commutative algebra. Chapters 1–7*
+**Sources**: [Lang 2002](https://doi.org/10.1007/978-1-4613-0041-0), *Algebra*; Bourbaki 1989, *Commutative algebra. Chapters 1–7*
 
 
 ### Equivalence Invariants, Ostrowski's Canonical Classification on `ℚ`, and Weak Approximation
@@ -275,7 +275,7 @@ This module develops structural invariants of equivalence of absolute values, re
 
 - *theorem, close match* — Proves exact real-power equivalence invariants, weak approximation, and Ostrowski canonical classification of absolute values on Q. (34 declarations; Neukirch 1999)
 
-**Sources**: Cassels 1986, *Local Fields*; Neukirch 1999, *Algebraic number theory*
+**Sources**: Cassels 1986, *Local Fields*; [Neukirch 1999](https://doi.org/10.1007/978-3-662-03983-0), *Algebraic number theory*
 
 
 ### Unique Extension of Absolute Values and Equivalence of Definite Seminorms
@@ -301,7 +301,7 @@ This module formalizes the equivalence and completeness of positive-definite sem
 
 - *theorem, close match* — Proves finite-dimensional seminorm equivalence, completeness, and unique extension of absolute values over complete fields. (53 declarations; Neukirch 1999)
 
-**Sources**: Rudin 1991, *Functional Analysis*; Cassels 1986, *Local Fields*; Neukirch 1999, *Algebraic number theory*
+**Sources**: Rudin 1991, *Functional Analysis*; Cassels 1986, *Local Fields*; [Neukirch 1999](https://doi.org/10.1007/978-3-662-03983-0), *Algebraic number theory*
 
 
 ### Concave Real Powers, Nonarchimedean Characterizations, and Valuation Subrings
@@ -323,7 +323,7 @@ This module develops the general theory of concave real powers of real-valued ab
 
 - *theorem, close match* — Proves characterization of nonarchimedean absolute values via bounded integer images, power scaling, and valuation-subring correspondence. (46 declarations; Neukirch 1999)
 
-**Sources**: Bourbaki 1989, *Commutative algebra. Chapters 1–7*; Neukirch 1999, *Algebraic number theory*
+**Sources**: Bourbaki 1989, *Commutative algebra. Chapters 1–7*; [Neukirch 1999](https://doi.org/10.1007/978-3-662-03983-0), *Algebraic number theory*
 
 
 ### Isometric Affine Actions, Linear-Isometric Cocycles, and Filter-Polymorphic Properness

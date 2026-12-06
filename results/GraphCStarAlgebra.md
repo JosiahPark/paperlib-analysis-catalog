@@ -1,4 +1,4 @@
-# Graph C* Algebra
+# Graph C*-Algebra
 
 Area `PaperLib.Analysis.GraphCStarAlgebra` of DeepMind's PaperLib: 6 modules, 334 public theorems, 102 definitions.
 

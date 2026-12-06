@@ -1,6 +1,6 @@
 # PDE — QuasilinearEvolution – SchauderLayerFoundation
 
-Area `PaperLib.Analysis.PDE` of DeepMind's PaperLib: 1,823 modules, 47,457 public theorems, 9,470 definitions. This file is part 17 of 21 (113 modules).
+Area `PaperLib.Analysis.PDE` of DeepMind's PaperLib: 1,823 modules, 47,452 public theorems, 9,470 definitions. This file is part 17 of 21 (113 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 

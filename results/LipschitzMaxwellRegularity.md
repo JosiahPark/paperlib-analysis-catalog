@@ -1,6 +1,6 @@
 # Lipschitz Maxwell Regularity
 
-Area `PaperLib.Analysis.LipschitzMaxwellRegularity` of DeepMind's PaperLib: 104 modules, 1,563 public theorems, 471 definitions.
+Area `PaperLib.Analysis.LipschitzMaxwellRegularity` of DeepMind's PaperLib: 104 modules, 1,540 public theorems, 471 definitions.
 
 [← All areas](../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -38,7 +38,7 @@ Area `PaperLib.Analysis.LipschitzMaxwellRegularity` of DeepMind's PaperLib: 104 
 | `CostabelPotential` | 43 | Costabel Newtonian Potentials and Smooth Helmholtz Decomposition |
 | `CostabelRellich` | 10 | Symmetry of Green's Function, Energy Identity, and Rellich Identities |
 | `CostabelReverseHolder` | 4 | Boundary Caccioppoli and `B₂` Reverse Hölder Inequalities for the Poisson Kernel |
-| `CostabelSawtooth` | 25 | Smooth Sawtooth Subdomains |
+| `CostabelSawtooth` | 2 | Smooth Sawtooth Subdomains |
 | `CostabelSlobodeckij` | 18 | Fractional Slobodeckij $H^{1/2}(\Omega)$ Translation Embedding and Local Gradient Estimates |
 | `CostabelStarDomain` | 84 | Smooth Star-Shaped Domains, Polar Gauss--Green Theorem, and Uniform Cone Geometry |
 | `CostabelTubularChart` | 26 | Tubular Boundary-Flattening Charts and Reflection Primitives |
@@ -744,7 +744,7 @@ This module establishes the boundary Caccioppoli inequality for the Green's func
 
 ### Smooth Sawtooth Subdomains
 
-`PaperLib.Analysis.LipschitzMaxwellRegularity.CostabelSawtooth` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/LipschitzMaxwellRegularity/CostabelSawtooth.lean) · 25 public theorems · 5 definitions · 842 lines
+`PaperLib.Analysis.LipschitzMaxwellRegularity.CostabelSawtooth` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/LipschitzMaxwellRegularity/CostabelSawtooth.lean) · 2 public theorems · 5 definitions · 842 lines
 
 This module builds the geometric sawtooth construction needed for the good-$\lambda$ comparison between the Lusin area integral and the nontangential maximal function on every `SmoothStarDomain`:
 

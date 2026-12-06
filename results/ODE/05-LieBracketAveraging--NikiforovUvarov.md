@@ -1,6 +1,6 @@
 # ODE — LieBracketAveraging – NikiforovUvarov
 
-Area `PaperLib.Analysis.ODE` of DeepMind's PaperLib: 761 modules, 24,212 public theorems, 3,718 definitions. This file is part 5 of 10 (82 modules).
+Area `PaperLib.Analysis.ODE` of DeepMind's PaperLib: 761 modules, 24,123 public theorems, 3,718 definitions. This file is part 5 of 10 (82 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -81,7 +81,7 @@ Area `PaperLib.Analysis.ODE` of DeepMind's PaperLib: 761 modules, 24,212 public 
 | `NLSSoliton` | 38 | 1D Focusing Nonlinear Schrödinger ODE Theory: Solitons, Energy, Compactness, Maximum Principle |
 | `NagumoViability` | 23 | Bouligand Tangent Cones, Nagumo's Viability Theorem, and Backward-Euler Invariance |
 | `NavierBVP` | 94 | Fourth-Order Navier Boundary Value Problems on the Unit Interval |
-| `NesterovODE` | 66 | Nesterov Acceleration Ordinary Differential Equations and Energy Decay |
+| `NesterovODE` | 6 | Nesterov Acceleration Ordinary Differential Equations and Energy Decay |
 | `NeumannBVP/Basic` | 98 | The Banach Space `C²([a, b], E)` of Twice Continuously Differentiable Curves |
 | `NeumannBVP/Composition` | 8 | Strict Fréchet Differentiability of Nemytskii Composition Operators |
 | `NeumannBVP/Spectral` | 25 | Modal Invertibility and Fredholm Alternative for Linear Neumann BVPs |
@@ -1862,7 +1862,7 @@ Green's functions, exact $L^1$ norms, composite-trapezoidal concavity bounds, ar
 
 ### Nesterov Acceleration Ordinary Differential Equations and Energy Decay
 
-`PaperLib.Analysis.ODE.NesterovODE` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/ODE/NesterovODE.lean) · 66 public theorems · 8 definitions · 937 lines
+`PaperLib.Analysis.ODE.NesterovODE` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/ODE/NesterovODE.lean) · 6 public theorems · 8 definitions · 937 lines
 
 Reusable mathematical theory for the continuous-time Nesterov accelerated gradient ordinary differential equation `y''(t) + (α / t) * y'(t) + μ * y(t) = 0` with friction parameter `α : ℝ` and curvature parameter `μ : ℝ`:
 

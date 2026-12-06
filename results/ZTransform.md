@@ -1,4 +1,4 @@
-# Z Transform
+# Z-Transform
 
 Area `PaperLib.Analysis.ZTransform` of DeepMind's PaperLib: 3 modules, 221 public theorems, 14 definitions.
 

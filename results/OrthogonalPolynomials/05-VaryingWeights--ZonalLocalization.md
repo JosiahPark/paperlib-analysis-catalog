@@ -1,6 +1,6 @@
 # Orthogonal Polynomials — VaryingWeights – ZonalLocalization
 
-Area `PaperLib.Analysis.OrthogonalPolynomials` of DeepMind's PaperLib: 343 modules, 12,163 public theorems, 1,660 definitions. This file is part 5 of 5 (24 modules).
+Area `PaperLib.Analysis.OrthogonalPolynomials` of DeepMind's PaperLib: 343 modules, 12,118 public theorems, 1,660 definitions. This file is part 5 of 5 (24 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 

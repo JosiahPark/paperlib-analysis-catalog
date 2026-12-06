@@ -1,6 +1,6 @@
 # Asymptotics — ORegularVariation – ZetaEulerMaclaurin
 
-Area `PaperLib.Analysis.Asymptotics` of DeepMind's PaperLib: 139 modules, 3,883 public theorems, 426 definitions. This file is part 2 of 2 (53 modules).
+Area `PaperLib.Analysis.Asymptotics` of DeepMind's PaperLib: 139 modules, 3,825 public theorems, 426 definitions. This file is part 2 of 2 (53 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -13,12 +13,12 @@ Area `PaperLib.Analysis.Asymptotics` of DeepMind's PaperLib: 139 modules, 3,883 
 | `PitmanCharFun` | 30 | Pitman's Characteristic-Function Tail Asymptotics and Tail Inverse Scaling |
 | `PoincareComposition` | 30 | Composition, Algebraic Inversion, and Compositional Reversion of Poincaré Expansions |
 | `PoincareScale` | 83 | Asymptotic Scales, Poincaré Expansions, and Van der Corput Neutrix Calculus |
-| `PolyRecurrence` | 38 | Doubly Exponential Asymptotics of Polynomial Recurrences |
+| `PolyRecurrence` | 10 | Doubly Exponential Asymptotics of Polynomial Recurrences |
 | `PolyakRecurrence` | 9 | Polyak's Harmonic Contractive Recurrence |
 | `PolylogAsymptotics` | 43 | Polylogarithmic Asymptotic Notation (`Õ`, `Ω̃`, `Θ̃`, `õ`, `ω̃`) |
 | `PolylogExpansion` | 2 | Euler–Maclaurin Singular Expansions for Real Polylogarithms |
 | `PowerLawAnsatz` | 47 | Singular Inverse-Power-Law Approximations: Exponential (Hulthén) and Hyperbolic Ansätze |
-| `PowerLogSum` | 33 | Relative Asymptotic Proximity and Fractional Power–Logarithmic Sums |
+| `PowerLogSum` | 3 | Relative Asymptotic Proximity and Fractional Power–Logarithmic Sums |
 | `PowerSumBounds` | 34 | Power-Sum Bounds, Hyperbolic Crosses, and Discrete Hölder Inequalities |
 | `RapidDecayIntegral` | 13 | Rapid-Decay Exponential Integrals and Integration-by-Parts Asymptotics |
 | `RegularVariation` | 82 | Karamata Regular Variation, Uniform Convergence, and Potter Bounds |
@@ -231,7 +231,7 @@ This module develops vector-valued Poincaré asymptotic expansions along general
 
 ### Doubly Exponential Asymptotics of Polynomial Recurrences
 
-`PaperLib.Analysis.Asymptotics.PolyRecurrence` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Asymptotics/PolyRecurrence.lean) · 38 public theorems · 3 definitions · 961 lines
+`PaperLib.Analysis.Asymptotics.PolyRecurrence` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Asymptotics/PolyRecurrence.lean) · 10 public theorems · 3 definitions · 961 lines
 
 Given an integer degree $d \ge 2$, nonnegative real coefficients $a : \mathrm{Fin}(d + 1) \to \mathbb{R}$ with nonzero leading coefficient $a_d \ne 0$, and a sequence $A : \mathbb{N} \to \mathbb{R}$ with $A_0 > 0$ satisfying the autonomous polynomial recurrence $$A_n = \sum_{k=0}^{d} a_k A_{n-1}^k \qquad (n \ge 1),$$ dividing $A_n$ by $A_{n-1}^d$ and taking natural logarithms unrolls $\log A_n$ into an affine combination of $\log a_d$ and $\log A_0$ plus a weighted sum of logarithmic perturbations with exponentially decaying weights $d^{-1 - j}$. When $A$ is monotone and diverges to $+\infty$, completing the finite sum to an infinite series yields explicit two-sided finite-$n$ bounds on $\log A_n$ and $A_n$ together with the Aho–Sloane doubly exponential asymptotic equivalence $$A_n \sim a_d^{-1 / (d - 1)} \exp\!\left(d^n \left(\frac{\log a_d}{d - 1} + \log A_0 + \sum_{j=0}^{\infty} d^{-1 - j} \log\!\left(1 + \sum_{k=0}^{d-1} \frac{a_k}{a_d} A_j^{k - d}\right)\right)\right).$$
 
@@ -348,7 +348,7 @@ This module develops the analytic theory of the exponential (Hulthén-type) and 
 
 ### Relative Asymptotic Proximity and Fractional Power–Logarithmic Sums
 
-`PaperLib.Analysis.Asymptotics.PowerLogSum` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Asymptotics/PowerLogSum.lean) · 33 public theorems · 1 definitions · 625 lines
+`PaperLib.Analysis.Asymptotics.PowerLogSum` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Asymptotics/PowerLogSum.lean) · 3 public theorems · 1 definitions · 625 lines
 
 Quantitative relative asymptotic proximity (`Asymptotics.IsRelAsymptotic`) along an arbitrary filter, fractional power sums and perturbed discrete scales, weighted harmonic and logarithmic partial sums, subsequence-to-index transfer, and continuous-time renewal interpolation.
 

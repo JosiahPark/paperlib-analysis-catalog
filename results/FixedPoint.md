@@ -1,6 +1,6 @@
 # Fixed Point
 
-Area `PaperLib.Analysis.FixedPoint` of DeepMind's PaperLib: 62 modules, 2,183 public theorems, 237 definitions.
+Area `PaperLib.Analysis.FixedPoint` of DeepMind's PaperLib: 62 modules, 2,172 public theorems, 237 definitions.
 
 [← All areas](../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -25,7 +25,7 @@ Area `PaperLib.Analysis.FixedPoint` of DeepMind's PaperLib: 62 modules, 2,183 pu
 | `Decomposition` | 20 | Taylor Affine-Defect Bounds and Smooth-Plus-Nonsmooth Anderson(1) R-Linear Convergence |
 | `DecreasingCone` | 11 | Decreasing Operators on Cones and Order Intervals (`Precup`'s Fixed-Point Theorem) |
 | `Defs` | 79 | Inner-Product Forms, Affine Weights, and Anderson Acceleration Steps |
-| `Demiclosedness` | 26 | Demiclosedness Principle in Uniformly Convex Normed Spaces |
+| `Demiclosedness` | 15 | Demiclosedness Principle in Uniformly Convex Normed Spaces |
 | `DepthOneGain` | 28 | Depth-One Anderson Acceleration Gain Identity and Residual Bounds |
 | `DifferenceCoordinates` | 61 | Consecutive-Difference Coordinates for Anderson Acceleration |
 | `EarleHamilton` | 20 | The Earle–Hamilton Fixed-Point Theorem on Complex Banach Balls |
@@ -404,7 +404,7 @@ This module develops the foundational bilinear-form geometry and step-difference
 
 ### Demiclosedness Principle in Uniformly Convex Normed Spaces
 
-`PaperLib.Analysis.FixedPoint.Demiclosedness` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FixedPoint/Demiclosedness.lean) · 26 public theorems · 2 definitions · 989 lines
+`PaperLib.Analysis.FixedPoint.Demiclosedness` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FixedPoint/Demiclosedness.lean) · 15 public theorems · 2 definitions · 989 lines
 
 This module defines demiclosedness on a subset (`IsDemiclosedAtOn`, `IsDemiclosedOn`) for maps on real normed spaces and proves Browder's demiclosedness principle for nonexpansive maps on closed convex subsets of uniformly convex real normed spaces without assuming completeness:
 

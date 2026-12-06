@@ -1,6 +1,6 @@
 # Inner Product Space — EuclideanOperatorRadius – KatoInequality
 
-Area `PaperLib.Analysis.InnerProductSpace` of DeepMind's PaperLib: 327 modules, 14,402 public theorems, 2,116 definitions. This file is part 2 of 5 (66 modules).
+Area `PaperLib.Analysis.InnerProductSpace` of DeepMind's PaperLib: 327 modules, 14,373 public theorems, 2,116 definitions. This file is part 2 of 5 (66 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -48,7 +48,7 @@ Area `PaperLib.Analysis.InnerProductSpace` of DeepMind's PaperLib: 327 modules, 
 | `GavrutaProjection` | 25 | Găvruță's Closed-Image Projection Identity and Strong Measurability |
 | `GazeauKlauder` | 84 | Gazeau–Klauder Coherent States and Resolution of the Identity |
 | `GeneralTikhonov` | 85 | General-Form Finite-Dimensional Tikhonov Regularization |
-| `GramDeterminant` | 53 | Gram-Determinant Orthogonalization and Unit-Anchor Centering |
+| `GramDeterminant` | 24 | Gram-Determinant Orthogonalization and Unit-Anchor Centering |
 | `GramProjection` | 55 | Gram-Matrix Orthogonal Projections and Bordered Gram Schur Complements |
 | `GramSchmidtCramer` | 42 | Gram–Schmidt Cramer Coordinates and Centered Covariance Projection |
 | `GrassmannDistance` | 24 | Grassmann Distance Across Arbitrary Dimensions |
@@ -1028,7 +1028,7 @@ General-form $\ell_2$--$\ell_2$ Tikhonov regularization over $\mathbb{R}$ for fi
 
 ### Gram-Determinant Orthogonalization and Unit-Anchor Centering
 
-`PaperLib.Analysis.InnerProductSpace.GramDeterminant` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/InnerProductSpace/GramDeterminant.lean) · 53 public theorems · 8 definitions · 846 lines
+`PaperLib.Analysis.InnerProductSpace.GramDeterminant` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/InnerProductSpace/GramDeterminant.lean) · 24 public theorems · 8 definitions · 846 lines
 
 Flags: 2 formalization caveats
 

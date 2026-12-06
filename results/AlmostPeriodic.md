@@ -121,7 +121,7 @@ This module develops the impulsive transition product `ODE.impulseProd`, its uni
 
 - *theorem, close match* — Proves multiplicative cocycle identities, exponential decay bounds, and sharp Green/Cauchy estimates for impulsive differential equations. (59 declarations; Samoilenko & Perestyuk 1995)
 
-**Sources**: Weidmann 1980, *Linear operators in Hilbert spaces*; [Samoilenko & Perestyuk 1995](https://doi.org/10.1142/2892), *Impulsive Differential Equations*
+**Sources**: [Weidmann 1980](https://doi.org/10.1007/978-1-4612-6027-1), *Linear Operators in Hilbert Spaces*; [Samoilenko & Perestyuk 1995](https://doi.org/10.1142/2892), *Impulsive Differential Equations*
 
 
 ### Impulsive Halanay-Type Delay Differential Inequalities

@@ -1,4 +1,4 @@
-# Mv Polynomial
+# Multivariate Polynomial
 
 Area `PaperLib.Analysis.MvPolynomial` of DeepMind's PaperLib: 51 modules, 1,613 public theorems, 254 definitions.
 

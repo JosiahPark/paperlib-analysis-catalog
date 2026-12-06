@@ -1,6 +1,6 @@
 # Fourier — AbelSeries – BohrWiener
 
-Area `PaperLib.Analysis.Fourier` of DeepMind's PaperLib: 784 modules, 26,255 public theorems, 4,888 definitions. This file is part 1 of 10 (80 modules).
+Area `PaperLib.Analysis.Fourier` of DeepMind's PaperLib: 784 modules, 26,216 public theorems, 4,888 definitions. This file is part 1 of 10 (80 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -193,7 +193,7 @@ This module develops the smooth compactly supported test-function space $C_c^\in
 
 - *theorem, close match* — Establishes Hilbert-space inner products, canonical commutation relations, integration-by-parts symmetry, and smooth punctured-plane operator identities. (40 declarations; Gazeau, Koide & Murenzi 2020)
 
-**Sources**: Hörmander 2003, *The analysis of linear partial differential operators. I: Distribution theory and Fourier analysis*; [Gazeau, Koide & Murenzi 2020](https://doi.org/10.1007/s43036-020-00039-9), *2-D covariant affine integral quantization(s)*
+**Sources**: [Hörmander 2003](https://doi.org/10.1007/978-3-642-61497-2), *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*; [Gazeau, Koide & Murenzi 2020](https://doi.org/10.1007/s43036-020-00039-9), *2-D covariant affine integral quantization(s)*
 
 
 ### Unitary Irreducible Representation of $\mathrm{SIM}(2)$ on the Punctured Plane

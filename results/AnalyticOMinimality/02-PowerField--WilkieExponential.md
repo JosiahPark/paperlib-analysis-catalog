@@ -1,4 +1,4 @@
-# Analytic O Minimality — PowerField – WilkieExponential
+# Analytic O-Minimality — PowerField – WilkieExponential
 
 Area `PaperLib.Analysis.AnalyticOMinimality` of DeepMind's PaperLib: 176 modules, 3,663 public theorems, 995 definitions. This file is part 2 of 2 (87 modules).
 

@@ -1,6 +1,6 @@
 # Locally Convex — PowerSeriesSpace – WeightedSequence
 
-Area `PaperLib.Analysis.LocallyConvex` of DeepMind's PaperLib: 390 modules, 13,372 public theorems, 3,234 definitions. This file is part 7 of 7 (44 modules).
+Area `PaperLib.Analysis.LocallyConvex` of DeepMind's PaperLib: 390 modules, 13,367 public theorems, 3,234 definitions. This file is part 7 of 7 (44 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 

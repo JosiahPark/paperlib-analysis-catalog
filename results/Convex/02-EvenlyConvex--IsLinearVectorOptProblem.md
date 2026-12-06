@@ -1,6 +1,6 @@
 # Convex — EvenlyConvex – IsLinearVectorOptProblem
 
-Area `PaperLib.Analysis.Convex` of DeepMind's PaperLib: 246 modules, 9,974 public theorems, 932 definitions. This file is part 2 of 5 (39 modules).
+Area `PaperLib.Analysis.Convex` of DeepMind's PaperLib: 246 modules, 9,918 public theorems, 932 definitions. This file is part 2 of 5 (39 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -10,7 +10,7 @@ Area `PaperLib.Analysis.Convex` of DeepMind's PaperLib: 246 modules, 9,974 publi
 | `EvenlyConvex/Conjugate` | 105 | Generalized $c$-Conjugation, $e'$-Convexity, and Fenchel–Moreau Duality |
 | `EvenlyConvex/Function` | 11 | Evenly Convex Extended-Real Functions: Separation, Hull Comparison, and Witnesses |
 | `EvenlyConvex/Sets` | 87 | Evenly Convex Sets, Functions, and Hulls |
-| `ExpEnvelope` | 25 | Convex Secant Envelopes for `Real.exp` and Lambert $W$ Gap Thresholds |
+| `ExpEnvelope` | 5 | Convex Secant Envelopes for `Real.exp` and Lambert $W$ Gap Thresholds |
 | `FenchelIntrinsic` | 3 | Finite-Dimensional Convex Separation and Relative-Interior Fenchel–Rockafellar Duality |
 | `FenchelRockafellar` | 41 | Fenchel–Rockafellar Strong Duality and Moreau–Rockafellar Subdifferential Calculus |
 | `FiniteDimConvergence` | 9 | Locally Uniform Convergence of Convex Functions on Finite-Dimensional Spaces |
@@ -163,7 +163,7 @@ A subset `C` of a real topological vector space `E` is *evenly convex* (Fenchel,
 
 ### Convex Secant Envelopes for `Real.exp` and Lambert $W$ Gap Thresholds
 
-`PaperLib.Analysis.Convex.ExpEnvelope` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Convex/ExpEnvelope.lean) · 25 public theorems · 3 definitions · 485 lines
+`PaperLib.Analysis.Convex.ExpEnvelope` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Convex/ExpEnvelope.lean) · 5 public theorems · 3 definitions · 485 lines
 
 Flags: 2 formalization caveats
 

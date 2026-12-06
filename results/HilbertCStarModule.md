@@ -1,4 +1,4 @@
-# Hilbert C* Module
+# Hilbert C*-Module
 
 Area `PaperLib.Analysis.HilbertCStarModule` of DeepMind's PaperLib: 8 modules, 188 public theorems, 25 definitions.
 

@@ -1,6 +1,6 @@
 # PDE — BochnerIdentity – CollisionInvariant
 
-Area `PaperLib.Analysis.PDE` of DeepMind's PaperLib: 1,823 modules, 47,457 public theorems, 9,470 definitions. This file is part 2 of 21 (98 modules).
+Area `PaperLib.Analysis.PDE` of DeepMind's PaperLib: 1,823 modules, 47,452 public theorems, 9,470 definitions. This file is part 2 of 21 (98 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -1952,7 +1952,7 @@ This module establishes ball-uniform local classical solvability (`0 ≤ α`) fo
 - `PaperLib.Analysis.PDE.le_on_closure_of_eLpNorm_top_le`: pointwise upper bound on `closure Ω` from `L^∞(Ω)` control of a continuous function.
 - `PaperLib.Analysis.PDE.exists_local_classical_chemotaxis_connected_nonneg`: ball-uniform local classical solvability on smooth connected domains for `0 ≤ α`.
 
-**Sources**: [Horstmann & Winkler 2004](https://doi.org/10.1016/j.jde.2004.10.022), *Boundedness vs. blow-up in a chemotaxis system*; [Amann 1993](https://zbmath.org/?q=an:0819.35001), *Nonhomogeneous linear and quasilinear elliptic and parabolic boundary value problems*
+**Sources**: [Horstmann & Winkler 2004](https://doi.org/10.1016/j.jde.2004.10.022), *Boundedness vs. blow-up in a chemotaxis system*; [Amann 1993](https://doi.org/10.1007/978-3-663-11336-2_1), *Nonhomogeneous Linear and Quasilinear Elliptic and Parabolic Boundary Value Problems*
 
 
 ### Connected-Component Decomposition and Chemotaxis Gluing on Smooth Bounded Domains
@@ -2041,7 +2041,7 @@ This module upgrades ball-uniform local classical solvability (`ClassicalBootstr
 - `PaperLib.Analysis.PDE.chemotaxis_wellposedness_connected_nonneg`: maximal classical well-posedness and `L^∞ × W^{1,q}` blow-up alternative on smooth connected domains for `0 ≤ α`.
 - `PaperLib.Analysis.PDE.chemotaxis_wellposedness_connected`: maximal classical well-posedness and `L^∞ × W^{1,q}` blow-up alternative on smooth connected domains for arbitrary `α : ℝ`.
 
-**Sources**: [Horstmann & Winkler 2004](https://doi.org/10.1016/j.jde.2004.10.022), *Boundedness vs. blow-up in a chemotaxis system*; [Amann 1993](https://zbmath.org/?q=an:0819.35001), *Nonhomogeneous linear and quasilinear elliptic and parabolic boundary value problems*
+**Sources**: [Horstmann & Winkler 2004](https://doi.org/10.1016/j.jde.2004.10.022), *Boundedness vs. blow-up in a chemotaxis system*; [Amann 1993](https://doi.org/10.1007/978-3-663-11336-2_1), *Nonhomogeneous Linear and Quasilinear Elliptic and Parabolic Boundary Value Problems*
 
 
 ### Scalar-Duality Neumann Heat Duhamel Bounds and Morrey Supremum Control

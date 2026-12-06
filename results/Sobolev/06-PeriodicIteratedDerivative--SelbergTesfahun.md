@@ -2071,7 +2071,7 @@ Constructs the bounded linear $W^{1,2}(\Omega) \to L^2([p, q], \mathcal{H}^1)$ S
 - `PaperLib.Analysis.Sobolev.segmentTraceCLM_ae_eq_of_same_side_subset`, `PaperLib.Analysis.Sobolev.segmentTraceCLM_eq_of_same_side`: independence of the interior triangle apex on the same side of the supporting line (and restriction to subsegments).
 - `PaperLib.Analysis.Sobolev.segmentTraceCLM_eq_of_two_sided`: trace continuity across an interior open line segment lying inside `Ω`.
 
-**Sources**: Evans 2010, *Partial Differential Equations*; Brezis 2011, *Functional Analysis, Sobolev Spaces and Partial Differential Equations*; Adams & Fournier 2003, *Sobolev Spaces*
+**Sources**: [Evans 2010](https://doi.org/10.1090/gsm/019), *Partial Differential Equations*; Brezis 2011, *Functional Analysis, Sobolev Spaces and Partial Differential Equations*; Adams & Fournier 2003, *Sobolev Spaces*
 
 
 ### Selberg–Tesfahun Trilinear Sobolev Product Estimates in One Dimension

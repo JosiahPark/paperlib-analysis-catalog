@@ -2,12 +2,12 @@ area,name,modules,public_theorems,all_theorems,definitions,megatheorems,megatheo
 AbstractConvexity,Abstract Convexity,8,513,538,93,0,0,7102
 AlmostPeriodic,Almost Periodic,9,379,490,49,0,0,10343
 Analytic,Analytic,41,1517,1897,214,0,0,40389
-AnalyticOMinimality,Analytic O Minimality,176,3663,5256,995,0,9,174209
+AnalyticOMinimality,Analytic O-Minimality,176,3663,5256,995,0,9,174209
 AnisotropicOrlicz,Anisotropic Orlicz,9,290,369,44,0,0,8411
-Approximation,Approximation,233,7552,10491,1379,1,7,226593
-Asymptotics,Asymptotics,139,3883,5241,426,0,0,124745
+Approximation,Approximation,233,7525,10491,1379,1,7,226593
+Asymptotics,Asymptotics,139,3825,5241,426,0,0,124745
 BallCovering,Ball Covering,2,118,141,13,0,0,2301
-BanachAlgebra,Banach Algebra,52,1977,2497,461,0,0,48572
+BanachAlgebra,Banach Algebra,52,1957,2497,461,0,0,48572
 BanachHolomorphic,Banach Holomorphic,7,142,207,23,0,0,6141
 BanachIdeal,Banach Ideal,11,445,545,100,0,0,11875
 BanachLattice,Banach Lattice,26,1300,1538,196,0,0,27035
@@ -27,23 +27,23 @@ BoxIntegral,Box Integral,6,222,247,11,0,0,4672
 BrouwerDegree,Brouwer Degree,9,154,221,45,0,0,7214
 C0DirectSum,C0 Direct Sum,5,109,139,32,1,6,4337
 C1Vanishing,C1 Vanishing,2,97,108,17,0,0,1776
-CStarAlgebra,C* Algebra,242,9079,11847,2511,3,20,240292
-CStarCategory,C* Category,16,1512,1635,385,0,0,21348
-CStarModelTheory,C* Model Theory,22,713,1129,296,0,0,22061
+CStarAlgebra,C*-Algebra,242,9079,11847,2511,3,20,240292
+CStarCategory,C*-Category,16,1512,1635,385,0,0,21348
+CStarModelTheory,C*-Model Theory,22,713,1129,296,0,0,22061
 Calculus,Calculus,236,8988,10912,1347,3,14,201609
 CalculusOfVariations,Calculus Of Variations,66,1906,2481,338,0,0,65630
 CantorDyadicGroup,Cantor Dyadic Group,7,270,461,52,0,0,6988
 Coagulation,Coagulation,17,487,638,97,0,0,19162
 CompactAbelianProjection,Compact Abelian Projection,8,260,367,35,0,0,9984
 CompletelyMonotone,Completely Monotone,19,689,864,66,0,0,16437
-Complex,Complex,910,28757,39078,4356,6,36,875907
+Complex,Complex,910,28750,39078,4356,6,36,875907
 ComplexHessian,Complex Hessian,16,376,525,49,0,0,16685
 CompressibleEuler,Compressible Euler,20,1320,1473,301,0,0,20176
-CompressibleNavierStokes,Compressible Navier Stokes,21,449,571,77,0,0,17752
+CompressibleNavierStokes,Compressible Navier Stokes,21,432,571,77,0,0,17752
 ConservationLaw,Conservation Law,26,776,1122,147,0,0,24284
 ContinuousFrame,Continuous Frame,14,1101,1208,166,0,0,15064
 Contour,Contour,18,757,912,63,0,0,14916
-Convex,Convex,246,9974,11769,932,0,0,218985
+Convex,Convex,246,9918,11769,932,0,0,218985
 ConvexPolyhedronSobolev,Convex Polyhedron Sobolev,10,258,419,76,0,0,9685
 Convolution,Convolution,35,1465,1823,184,0,0,31856
 CoronaCauchyBeltrami,Corona Cauchy Beltrami,216,3290,4958,718,0,8,211473
@@ -53,7 +53,7 @@ CrouzeixTheorem,Crouzeix Theorem,1,28,29,2,0,0,616
 CylinderFunction,Cylinder Function,8,176,358,23,0,0,8492
 DeBrangesRovnyak,De Branges Rovnyak,12,440,643,92,0,0,11879
 DegenerateExponential,Degenerate Exponential,1,29,32,2,0,0,461
-DelayDifferential,Delay Differential,19,668,915,79,0,0,18150
+DelayDifferential,Delay Differential,19,639,915,79,0,0,18150
 DifferenceEquation,Difference Equation,31,1693,2098,206,0,0,34700
 DirectionalMaximal,Directional Maximal,9,532,637,91,0,0,10272
 DirichletForm,Dirichlet Form,23,726,1073,220,0,0,23502
@@ -79,19 +79,19 @@ ErgodicDualityPrinciple,Ergodic Duality Principle,6,241,271,23,0,0,4058
 ExtensibleCurrent,Extensible Current,12,381,664,148,0,0,13337
 FiniteFieldRestriction,Finite Field Restriction,16,511,688,70,0,0,16910
 FirstOrderElliptic,First Order Elliptic,2,127,151,25,0,0,2585
-FixedPoint,Fixed Point,62,2183,2511,237,0,0,49195
+FixedPoint,Fixed Point,62,2172,2511,237,0,0,49195
 FixedTimeDifferentiator,Fixed Time Differentiator,9,132,233,32,0,0,9218
 FluidKinetic,Fluid Kinetic,1,90,92,29,0,0,1473
 FluidVortexInstability,Fluid Vortex Instability,6,357,394,54,0,0,5897
 FockSpace,Fock Space,13,758,914,114,0,0,14122
 FormalizedPaper,Formalized Paper,6,194,207,16,0,0,4121
-Fourier,Fourier,784,26255,36192,4888,1,26,769088
+Fourier,Fourier,784,26216,36192,4888,1,26,769088
 FourierRestriction,Fourier Restriction,18,314,475,54,0,0,17863
 FoxWright,Fox Wright,14,416,577,67,0,0,13337
-FractionalCalculus,Fractional Calculus,95,3869,4891,423,0,0,91946
+FractionalCalculus,Fractional Calculus,95,3835,4891,423,0,0,91946
 FractionalEvolution,Fractional Evolution,20,643,832,93,0,0,19188
 FractionalKineticKernel,Fractional Kinetic Kernel,10,305,432,59,0,0,11685
-FractionalPLaplacian,Fractional P Laplacian,8,203,301,30,0,0,7138
+FractionalPLaplacian,Fractional p-Laplacian,8,203,301,30,0,0,7138
 FractionalPrimitiveEquations,Fractional Primitive Equations,14,375,546,87,0,0,12443
 FractionalSobolev,Fractional Sobolev,119,3327,4532,616,6,30,128383
 FrameRetrieval,Frame Retrieval,11,228,328,78,0,0,6490
@@ -100,14 +100,14 @@ FredholmDeterminant,Fredholm Determinant,18,457,753,72,0,0,18389
 FreeBoundary,Free Boundary,16,414,580,123,0,0,13698
 FrequencyEnvelope,Frequency Envelope,14,339,474,50,0,0,12533
 FunctionSpace,Function Space,87,2855,3635,537,0,0,86442
-FunctionalEquation,Functional Equation,38,1248,1550,143,0,0,30909
+FunctionalEquation,Functional Equation,38,1225,1550,143,0,0,30909
 FunctionalSpaces,Functional Spaces,50,1867,2502,324,0,0,54798
 Gabor,Gabor,52,1982,2808,318,0,0,54319
 GammaRadonifying,Gamma Radonifying,21,323,529,74,0,0,23324
 GeneralizedFrame,Generalized Frame,8,426,461,44,0,0,5878
 GibbsMeasuresAs,Gibbs Measures As,7,341,383,24,0,0,6344
 GradientFlow,Gradient Flow,23,403,539,24,0,0,18728
-GraphCStarAlgebra,Graph C* Algebra,6,334,428,102,0,0,5697
+GraphCStarAlgebra,Graph C*-Algebra,6,334,428,102,0,0,5697
 GreedyBasis,Greedy Basis,14,739,866,170,0,0,14006
 GromovHyperbolicDomains,Gromov Hyperbolic Domains,17,544,656,56,0,0,16461
 Harmonic,Harmonic,22,483,583,54,0,0,15040
@@ -118,7 +118,7 @@ HeisenbergHeat,Heisenberg Heat,14,436,659,71,0,0,14061
 HerzSpace,Herz Space,12,386,501,40,0,0,13607
 HigherOrderElliptic,Higher Order Elliptic,26,421,820,141,0,0,26353
 HigherOrderSelfAdjoint,Higher Order Self Adjoint,3,138,162,8,0,0,2463
-HilbertCStarModule,Hilbert C* Module,8,188,207,25,0,0,5399
+HilbertCStarModule,Hilbert C*-Module,8,188,207,25,0,0,5399
 Holder,Holder,69,3236,3922,633,3,13,63797
 HomogeneousGroup,Homogeneous Group,16,649,857,139,0,0,16609
 HomogeneousHardy,Homogeneous Hardy,7,211,291,41,0,0,6776
@@ -128,7 +128,7 @@ IncompressibleNavierStokesRegularity,Incompressible Navier Stokes Regularity,69,
 Infratype,Infratype,8,184,248,29,0,0,7319
 InftyProjection,Infty Projection,1,34,36,4,0,0,1130
 InnerFunctionRegularity,Inner Function Regularity,16,338,587,123,0,0,13949
-InnerProductSpace,Inner Product Space,327,14402,17047,2116,0,0,289156
+InnerProductSpace,Inner Product Space,327,14373,17047,2116,0,0,289156
 IntegralEquation,Integral Equation,59,2379,2984,289,0,0,56297
 IntegralOperator,Integral Operator,26,778,1105,109,0,0,26435
 Interlacing,Interlacing,15,589,915,63,0,0,15605
@@ -146,16 +146,16 @@ LiebThirring,Lieb Thirring,14,327,567,82,1,8,13328
 LinearCanonicalTransform,Linear Canonical Transform,14,734,1014,154,0,0,15684
 LipschitzExtension,Lipschitz Extension,8,165,295,45,0,0,6408
 LipschitzFree,Lipschitz Free,11,346,387,70,0,0,7633
-LipschitzMaxwellRegularity,Lipschitz Maxwell Regularity,104,1563,2725,471,0,0,107874
+LipschitzMaxwellRegularity,Lipschitz Maxwell Regularity,104,1540,2725,471,0,0,107874
 LipschitzSelection,Lipschitz Selection,6,229,284,38,1,6,5700
 LocallyCompactQuantumGroups,Locally Compact Quantum Groups,19,1090,1213,145,0,0,15088
-LocallyConvex,Locally Convex,390,13372,15199,3234,0,0,342203
+LocallyConvex,Locally Convex,390,13367,15199,3234,0,0,342203
 LongRangeQuantumDynamics,Long Range Quantum Dynamics,11,216,342,42,0,0,13432
-MIsometry,M Isometry,4,147,176,16,0,0,3030
+MIsometry,m-Isometry,4,147,176,16,0,0,3030
 MacdonaldPolynomialsAt,Macdonald Polynomials At,9,226,284,22,0,0,5419
 MagneticSchrodinger,Magnetic Schrodinger,12,643,829,161,0,0,13333
 MarkusYamabe,Markus Yamabe,2,71,83,9,1,9,1289
-Matrix,Matrix,658,22658,29865,2550,0,0,593848
+Matrix,Matrix,658,22652,29865,2550,0,0,593848
 MatrixWeight,Matrix Weight,8,414,500,110,0,0,8422
 MaximalDuality,Maximal Duality,8,211,342,31,0,0,10068
 MeanInequalities,Mean Inequalities,15,516,640,34,0,0,12467
@@ -171,7 +171,7 @@ ModularSpace,Modular Space,8,421,464,48,0,0,6336
 Mulholland,Mulholland,4,231,253,36,0,0,4106
 MumfordShah,Mumford Shah,11,320,390,39,0,0,8788
 MusielakSobolev,Musielak Sobolev,13,489,595,87,0,0,14243
-MvPolynomial,Mv Polynomial,51,1613,2159,254,0,0,45517
+MvPolynomial,Multivariate Polynomial,51,1613,2159,254,0,0,45517
 NestAlgebra,Nest Algebra,7,434,490,53,0,0,6611
 Nevanlinna,Nevanlinna,71,1630,2640,185,1,6,73681
 NonAbelianRadonTransform,Non Abelian Radon Transform,3,143,189,20,1,7,3038
@@ -181,10 +181,10 @@ NonlinearParabolicRegularity,Nonlinear Parabolic Regularity,227,3000,5089,897,0,
 NonlinearPotentialPDE,Nonlinear Potential PDE,224,3187,5072,553,0,0,231643
 NormaloidOperator,Normaloid Operator,10,437,510,63,0,0,8495
 Normed,Normed,362,12139,15015,2266,3,39,320787
-NormedSpace,Normed Space,107,3487,4353,542,0,0,94116
-ODE,ODE,761,24212,32116,3718,0,0,750457
+NormedSpace,Normed Space,107,3464,4353,542,0,0,94116
+ODE,ODE,761,24123,32116,3718,0,0,750457
 Octonion,Octonion,9,508,576,87,0,0,8556
-OperatorAlgebraClassification,Operator Algebra Classification,237,5679,7969,1773,0,1,251689
+OperatorAlgebraClassification,Operator Algebra Classification,237,5675,7969,1773,0,1,251689
 OperatorAlgebras,Operator Algebras,93,3980,4976,1203,0,0,95543
 OperatorAmenability,Operator Amenability,1,3,31,5,0,0,633
 OperatorBV,Operator BV,17,344,509,73,0,0,13157
@@ -195,9 +195,9 @@ OperatorSpace,Operator Space,72,2592,3312,639,0,0,70860
 OperatorSystem,Operator System,11,238,382,72,0,0,12948
 OperatorTheory,Operator Theory,73,2490,3197,387,0,0,64759
 OrliczSobolev,Orlicz Sobolev,12,428,534,104,0,0,12626
-OrthogonalPolynomials,Orthogonal Polynomials,343,12163,16529,1660,3,12,326617
-PDE,PDE,1823,47457,69219,9470,49,149,1836976
-PainleveI,Painleve I,6,119,174,27,0,0,5068
+OrthogonalPolynomials,Orthogonal Polynomials,343,12118,16529,1660,3,12,326617
+PDE,PDE,1823,47452,69219,9470,49,149,1836976
+PainleveI,Painlevé I,6,119,174,27,0,0,5068
 ParabolicCauchyRegularity,Parabolic Cauchy Regularity,48,867,1316,144,0,11,46943
 ParabolicDirichlet,Parabolic Dirichlet,13,237,357,44,0,0,14618
 ParabolicEllipticSchauder,Parabolic Elliptic Schauder,59,1061,1444,232,0,5,53990
@@ -213,8 +213,8 @@ PlanarHamiltonian,Planar Hamiltonian,18,953,1254,95,0,0,20018
 PolyaSchur,Polya Schur,10,186,295,41,0,0,6912
 PolydiscDirichletSpace,Polydisc Dirichlet Space,18,302,464,67,0,0,15310
 PolyhedralBanach,Polyhedral Banach,15,657,821,85,0,0,14421
-PolyhedralSteklovRegularity,Polyhedral Steklov Regularity,47,721,1151,122,0,4,47251
-Polynomial,Polynomial,112,3245,4536,419,0,0,98468
+PolyhedralSteklovRegularity,Polyhedral Steklov Regularity,47,709,1151,122,0,4,47251
+Polynomial,Polynomial,112,3238,4536,419,0,0,98468
 PorousMedium,Porous Medium,24,816,1016,112,1,12,27534
 PositiveDefinite,Positive Definite,59,2106,2629,348,0,0,54572
 PositiveHomogeneous,Positive Homogeneous,6,270,321,25,0,0,6975
@@ -227,9 +227,9 @@ PrimitiveEquations,Primitive Equations,65,1480,1832,284,0,0,65977
 ProductAnova,Product Anova,3,236,258,36,0,0,3348
 PseudoParabolic,Pseudo Parabolic,9,226,412,49,0,0,10538
 Pseudodifferential,Pseudodifferential,32,610,916,107,0,0,30696
-PseudodifferentialHyperbolic,Pseudodifferential Hyperbolic,78,1556,2296,394,0,0,84698
-QCalculus,Q Calculus,69,2230,3218,304,0,0,65363
-QDifference,Q Difference,14,373,538,83,0,0,12554
+PseudodifferentialHyperbolic,Pseudodifferential Hyperbolic,78,1555,2296,394,0,0,84698
+QCalculus,q-Calculus,69,2174,3218,304,0,0,65363
+QDifference,q-Difference,14,373,538,83,0,0,12554
 QuantitativeRates,Quantitative Rates,7,127,139,14,0,0,3079
 QuantitativeRectifiability,Quantitative Rectifiability,90,1822,2167,417,0,0,87285
 QuantumSpin,Quantum Spin,13,376,596,117,0,0,14200
@@ -239,7 +239,7 @@ QuasilinearElliptic,Quasilinear Elliptic,7,57,150,35,0,0,7237
 Quasiregular,Quasiregular,8,298,391,53,0,0,8984
 Quaternion,Quaternion,15,760,854,74,0,0,12347
 RadonTransform,Radon Transform,38,1495,1824,172,0,0,31928
-Real,Real,35,1580,1938,135,0,0,31247
+Real,Real,35,1579,1938,135,0,0,31247
 ReproducingKernel,Reproducing Kernel,35,1402,1819,283,0,0,36727
 RetardedLayerPotential,Retarded Layer Potential,9,93,181,23,1,5,6466
 RiemannStieltjes,Riemann Stieltjes,2,178,193,14,0,0,2653
@@ -254,7 +254,7 @@ SemigroupMultiplier,Semigroup Multiplier,34,512,701,96,0,0,32124
 Semigroups,Semigroups,135,4057,5390,667,0,0,139475
 SemilinearEllipticSplitting,Semilinear Elliptic Splitting,45,487,1443,141,0,2,43599
 SequenceSpace,Sequence Space,113,4981,5951,858,0,0,103434
-SeveralComplexVariables,Several Complex Variables,152,3613,5180,594,0,0,145701
+SeveralComplexVariables,Several Complex Variables,152,3548,5180,594,0,0,145701
 SeveralComplexVariablesDbar,Several Complex Variables Dbar,96,1652,2472,344,0,0,93973
 SidonSet,Sidon Set,8,172,245,43,0,0,6252
 SigmoidalNetwork,Sigmoidal Network,1,77,78,10,0,0,1141
@@ -264,10 +264,10 @@ SineType,Sine Type,2,53,67,4,0,0,2186
 SingularSturmLiouville,Singular Sturm Liouville,10,258,435,33,0,0,10709
 Sobolev,Sobolev,752,22730,31560,4721,3,3,734614
 SobolevSymmetrization,Sobolev Symmetrization,19,346,705,82,0,0,22031
-SpecialFunctions,Special Functions,925,24980,36929,2699,0,0,794611
+SpecialFunctions,Special Functions,925,24958,36929,2699,0,0,794611
 SpecificLimits,Specific Limits,16,498,595,46,0,0,11570
-Spectral,Spectral,356,11778,16080,2196,11,30,341975
-SqrtRegularity,Sqrt Regularity,1,7,10,0,0,0,577
+Spectral,Spectral,356,11732,16080,2196,11,30,341975
+SqrtRegularity,Square-Root Regularity,1,7,10,0,0,0,577
 StarAlgebra,Star Algebra,14,647,761,115,0,0,11665
 StarCone,Star Cone,1,61,63,4,0,0,940
 StarShapedSobolev,Star Shaped Sobolev,1,4,5,0,0,0,228
@@ -310,9 +310,9 @@ VonNeumannAlgebra,Von Neumann Algebra,103,3090,4723,807,5,9,104240
 VortexFilament,Vortex Filament,16,816,1069,167,0,0,17567
 WalshFourier,Walsh Fourier,10,318,392,52,0,0,9923
 WalshSeries,Walsh Series,9,449,586,69,0,0,9064
-Wave,Wave,47,1211,1791,230,0,0,45146
+Wave,Wave,47,1209,1791,230,0,0,45146
 WaveletMRA,Wavelet MRA,9,413,519,76,0,0,9044
 WeakSeries,Weak Series,1,49,58,4,0,0,944
 WeylPhaseSpace,Weyl Phase Space,14,421,657,105,0,0,14609
 WholeSpaceSchrodinger,Whole Space Schrodinger,7,139,251,36,0,0,7160
-ZTransform,Z Transform,3,221,227,14,0,0,2427
+ZTransform,Z-Transform,3,221,227,14,0,0,2427

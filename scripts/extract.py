@@ -20,13 +20,44 @@ DECL = re.compile(
     r"(?P<kw>megatheorem|theorem|lemma|def|abbrev|structure|class|inductive|instance|axiom|opaque)\b[ \t]*(?P<name>[^\s:({\[]*)",
     re.M,
 )
+# Scope openers and closers. Every PaperLib file is a `module`, where declarations are private to the file
+# unless marked `public` or placed inside a `public section` (and not marked `private` there).
+SCOPE = re.compile(
+    r"^(?:@\[[^\]]*\]\s*)*(?P<pub>public\s+)?(?:(?:noncomputable|meta)\s+)*(?P<open>section|namespace|mutual)\b"
+    r"|^(?P<close>end)\b", re.M)
+
+
+def exported_flags(code):
+    """For each DECL match in comment-stripped code, in order: (match, exported?)."""
+    events = [(m.start(), 0, m) for m in SCOPE.finditer(code)] + [(m.start(), 1, m) for m in DECL.finditer(code)]
+    events.sort(key=lambda e: (e[0], e[1]))
+    stack = []
+    out = []
+    for _pos, kind, m in events:
+        if kind == 0:
+            if m.group("close"):
+                if stack:
+                    stack.pop()
+            else:
+                inherited = stack[-1] if stack else False
+                stack.append(inherited or (m.group("open") == "section" and bool(m.group("pub"))))
+        else:
+            mods = m.group("mods")
+            in_public = stack[-1] if stack else False
+            out.append((m, "public" in mods.split() or (in_public and "private" not in mods.split())))
+    return out
+
+
 HDR = re.compile(r"\s*(?P<attrs>(?:@\[[^\]]*\]\s*)*)(?P<mods>(?:" + MODS + r"\s+)*)"
                  r"(?P<kw>megatheorem|theorem|lemma|def|abbrev|structure|class|inductive|instance)\b[ \t]*(?P<name>[^\s:({\[]*)")
 BOLD = re.compile(r"\s*\*\*(.+?)\*\*", re.S)
 
 
 def named_decls(text):
-    """Declarations whose docstring opens with a bold title: [kw, name, title, line, private, megacor, rest]."""
+    """Declarations whose docstring opens with a bold title: [kw, name, title, line, private, megacor, rest].
+
+    The caller replaces the `private` flag with "not exported" once scopes are known.
+    """
     out = []
     pos = 0
     line = 1
@@ -283,15 +314,20 @@ def process(rel):
     megacor = []
     axioms = []
     pub = []
-    for m in DECL.finditer(code):
+    exported = {}
+    exported_names = set()
+    for m, is_exported in exported_flags(code):
         kw = m.group("kw")
         name = m.group("name").rstrip(".")
         counts[kw] = counts.get(kw, 0) + 1
         is_private = "private" in m.group("mods")
         if is_private:
             private[kw] = private.get(kw, 0) + 1
-        elif name and kw in ("theorem", "megatheorem", "def", "structure", "class", "inductive", "abbrev") and len(pub) < 40:
-            pub.append(name)
+        if is_exported:
+            exported[kw] = exported.get(kw, 0) + 1
+            exported_names.add((kw, name))
+            if name and kw in ("theorem", "megatheorem", "def", "structure", "class", "inductive", "abbrev") and len(pub) < 40:
+                pub.append(name)
         attrs = m.group("attrs")
         if "megatheorem_corollary" in attrs:
             megacor.append(name)
@@ -347,6 +383,7 @@ def process(rel):
         "names": names,
         "counts": counts,
         "private": private,
+        "exported": exported,
         "mega": mega,
         "megacor": megacor,
         "pub": pub,
@@ -355,7 +392,7 @@ def process(rel):
         "imports": imp,
         "paperlib_imports": plib,
         "sorry": len(re.findall(r"\bsorry\b", code)),
-        "named": named_decls(text),
+        "named": [x[:4] + [(x[0], x[1]) not in exported_names] + x[5:] for x in named_decls(text)],
         "ann": ann,
     }
 

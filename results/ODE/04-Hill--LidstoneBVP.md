@@ -1,6 +1,6 @@
 # ODE — Hill – LidstoneBVP
 
-Area `PaperLib.Analysis.ODE` of DeepMind's PaperLib: 761 modules, 24,212 public theorems, 3,718 definitions. This file is part 4 of 10 (83 modules).
+Area `PaperLib.Analysis.ODE` of DeepMind's PaperLib: 761 modules, 24,123 public theorems, 3,718 definitions. This file is part 4 of 10 (83 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 

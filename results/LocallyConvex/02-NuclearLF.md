@@ -1,6 +1,6 @@
 # Locally Convex — NuclearLF
 
-Area `PaperLib.Analysis.LocallyConvex` of DeepMind's PaperLib: 390 modules, 13,372 public theorems, 3,234 definitions. This file is part 2 of 7 (78 modules).
+Area `PaperLib.Analysis.LocallyConvex` of DeepMind's PaperLib: 390 modules, 13,367 public theorems, 3,234 definitions. This file is part 2 of 7 (78 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -28,7 +28,7 @@ Area `PaperLib.Analysis.LocallyConvex` of DeepMind's PaperLib: 390 modules, 13,3
 | `NuclearLF/SecC_1_5/QuotientLifting` | 12 | Closed-Sum Detection of Limit Subspaces and Bounded-Set Lifting for Strict LF Quotients |
 | `NuclearLF/SecC_1_5/SchwartzLifting` | 8 | Quotient Permanence of Schwartz Spaces and Compact/Bounded Lifting in Fréchet–Schwartz Spaces |
 | `NuclearLF/SecC_1_5/StrictInductive` | 52 | Strict Inductive Limits and LF-Spaces |
-| `NuclearLF/SecC_1_6` | 8 | Duality and Inductive Limits |
+| `NuclearLF/SecC_1_6` | 7 | Duality and Inductive Limits |
 | `NuclearLF/SecC_1_6/DualIsomorphism` | 12 | Weak and Strong Dual Isomorphisms for Countable Inductive Limits |
 | `NuclearLF/SecC_1_6/InductiveLimit` | 45 | Countable Locally Convex Inductive Limits and General Dual Projective Limits |
 | `NuclearLF/SecC_1_6/SeminormExtension` | 13 | Continuous Seminorm Extension, Complete Embeddings, and Bornology Helpers |
@@ -527,7 +527,7 @@ Countable strict inductive limits of locally convex spaces and LF-spaces over `[
 
 ### Duality and Inductive Limits
 
-`PaperLib.Analysis.LocallyConvex.NuclearLF.SecC_1_6` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/LocallyConvex/NuclearLF/SecC_1_6.lean) · 8 public theorems · 10 definitions · 332 lines
+`PaperLib.Analysis.LocallyConvex.NuclearLF.SecC_1_6` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/LocallyConvex/NuclearLF/SecC_1_6.lean) · 7 public theorems · 10 definitions · 332 lines
 
 This module collects and assembles the duality theory for countable locally convex inductive limits over $\mathbb{K} \in \{\mathbb{R}, \mathbb{C}\}$:
 

@@ -1,6 +1,6 @@
 # Fourier — CooleyTukey – FejerRiesz
 
-Area `PaperLib.Analysis.Fourier` of DeepMind's PaperLib: 784 modules, 26,255 public theorems, 4,888 definitions. This file is part 3 of 10 (77 modules).
+Area `PaperLib.Analysis.Fourier` of DeepMind's PaperLib: 784 modules, 26,216 public theorems, 4,888 definitions. This file is part 3 of 10 (77 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -11,7 +11,7 @@ Area `PaperLib.Analysis.Fourier` of DeepMind's PaperLib: 784 modules, 26,255 pub
 | `CosinePolynomial` | 11 | Nonnegative Trigonometric Cosine Polynomials and Fourier Coefficient Bounds |
 | `CosineSeries` | 15 | Completeness of the Fourier cosine system on an interval and `W₀^⊥` mean characterization |
 | `CosineSum` | 66 | Symmetric Idempotent Exponential Sums, Cosine Sums, and the Roth–Bedert Estimate |
-| `CosineTransform` | 49 | One-Dimensional Fourier Cosine Transform, Inversion, and $C^2_c$ Regularity |
+| `CosineTransform` | 17 | One-Dimensional Fourier Cosine Transform, Inversion, and $C^2_c$ Regularity |
 | `CrystallineMeasure` | 50 | Crystalline Measures, Fourier Quasicrystals, and Variation Measures |
 | `CyclicDecimation` | 54 | Cyclotomic Galois Vanishing, Frequency Decimation, and Cyclic Repetition on `ZMod N` |
 | `CyclicPlancherel` | 57 | Cyclic Discrete Fourier Transform, Plancherel Unitarity, and Donoho–Stark Uncertainty on `ZMod L` |
@@ -200,7 +200,7 @@ This module develops real-valued symmetric idempotent exponential sums, cosine s
 
 ### One-Dimensional Fourier Cosine Transform, Inversion, and $C^2_c$ Regularity
 
-`PaperLib.Analysis.Fourier.CosineTransform` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Fourier/CosineTransform.lean) · 49 public theorems · 4 definitions · 861 lines
+`PaperLib.Analysis.Fourier.CosineTransform` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Fourier/CosineTransform.lean) · 17 public theorems · 4 definitions · 861 lines
 
 This module develops the physics-normalized one-dimensional Fourier transform (`MeasureTheory.fourierPhys1D`, `MeasureTheory.fourierPhysInv1D`), the normalized complex and real Fourier cosine transforms (`MeasureTheory.fourierCosineTransformC`, `MeasureTheory.fourierCosineTransform`), the even-extension bridge to the 1D Fourier transform, pointwise Fourier cosine inversion on `[0, ∞)`, $C^2_c$ decay and integrability criteria, and explicit Gaussian, smooth-bump, and endpoint-sharpness witnesses.
 

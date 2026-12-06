@@ -8,8 +8,9 @@ It contains material derived from that repository, which is copyright 2026
 Google LLC and the PaperLib contributors and licensed under the Apache License,
 Version 2.0 (see LICENSE). The derived material is: module titles, module
 descriptions and declaration lists taken from Lean module docstrings; Lean
-declaration names; and notes, caveats and bibliographic records taken from the
-annotations/PaperLib sidecar files.
+declaration names and the theorem titles given in declaration docstrings; and
+notes, caveats and bibliographic records taken from the annotations/PaperLib
+sidecar files.
 
 Changes made: the material was extracted by script, excerpted, truncated in
 places, reformatted as Markdown, CSV and JSON, and combined with counts computed

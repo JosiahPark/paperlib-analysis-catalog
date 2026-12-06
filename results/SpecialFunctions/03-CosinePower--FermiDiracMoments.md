@@ -1,6 +1,6 @@
 # Special Functions — CosinePower – FermiDiracMoments
 
-Area `PaperLib.Analysis.SpecialFunctions` of DeepMind's PaperLib: 925 modules, 24,980 public theorems, 2,699 definitions. This file is part 3 of 12 (78 modules).
+Area `PaperLib.Analysis.SpecialFunctions` of DeepMind's PaperLib: 925 modules, 24,958 public theorems, 2,699 definitions. This file is part 3 of 12 (78 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 

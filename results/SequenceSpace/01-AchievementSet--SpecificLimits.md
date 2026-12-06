@@ -160,7 +160,7 @@ An *M-Cantorval* (Mendes–Oliveira 1994; Guthrie–Nymann 1988) is a topologica
 
 - *theorem, close match* — Proves compactness, regularity, connected-component structure, and the Nymann-Saenz intrinsic characterization of M-Cantorvals. (28 declarations; Mendes & Oliveira 1994)
 
-**Sources**: Heinonen 2001, *Lectures on analysis on metric spaces*; [Nymann & Sáenz 2000](https://doi.org/10.4064/cm-83-1-1-4), *On a paper of Guthrie and Nymann on subsums of infinite series*; [Mendes & Oliveira 1994](https://doi.org/10.1088/0951-7715/7/2/002), *On the topological structure of the arithmetic sum of two Cantor sets*
+**Sources**: [Heinonen 2001](https://doi.org/10.1007/978-1-4613-0131-8), *Lectures on Analysis on Metric Spaces*; [Nymann & Sáenz 2000](https://doi.org/10.4064/cm-83-1-1-4), *On a paper of Guthrie and Nymann on subsums of infinite series*; [Mendes & Oliveira 1994](https://doi.org/10.1088/0951-7715/7/2/002), *On the topological structure of the arithmetic sum of two Cantor sets*
 
 
 ### Gap Geometry and the Kakeya–Hornich–Menon Theorems on Achievement Sets

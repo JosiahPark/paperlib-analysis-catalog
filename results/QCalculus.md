@@ -1,6 +1,6 @@
-# Q Calculus
+# q-Calculus
 
-Area `PaperLib.Analysis.QCalculus` of DeepMind's PaperLib: 69 modules, 2,230 public theorems, 304 definitions.
+Area `PaperLib.Analysis.QCalculus` of DeepMind's PaperLib: 69 modules, 2,174 public theorems, 304 definitions.
 
 [← All areas](../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -45,12 +45,12 @@ Area `PaperLib.Analysis.QCalculus` of DeepMind's PaperLib: 69 modules, 2,230 pub
 | `QAppell` | 75 | $q$-Appell Polynomial Sequences, Umbral Group Structure, and Determinant Formulas |
 | `QBinomial` | 54 | Complex $q$-Numbers, $q$-Binomial Theorem, and Basic Hypergeometric Convergence |
 | `QDigamma` | 18 | Jackson's Complex $q$-Digamma Function and Regularity Domain |
-| `QExponential` | 47 | Jackson $q$-Exponentials and Gauss--Jackson $q$-Binomial Power Polynomials |
+| `QExponential` | 8 | Jackson $q$-Exponentials and Gauss--Jackson $q$-Binomial Power Polynomials |
 | `QFractional` | 46 | Real $q$-Gamma API, Left-Sided $q$-Fractional Integrals, and Caputo $q$-Derivatives |
 | `QGamma` | 15 | The Complex $q$-Gamma Function and its Classical Limit |
 | `QGauss` | 38 | Finite $q$-Binomial, $q$-Chu--Vandermonde, Heine Transformation, $q$-Gauss, and Triple Product |
 | `QMittagLeffler` | 31 | The $q$-Mittag-Leffler Function |
-| `QRolle` | 27 | Jackson $q$-Integration by Parts, $q$-Rolle Theorem, and $q$-Power Difference Bounds |
+| `QRolle` | 10 | Jackson $q$-Integration by Parts, $q$-Rolle Theorem, and $q$-Power Difference Bounds |
 | `QThetaSeries` | 17 | Canonical $q$-Theta Series and Riemann's Four-Term Theta Identity |
 | `QuintupleProduct` | 17 | Watson's Quintuple Product Identity |
 | `RamanujanContinuedFraction` | 39 | Symmetric Heine Transformations and Ramanujan's General Continued Fraction |
@@ -830,7 +830,7 @@ This module extends `QCalculus.qGamma` (`PaperLib.Analysis.QCalculus.QGamma`) to
 
 ### Jackson $q$-Exponentials and Gauss--Jackson $q$-Binomial Power Polynomials
 
-`PaperLib.Analysis.QCalculus.QExponential` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/QCalculus/QExponential.lean) · 47 public theorems · 3 definitions · 757 lines
+`PaperLib.Analysis.QCalculus.QExponential` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/QCalculus/QExponential.lean) · 8 public theorems · 3 definitions · 757 lines
 
 Reusable theory of Gauss--Jackson $q$-binomial power polynomials $(x + y)_q^n$ and the two Jackson $q$-exponential functions $e_q(z)$ and $E_q(z)$, built on `QAnalogue.qInt`, `QAnalogue.qFactorial`, `QAnalogue.qBinom`, `TauCeti.qPochhammer`, `TauCeti.qPochhammerInf`, `QCalculus.qDeriv`, `PaperLib.Analysis.QCalculus.QGauss`, and `PaperLib.Analysis.QCalculus.ClassicalLimit`:
 
@@ -936,7 +936,7 @@ Foundational Layer 3 development of the two-parameter $q$-Mittag-Leffler functio
 
 ### Jackson $q$-Integration by Parts, $q$-Rolle Theorem, and $q$-Power Difference Bounds
 
-`PaperLib.Analysis.QCalculus.QRolle` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/QCalculus/QRolle.lean) · 27 public theorems · 4 definitions · 749 lines
+`PaperLib.Analysis.QCalculus.QRolle` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/QCalculus/QRolle.lean) · 10 public theorems · 4 definitions · 749 lines
 
 Extends `PaperLib.Analysis.QCalculus.Basic` and `PaperLib.Analysis.QCalculus.QFractional` with:
 

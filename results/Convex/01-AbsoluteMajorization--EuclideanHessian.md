@@ -1,6 +1,6 @@
 # Convex — AbsoluteMajorization – EuclideanHessian
 
-Area `PaperLib.Analysis.Convex` of DeepMind's PaperLib: 246 modules, 9,974 public theorems, 932 definitions. This file is part 1 of 5 (63 modules).
+Area `PaperLib.Analysis.Convex` of DeepMind's PaperLib: 246 modules, 9,918 public theorems, 932 definitions. This file is part 1 of 5 (63 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 

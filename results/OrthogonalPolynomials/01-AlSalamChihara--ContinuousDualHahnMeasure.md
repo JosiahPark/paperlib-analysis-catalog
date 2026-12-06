@@ -1,6 +1,6 @@
 # Orthogonal Polynomials — AlSalamChihara – ContinuousDualHahnMeasure
 
-Area `PaperLib.Analysis.OrthogonalPolynomials` of DeepMind's PaperLib: 343 modules, 12,163 public theorems, 1,660 definitions. This file is part 1 of 5 (66 modules).
+Area `PaperLib.Analysis.OrthogonalPolynomials` of DeepMind's PaperLib: 343 modules, 12,118 public theorems, 1,660 definitions. This file is part 1 of 5 (66 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -63,7 +63,7 @@ Area `PaperLib.Analysis.OrthogonalPolynomials` of DeepMind's PaperLib: 343 modul
 | `CircleFatou` | 6 | Fatou's Radial and Nontangential Limit Theorems on the Unit Circle |
 | `CircleMeasure` | 14 | Normalized Haar Measure and Poisson Kernel Identities on `Circle` |
 | `CircleOrthogonality` | 65 | Circle Orthogonality, Fourier–Szegő Expansion, and Forward Szegő–Levinson Theory |
-| `CircleSecondKind` | 35 | Second-Kind Orthogonal Polynomials on the Unit Circle, Wronskian, and Herglotz Identities |
+| `CircleSecondKind` | 6 | Second-Kind Orthogonal Polynomials on the Unit Circle, Wronskian, and Herglotz Identities |
 | `ClassicalLinearization` | 65 | Unit-Normalized Classical Polynomial Bases, Linearization Positivity, and Sharpness |
 | `ComplexHermite` | 77 | Iterated Planar Wirtinger Calculus and Two-Dimensional Complex Hermite Polynomials |
 | `ContinuousDualHahn` | 27 | Continuous Dual Hahn Polynomials |
@@ -1389,7 +1389,7 @@ This module develops Hilbert-space polynomial orthogonality in $L^2(\mathbb{T}, 
 
 ### Second-Kind Orthogonal Polynomials on the Unit Circle, Wronskian, and Herglotz Identities
 
-`PaperLib.Analysis.OrthogonalPolynomials.CircleSecondKind` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/OrthogonalPolynomials/CircleSecondKind.lean) · 35 public theorems · 6 definitions · 889 lines
+`PaperLib.Analysis.OrthogonalPolynomials.CircleSecondKind` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/OrthogonalPolynomials/CircleSecondKind.lean) · 6 public theorems · 6 definitions · 889 lines
 
 Flags: 4 formalization caveats
 

@@ -1,6 +1,6 @@
 # Wave
 
-Area `PaperLib.Analysis.Wave` of DeepMind's PaperLib: 47 modules, 1,211 public theorems, 230 definitions.
+Area `PaperLib.Analysis.Wave` of DeepMind's PaperLib: 47 modules, 1,209 public theorems, 230 definitions.
 
 [← All areas](../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -35,7 +35,7 @@ Area `PaperLib.Analysis.Wave` of DeepMind's PaperLib: 47 modules, 1,211 public t
 | `LorentzianEnergyMomentum` | 74 | Lorentzian Wave Energy-Momentum Formalism and Forward Timelike Symbols |
 | `MovingConeCutoff` | 18 | Smooth Moving Backward-Cone Cutoff and Eikonal Boundary-Flux Identity |
 | `NullCone` | 5 | Wavefront Set of the Euclidean Point-Source Wave Distribution |
-| `Planar/Agemi` | 11 | Agemi's Spherical Mean Lower Bound and Characteristic Coordinates |
+| `Planar/Agemi` | 9 | Agemi's Spherical Mean Lower Bound and Characteristic Coordinates |
 | `Planar/Duhamel` | 18 | Planar Wave Duhamel Operator, Inhomogeneous PDE, and Light-Cone Uniqueness |
 | `Planar/LinearEstimate` | 4 | Hörmander–Lindblad–IKTW Pointwise Decay Estimate for Planar Linear Waves |
 | `Planar/Poisson` | 27 | Planar Poisson Wave Operator, Method of Descent, and Classical Cauchy Problem |
@@ -708,7 +708,7 @@ This module defines the punctured forward Euclidean null-cone cotangent bundle `
 
 ### Agemi's Spherical Mean Lower Bound and Characteristic Coordinates
 
-`PaperLib.Analysis.Wave.Planar.Agemi` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Wave/Planar/Agemi.lean) · 11 public theorems · 2 definitions · 1,463 lines
+`PaperLib.Analysis.Wave.Planar.Agemi` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Wave/Planar/Agemi.lean) · 9 public theorems · 2 definitions · 1,463 lines
 
 In two spatial dimensions `EuclideanSpace ℝ (Fin 2)`, taking the origin-centered spherical mean `TauCeti.sphericalMean` of the planar wave Duhamel operator `PlanarWave.waveDuhamel2D v · t` over a circle of radius `r` yields a radial-time lower bound over the characteristic triangle `PlanarWave.agemiCharDomain k r t`:
 

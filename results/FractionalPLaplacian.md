@@ -1,4 +1,4 @@
-# Fractional P Laplacian
+# Fractional p-Laplacian
 
 Area `PaperLib.Analysis.FractionalPLaplacian` of DeepMind's PaperLib: 8 modules, 203 public theorems, 30 definitions.
 

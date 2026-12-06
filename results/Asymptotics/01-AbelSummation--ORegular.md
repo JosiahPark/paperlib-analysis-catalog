@@ -1,6 +1,6 @@
 # Asymptotics — AbelSummation – ORegular
 
-Area `PaperLib.Analysis.Asymptotics` of DeepMind's PaperLib: 139 modules, 3,883 public theorems, 426 definitions. This file is part 1 of 2 (86 modules).
+Area `PaperLib.Analysis.Asymptotics` of DeepMind's PaperLib: 139 modules, 3,825 public theorems, 426 definitions. This file is part 1 of 2 (86 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 

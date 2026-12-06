@@ -194,7 +194,7 @@ Continuous representatives of 2D Beppo–Levi distributions `u ∈ BL_2(E, ℂ)`
 
 - *theorem, close match* — Establishes L^2 dyadic annulus criteria, continuity of planar Beppo-Levi representatives, and compatibility with real-valued distributions. (36 declarations; Deny & Lions 1954)
 
-**Sources**: Hörmander 2003, *The analysis of linear partial differential operators. I: Distribution theory and Fourier analysis*; [Deny & Lions 1954](https://doi.org/10.5802/aif.55), *Les espaces du type de Beppo Levi*
+**Sources**: [Hörmander 2003](https://doi.org/10.1007/978-3-642-61497-2), *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*; [Deny & Lions 1954](https://doi.org/10.5802/aif.55), *Les espaces du type de Beppo Levi*
 
 
 ### Planar Beppo–Levi Zygmund Embedding and Triangle Error Bounds

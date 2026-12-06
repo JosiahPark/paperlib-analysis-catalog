@@ -1,6 +1,6 @@
 # Fractional Calculus — PsiVolterra – YoungPerturbation
 
-Area `PaperLib.Analysis.FractionalCalculus` of DeepMind's PaperLib: 95 modules, 3,869 public theorems, 423 definitions. This file is part 2 of 2 (19 modules).
+Area `PaperLib.Analysis.FractionalCalculus` of DeepMind's PaperLib: 95 modules, 3,835 public theorems, 423 definitions. This file is part 2 of 2 (19 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 

@@ -1,6 +1,6 @@
 # Normed Space — MetricGradient – WeakTopology
 
-Area `PaperLib.Analysis.NormedSpace` of DeepMind's PaperLib: 107 modules, 3,487 public theorems, 542 definitions. This file is part 2 of 2 (44 modules).
+Area `PaperLib.Analysis.NormedSpace` of DeepMind's PaperLib: 107 modules, 3,464 public theorems, 542 definitions. This file is part 2 of 2 (44 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 

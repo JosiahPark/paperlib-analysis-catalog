@@ -22,7 +22,7 @@ Area `PaperLib.Analysis.QuantitativeRectifiability` of DeepMind's PaperLib: 90 m
 | `CoronaDecomp` | 17 | Layered Corona Decomposition and Flat/Bad Packing Bounds |
 | `CoronaDecomposition` | 1 | David–Semmes Corona Decomposition |
 | `CoronaForest` | 19 | Corona Stopping-Time Forest and Carleson Packing |
-| `CoronaGeometry` | 12 | Corona geometry (`lipschitzWith_smul_nnreal`, `clampBall`, `truncSet`). |
+| `CoronaGeometry` | 12 | Corona geometry (`lipschitzWith_smul_nnreal`, `clampBall`, `truncSet`) |
 | `CoronaGluing` | 4 | Finite-Depth Corona-to-BPLI Gluing |
 | `CoronaGradient` | 17 | Corona Good Approximants, Gradient Consistency, and Collapsed Slab Bounds |
 | `CoronaGraph` | 28 | Corona Flat Trees and Lipschitz Graphs |
@@ -376,7 +376,7 @@ This module constructs the corona stopping-time forest for an $L$-Lipschitz map 
 **Sources**: [Azzam & Schul 2012](https://doi.org/10.1007/s00039-012-0189-0), *Hard Sard: Quantitative Implicit Function and Extension Theorems for Lipschitz Maps*; [David & Semmes 1993](https://doi.org/10.1090/surv/038), *Analysis of and on Uniformly Rectifiable Sets*; [Mattila 1995](https://doi.org/10.1017/cbo9780511623813), *Geometry of Sets and Measures in Euclidean Spaces*; [David 1991](https://doi.org/10.1007/bfb0091544), *Wavelets and Singular Integrals on Curves and Surfaces*
 
 
-### Corona geometry (`lipschitzWith_smul_nnreal`, `clampBall`, `truncSet`).
+### Corona geometry (`lipschitzWith_smul_nnreal`, `clampBall`, `truncSet`)
 
 `PaperLib.Analysis.QuantitativeRectifiability.CoronaGeometry` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/QuantitativeRectifiability/CoronaGeometry.lean) · 12 public theorems · 5 definitions · 338 lines
 

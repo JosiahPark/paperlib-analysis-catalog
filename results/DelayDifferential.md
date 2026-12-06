@@ -1,13 +1,13 @@
 # Delay Differential
 
-Area `PaperLib.Analysis.DelayDifferential` of DeepMind's PaperLib: 19 modules, 668 public theorems, 79 definitions.
+Area `PaperLib.Analysis.DelayDifferential` of DeepMind's PaperLib: 19 modules, 639 public theorems, 79 definitions.
 
 [← All areas](../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
 | Module | Public theorems | Title |
 |---|---:|---|
 | `Basic` | 85 | Foundations for Linear Delay Differential Equations |
-| `CharacteristicThreshold` | 31 | Characteristic Threshold and Hopf Crossing for Mean-Field Linear Delay Systems |
+| `CharacteristicThreshold` | 2 | Characteristic Threshold and Hopf Crossing for Mean-Field Linear Delay Systems |
 | `ExtremalPeriodic` | 61 | Extremal Periodic Witnesses for Linear Delay Differential Equations |
 | `FractionalHopf` | 29 | Single-Delay Caputo Fractional Characteristic Quasipolynomials and Hopf Crossings |
 | `FractionalLaplaceBridge` | 5 | Laplace Characteristic-Root Instability Bridge for Fractional Delay Equations |
@@ -48,7 +48,7 @@ Core definitions and basic calculus, measurability, uniqueness, and oscillation 
 
 ### Characteristic Threshold and Hopf Crossing for Mean-Field Linear Delay Systems
 
-`PaperLib.Analysis.DelayDifferential.CharacteristicThreshold` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/DelayDifferential/CharacteristicThreshold.lean) · 31 public theorems · 5 definitions · 992 lines
+`PaperLib.Analysis.DelayDifferential.CharacteristicThreshold` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/DelayDifferential/CharacteristicThreshold.lean) · 2 public theorems · 5 definitions · 992 lines
 
 Flags: 2 formalization caveats
 

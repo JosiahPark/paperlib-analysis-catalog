@@ -1,6 +1,6 @@
 # Approximation — SparseRecovery – WronskianTaylor
 
-Area `PaperLib.Analysis.Approximation` of DeepMind's PaperLib: 233 modules, 7,552 public theorems, 1,379 definitions. This file is part 3 of 3 (56 modules).
+Area `PaperLib.Analysis.Approximation` of DeepMind's PaperLib: 233 modules, 7,525 public theorems, 1,379 definitions. This file is part 3 of 3 (56 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -60,7 +60,7 @@ Area `PaperLib.Analysis.Approximation` of DeepMind's PaperLib: 233 modules, 7,55
 | `WeightedKorovkin` | 59 | Quadratically Weighted Continuous Function Spaces and Gadzhiev's Weighted Korovkin Theorem |
 | `WeightedSequenceApprox` | 38 | Weighted Sequence Spaces and Exact Coordinate $m$-Widths |
 | `WhitneySmoothExtension` | 2 | Stein--Whitney Smooth Extension for $\omega$-Lipschitz Functions |
-| `WidthTransfer` | 30 | Kolmogorov Width Transference, Exact-Rank Equivalence, and Spectral Ellipsoids |
+| `WidthTransfer` | 14 | Kolmogorov Width Transference, Exact-Rank Equivalence, and Spectral Ellipsoids |
 | `WronskianTaylor` | 43 | Taylor Polynomials, Sharp Lagrange Remainder Bounds, and Wronskian Approximation |
 
 ### Sparse Recovery Primitives: $\ell^0$-Cardinality, Coordinate Restriction, and $\ell^1$ Operators
@@ -1235,7 +1235,7 @@ This module proves the quantitative Stein--Whitney smooth extension theorems on 
 
 ### Kolmogorov Width Transference, Exact-Rank Equivalence, and Spectral Ellipsoids
 
-`PaperLib.Analysis.Approximation.WidthTransfer` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Approximation/WidthTransfer.lean) · 30 public theorems · 3 definitions · 850 lines
+`PaperLib.Analysis.Approximation.WidthTransfer` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Approximation/WidthTransfer.lean) · 14 public theorems · 3 definitions · 850 lines
 
 Flags: 1 formalization caveat
 

@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -40,7 +41,20 @@ def gz_text(path):
         yield fh
 
 
+# Directory names that the mechanical CamelCase split renders badly.
+HUMAN = {
+    "AnalyticOMinimality": "Analytic O-Minimality", "CStarAlgebra": "C*-Algebra", "CStarCategory": "C*-Category",
+    "CStarModelTheory": "C*-Model Theory", "GraphCStarAlgebra": "Graph C*-Algebra",
+    "HilbertCStarModule": "Hilbert C*-Module", "FractionalPLaplacian": "Fractional p-Laplacian",
+    "MIsometry": "m-Isometry", "MvPolynomial": "Multivariate Polynomial", "PainleveI": "Painlevé I",
+    "QCalculus": "q-Calculus", "QDifference": "q-Difference", "SqrtRegularity": "Square-Root Regularity",
+    "ZTransform": "Z-Transform",
+}
+
+
 def human(name):
+    if name in HUMAN:
+        return HUMAN[name]
     s = re.sub(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])", " ", name)
     s = re.sub(r"\bC Star\b", "C*", s)
     return s
@@ -119,10 +133,69 @@ KIND_LETTER = {"theorem": "t", "lemma": "t", "formalizes": "t", "conjecture": "c
                "definition": "d", "structure": "d", "class": "d", "inductive": "d", "": "o"}
 
 
+def _norm_title(t):
+    t = unicodedata.normalize("NFD", t.lower())
+    return re.sub(r"[^a-z0-9]+", "", "".join(ch for ch in t if not unicodedata.combining(ch)))
+
+
+def merge_duplicate_works(recs):
+    """Some annotation records cite a work without its DOI. Where exactly one DOI-bearing record has the same
+    title, first author and year, treat them as one work. Editions with their own DOI or year stay separate."""
+    seen = {}
+    for r in recs:
+        for w in r["ann"]["works"]:
+            seen.setdefault(w["key"], w)
+
+    def sig(w):
+        fam = _norm_title(w["authors"][0][0]) if w["authors"] else ""
+        return (_norm_title(w["title"]), fam, w["year"])
+
+    by_sig = defaultdict(set)
+    for k, w in seen.items():
+        if w["doi"]:
+            by_sig[sig(w)].add(k)
+    alias = {}
+    for k, w in seen.items():
+        if not w["doi"] and not w["arxiv"] and w["title"] and w["year"] and w["authors"]:
+            c = by_sig.get(sig(w))
+            if c and len(c) == 1:
+                alias[k] = next(iter(c))
+    if not alias:
+        return 0
+    for r in recs:
+        ann = r["ann"]
+        merged, order = {}, []
+        for w in ann["works"]:
+            k = alias.get(w["key"], w["key"])
+            if k in merged:
+                tgt = merged[k]
+                for fld in ("roles", "kinds", "rels"):
+                    for a, b in w[fld].items():
+                        tgt[fld][a] = tgt[fld].get(a, 0) + b
+                tgt["n"] += w["n"]
+            else:
+                if k != w["key"]:
+                    w = dict(seen[k], roles=dict(w["roles"]), kinds=dict(w["kinds"]), rels=dict(w["rels"]), n=w["n"])
+                merged[k] = w
+                order.append(k)
+        ann["works"] = [merged[k] for k in order]
+        for rec in ann["records"]:
+            keys, roles = [], []
+            for k, role in zip(rec["works"], rec["roles"]):
+                k = alias.get(k, k)
+                if k not in keys:
+                    keys.append(k)
+                    roles.append(role)
+            rec["works"], rec["roles"] = keys, roles
+    return len(alias)
+
+
 def main():
     recs = [json.loads(l) for l in open(RAW, encoding="utf-8")]
     recs.sort(key=lambda r: r["path"])
     N = len(recs)
+    n_merged = merge_duplicate_works(recs)
+    print("duplicate cited works merged", n_merged)
 
     # ---------- works table (global, most-cited first) ----------
     works = {}
@@ -148,12 +221,15 @@ def main():
     for i, r in enumerate(recs):
         c = r["counts"]
         p = r["private"]
+        e = r["exported"]
         thm_tot = c.get("theorem", 0) + c.get("lemma", 0)
-        thm_pub = thm_tot - p.get("theorem", 0) - p.get("lemma", 0)
+        thm_pub = e.get("theorem", 0) + e.get("lemma", 0)      # exported from the module (see extract.py)
         defs = sum(c.get(k, 0) for k in ("def", "abbrev", "structure", "class", "inductive"))
         blocks = blocks_of(r["body"])
         name = r["path"].split("/")[-1]
-        title = r["title"] or human(name)
+        title = (r["title"] or human(name)).rstrip()
+        if title.endswith(".") and not title.endswith(("etc.", "al.")):
+            title = title[:-1]
         first = blocks[0] if blocks else ""
         summary, cut = truncate(first, SUMMARY_CAP)
         ann = r["ann"]
@@ -186,7 +262,7 @@ def main():
             "title": title, "summary": summary, "first": first, "cut": cut, "rest": blocks[1:],
             "has_doc": r["has_doc"], "main": r["main"], "pub": r["pub"],
             "thm_pub": thm_pub, "thm_tot": thm_tot, "defs": defs, "lines": r["lines"],
-            "counts": c, "private": p, "mega": mega, "megacor": r["megacor"],
+            "counts": c, "private": p, "exported": e, "mega": mega, "megacor": r["megacor"],
             "caveats": ann["caveats"], "n_conj": ann["kinds"].get("conjecture", 0),
             "wids": wids, "wroles": roles, "wkeys": [w["key"] for w in ann["works"]],
             "records": records, "imports": r["imports"],
@@ -297,7 +373,7 @@ def write_site(mods, areas, wrows, totals):
         c, p = m["counts"], m["private"]
         d["c"] = [c.get("theorem", 0), c.get("lemma", 0), c.get("def", 0) + c.get("abbrev", 0),
                   c.get("structure", 0) + c.get("class", 0) + c.get("inductive", 0), c.get("instance", 0),
-                  p.get("theorem", 0) + p.get("lemma", 0)]
+                  m["thm_tot"] - m["thm_pub"]]
         det_rows.append(dump(d))
     idx_manifest = write_chunks("idx", idx_rows, IDX_CHUNK)
     det_manifest = write_chunks("det", det_rows, DET_CHUNK)
@@ -597,7 +673,8 @@ def write_repo(mods, areas, works, wkeys, wcount, totals, short_cite):
                 "description": [m["first"]] + m["rest"] if m["first"] else [],
                 "main_sections": [{"heading": s["h"], "items": s["items"]} for s in m["main"]],
                 "public_declarations_sample": m["pub"] if not m["main"] else [],
-                "counts": m["counts"], "private_counts": m["private"], "lines": m["lines"],
+                "counts": m["counts"], "exported_counts": m["exported"], "marked_private_counts": m["private"],
+                "lines": m["lines"],
                 "megatheorems": [{"declaration": g["name"], "title": g["title"], "works": g["works"]} for g in m["mega"]],
                 "megatheorem_corollaries": m["megacor"],
                 "caveats": [{"declaration": c["d"], "text": c["t"]} for c in m["caveats"]],
@@ -654,11 +731,33 @@ def write_named(mods):
     return n
 
 
+def write_stats(mods, areas, n_named):
+    """The numbers table at the top of the README, so that update.sh keeps it in step with the data."""
+    works = set(k for m in mods for k in m["wkeys"])
+    rows = [
+        ("Lean modules", len(mods)),
+        ("Areas (top-level directories and files)", len(areas)),
+        ("Public theorems and lemmas", sum(m["thm_pub"] for m in mods)),
+        ("of which named in their docstring", n_named),
+        ("Theorems and lemmas including private ones", sum(m["thm_tot"] for m in mods)),
+        ("Definitions, structures and classes", sum(m["defs"] for m in mods)),
+        ("Lines of Lean", sum(m["lines"] for m in mods)),
+        ("Distinct books and papers cited in the annotations", len(works)),
+        ("Megatheorems (stated, not proved)", sum(len(m["mega"]) for m in mods)),
+        ("Results tagged as depending on a megatheorem", sum(len(m["megacor"]) for m in mods)),
+    ]
+    with open(os.path.join(REPO, "README.stats.md"), "w", encoding="utf-8") as fh:
+        fh.write("| | |\n|---|---:|\n" + "".join(f"| {k} | {v:,} |\n" for k, v in rows))
+    with open(os.path.join(REPO, "data", "stats.json"), "w", encoding="utf-8") as fh:
+        json.dump({k: v for k, v in rows}, fh, ensure_ascii=False, indent=1)
+
+
 def write_front_table(mods, areas, sel):
     by_area = defaultdict(list)
     for m in mods:
         by_area[m["area"]].append(m)
     n_named = sum(1 for m in mods for x in m["named"] if not x[4] and x[0] in ("theorem", "lemma"))
+    write_stats(mods, areas, n_named)
     rows, n_picks, n_mega_rows, n_title_rows = [], 0, 0, 0
     for a in sorted(areas, key=lambda a: a["human"].lower()):
         ms = by_area[a["name"]]

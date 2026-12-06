@@ -1,6 +1,6 @@
 # Matrix — SpectralSparsification – TransientGrowth
 
-Area `PaperLib.Analysis.Matrix` of DeepMind's PaperLib: 658 modules, 22,658 public theorems, 2,550 definitions. This file is part 9 of 10 (78 modules).
+Area `PaperLib.Analysis.Matrix` of DeepMind's PaperLib: 658 modules, 22,652 public theorems, 2,550 definitions. This file is part 9 of 10 (78 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -23,7 +23,7 @@ Area `PaperLib.Analysis.Matrix` of DeepMind's PaperLib: 658 modules, 22,658 publ
 | `StrohFamily` | 33 | Rotated Stroh Matrix Family, Cayley–Stroh Identity, and Möbius Integrals |
 | `StrohIntegral` | 17 | Spectral Projection of Averaged Stroh Matrices and Fu–Mielke Riccati Theory |
 | `StrohPencil` | 66 | Stroh Matrix Pencils, Trigonometric Rotation, and Barnett–Lothe Integrals |
-| `StrongStability` | 22 | Discrete-Time Matrix Strong Stability and Neumann Series |
+| `StrongStability` | 16 | Discrete-Time Matrix Strong Stability and Neumann Series |
 | `StructuredPseudospectrum` | 31 | Structured Matrix Pseudospectra and the Hinrichsen–Pritchard Theorem |
 | `SubGaussianGram` | 10 | Spectral $\sin \Theta$ Distance and Sub-Gaussian Sample-Gram Concentration |
 | `SubisotropicSelection` | 4 | Subisotropic Rank-1 Selection and Iterated Complex Gram Selectors |
@@ -397,7 +397,7 @@ Given real square matrices `T R Q : Matrix n n ℝ`, this module develops the pl
 
 ### Discrete-Time Matrix Strong Stability and Neumann Series
 
-`PaperLib.Analysis.Matrix.StrongStability` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Matrix/StrongStability.lean) · 22 public theorems · 1 definitions · 586 lines
+`PaperLib.Analysis.Matrix.StrongStability` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Matrix/StrongStability.lean) · 16 public theorems · 1 definitions · 586 lines
 
 This module develops discrete-time $(\kappa, \gamma)$-strong stability for real square matrices under the Euclidean $\ell^2$ operator norm (`Matrix.Norms.L2Operator`), together with the corresponding exponential power decay and Neumann series invertibility of $I - A$, as well as the general complex Neumann series for matrices with spectral radius strictly less than $1$ via Gelfand's spectral radius formula.
 

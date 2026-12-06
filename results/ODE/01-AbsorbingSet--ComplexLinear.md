@@ -1,6 +1,6 @@
 # ODE — AbsorbingSet – ComplexLinear
 
-Area `PaperLib.Analysis.ODE` of DeepMind's PaperLib: 761 modules, 24,212 public theorems, 3,718 definitions. This file is part 1 of 10 (80 modules).
+Area `PaperLib.Analysis.ODE` of DeepMind's PaperLib: 761 modules, 24,123 public theorems, 3,718 definitions. This file is part 1 of 10 (80 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -40,7 +40,7 @@ Area `PaperLib.Analysis.ODE` of DeepMind's PaperLib: 761 modules, 24,212 public 
 | `BohlPerron/Stability` | 18 | Uniform Exponential Stability, the Bohl--Perron Theorem, and Forcing Inheritance |
 | `BoundaryEquilibrium/Basic` | 51 | Filippov Lie Calculus, Quadratic Tangencies, and Boundary Equilibrium Bifurcations |
 | `BoundaryEquilibrium/Linearized` | 45 | Linearized Boundary Equilibrium Persistence vs. Non-Smooth Fold Classification |
-| `BoundedExit` | 32 | Global Nonautonomous ODE Existence on Half-Lines via Radial Cutoffs and A Priori Bounds |
+| `BoundedExit` | 3 | Global Nonautonomous ODE Existence on Half-Lines via Radial Cutoffs and A Priori Bounds |
 | `BoundedLipschitzFlow` | 16 | Locally Lipschitz Partitions of Unity and Global Flows of Bounded Locally Lipschitz ODEs |
 | `BressanExistence` | 4 | Bressan's Non-Convex Differential Inclusion Existence Theorem |
 | `BriotBouquet` | 25 | Briot–Bouquet Singular Analytic ODEs and Real-Analytic First-Order Cauchy Problems |
@@ -831,7 +831,7 @@ First-order linearized boundary equilibrium bifurcation analysis (di Bernardo, B
 
 ### Global Nonautonomous ODE Existence on Half-Lines via Radial Cutoffs and A Priori Bounds
 
-`PaperLib.Analysis.ODE.BoundedExit` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/ODE/BoundedExit.lean) · 32 public theorems · 1 definitions · 863 lines
+`PaperLib.Analysis.ODE.BoundedExit` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/ODE/BoundedExit.lean) · 3 public theorems · 1 definitions · 863 lines
 
 This module develops global existence, uniqueness, and `C¹` regularity on shifted half-lines `[t₀, ∞)` and compact intervals `[t₀, T]` for nonautonomous ordinary differential equations `x'(t) = f(t, x(t))` in arbitrary real Banach spaces under local spatial Lipschitzness on closed balls together with a priori trajectory bounds, using the `2`-Lipschitz radial projection retraction onto closed balls:
 

@@ -1,6 +1,6 @@
 # Locally Convex — AlexiewiczNorm – NuclearKernel
 
-Area `PaperLib.Analysis.LocallyConvex` of DeepMind's PaperLib: 390 modules, 13,372 public theorems, 3,234 definitions. This file is part 1 of 7 (83 modules).
+Area `PaperLib.Analysis.LocallyConvex` of DeepMind's PaperLib: 390 modules, 13,367 public theorems, 3,234 definitions. This file is part 1 of 7 (83 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -25,7 +25,7 @@ Area `PaperLib.Analysis.LocallyConvex` of DeepMind's PaperLib: 390 modules, 13,3
 | `BanachDisk` | 75 | Bounded Disks, Minkowski Gauge Normed Spans, and Convenient Spaces |
 | `BarrelledDimension` | 11 | The Hamel Dimension of Infinite-Dimensional Barrelled Normed Spaces |
 | `BastianiSmooth` | 94 | Bastiani Smoothness and Calculus in Real Locally Convex Spaces |
-| `BiorthogonalSequence` | 6 | Biorthogonal Sequences in Infinite-Dimensional Normed Spaces |
+| `BiorthogonalSequence` | 2 | Biorthogonal Sequences in Infinite-Dimensional Normed Spaces |
 | `BishopPhelps` | 17 | Support Points of Convex Sets and the Bishop--Phelps Density Theorem |
 | `Bornological` | 56 | Barrels, Bornological Spaces, and Mackey Dual Boundedness |
 | `BornologicalCategory` | 58 | Associated Bornological Topologies and the Category `BornLCSCat` |
@@ -174,7 +174,7 @@ Extends `PaperLib.Analysis.LocallyConvex.AlexiewiczNorm.Basic` with:
 
 - *theorem, close match* — Proves bidiagonal shear characterization of the undamped Alexiewicz unit ball, unit-norm layer decomposition, and Cauchy-Schwarz/triangle bounds for leaky norms. (69 declarations; Alexiewicz & Semadeni 1958)
 
-**Sources**: Albiac & Kalton 2016, *Topics in Banach Space Theory*; [Alexiewicz & Semadeni 1958](https://doi.org/10.4064/sm-17-2-121-140), *Linear functionals on two-norm spaces*
+**Sources**: [Albiac & Kalton 2016](https://doi.org/10.1007/978-3-319-31557-7), *Topics in Banach Space Theory*; [Alexiewicz & Semadeni 1958](https://doi.org/10.4064/sm-17-2-121-140), *Linear functionals on two-norm spaces*
 
 
 ### The Analytic Schwartz Space on Vertical Strips
@@ -511,7 +511,7 @@ This module develops directional derivatives, the Hahn–Banach locally convex m
 
 ### Biorthogonal Sequences in Infinite-Dimensional Normed Spaces
 
-`PaperLib.Analysis.LocallyConvex.BiorthogonalSequence` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/LocallyConvex/BiorthogonalSequence.lean) · 6 public theorems · 3 definitions · 232 lines
+`PaperLib.Analysis.LocallyConvex.BiorthogonalSequence` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/LocallyConvex/BiorthogonalSequence.lean) · 2 public theorems · 3 definitions · 232 lines
 
 This module constructs unit-norm biorthogonal sequences in arbitrary infinite-dimensional normed spaces over `ℝ` or `ℂ` (uniformly via `RCLike 𝕜`).
 

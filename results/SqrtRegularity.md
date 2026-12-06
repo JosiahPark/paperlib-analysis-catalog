@@ -1,4 +1,4 @@
-# Sqrt Regularity
+# Square-Root Regularity
 
 Area `PaperLib.Analysis.SqrtRegularity` of DeepMind's PaperLib: 1 modules, 7 public theorems, 0 definitions.
 

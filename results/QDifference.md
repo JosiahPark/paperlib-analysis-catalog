@@ -1,4 +1,4 @@
-# Q Difference
+# q-Difference
 
 Area `PaperLib.Analysis.QDifference` of DeepMind's PaperLib: 14 modules, 373 public theorems, 83 definitions.
 

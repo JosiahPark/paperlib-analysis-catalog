@@ -1,6 +1,6 @@
 # Complex — AlexanderUnivalence – BlochBMOA
 
-Area `PaperLib.Analysis.Complex` of DeepMind's PaperLib: 910 modules, 28,757 public theorems, 4,356 definitions. This file is part 1 of 12 (90 modules).
+Area `PaperLib.Analysis.Complex` of DeepMind's PaperLib: 910 modules, 28,750 public theorems, 4,356 definitions. This file is part 1 of 12 (90 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -30,7 +30,7 @@ Area `PaperLib.Analysis.Complex` of DeepMind's PaperLib: 910 modules, 28,757 pub
 | `AnalyticContinuationStability` | 13 | Quantitative Ill-Posedness and Conditional Stability of Analytic Continuation |
 | `AnalyticSequenceOperators` | 42 | Shift, Rotation, Difference Quotient, and Multiplication Operators on `AnalyticEllpSpace` |
 | `AnalyticSequenceSpace` | 79 | Analytic Sequence Spaces on the Unit Disc |
-| `AnalyticZeroLimit/Basic` | 26 | Lower, Upper, and Limiting Analytic Zero Sets |
+| `AnalyticZeroLimit/Basic` | 19 | Lower, Upper, and Limiting Analytic Zero Sets |
 | `AnalyticZeroLimit/Sokal` | 13 | Sokal's Analytic Zero-Limit Theorem |
 | `AngularDerivative` | 39 | Generalized Schwarz Lemma, Julia–Carathéodory Theorem, and Denjoy–Wolff Theorem |
 | `AnnulusDistortion/Basic` | 54 | Conformal Disks, Conformal Annuli, Schottky Rigidity, and Ring Modulus |
@@ -138,7 +138,7 @@ This module develops algebraic Puiseux expansions over fields of characteristic 
 - *theorem, close match* — Proves degree bounds, integral-closure pole orders, and ramified splitting properties of shifted and reciprocal polynomials. (73 declarations; Kirwan 1992)
 - *theorem, close match* — Establishes uniformizer valuations and Galois degree bounds at function-field places in characteristic zero. (5 declarations; Neukirch 1999)
 
-**Sources**: Cassels 1986, *Local Fields*; Lang 2002, *Algebra*; [Kirwan 1992](https://doi.org/10.1017/cbo9780511623929), *Complex Algebraic Curves*; Neukirch 1999, *Algebraic number theory*
+**Sources**: Cassels 1986, *Local Fields*; [Lang 2002](https://doi.org/10.1007/978-1-4613-0041-0), *Algebra*; [Kirwan 1992](https://doi.org/10.1017/cbo9780511623929), *Complex Algebraic Curves*; [Neukirch 1999](https://doi.org/10.1007/978-3-662-03983-0), *Algebraic number theory*
 
 
 ### Convergent complex Puiseux expansions and Cauchy coefficient bounds
@@ -608,7 +608,7 @@ This module develops the theory of analytic sequence spaces $\ell^p_A$ (`Complex
 
 ### Lower, Upper, and Limiting Analytic Zero Sets
 
-`PaperLib.Analysis.Complex.AnalyticZeroLimit.Basic` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Complex/AnalyticZeroLimit/Basic.lean) · 26 public theorems · 3 definitions · 388 lines
+`PaperLib.Analysis.Complex.AnalyticZeroLimit.Basic` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Complex/AnalyticZeroLimit/Basic.lean) · 19 public theorems · 3 definitions · 388 lines
 
 Foundational definitions and properties of the lower, upper, and limiting analytic zero sets `Complex.analyticZeroLiminf`, `Complex.analyticZeroLimsup`, and `Complex.analyticZeroLim` for a sequence of functions `f : ℕ → ℂ → ℂ` on a set `D : Set ℂ`, together with `_def` and `mem_*_iff` API lemmas, subset inclusions, finite-shift invariance, eventual-equality invariance, relative closedness in `D`, and sequential limit characterizations.
 

@@ -1,6 +1,6 @@
 # Complex — HirschmanStrip – LogarithmicConjugation
 
-Area `PaperLib.Analysis.Complex` of DeepMind's PaperLib: 910 modules, 28,757 public theorems, 4,356 definitions. This file is part 7 of 12 (90 modules).
+Area `PaperLib.Analysis.Complex` of DeepMind's PaperLib: 910 modules, 28,750 public theorems, 4,356 definitions. This file is part 7 of 12 (90 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 

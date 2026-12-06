@@ -1088,7 +1088,7 @@ Constructive proof under standard Lean axioms that every real rational function 
 
 - *theorem, close match* — Proves that every real rational function admits an explicit IsRatLogArctan elementary antiderivative and definite integral away from real denominator roots, with non-elementary pole witnesses. (18 declarations; Risch 1969)
 
-**Sources**: Lang 2002, *Algebra*; [Lazard & Rioboo 1990](https://doi.org/10.1016/s0747-7171(08)80026-0), *Integration of rational functions: Rational computation of the logarithmic part*; [Risch 1969](https://doi.org/10.1090/s0002-9947-1969-0237477-8), *The Problem of Integration in Finite Terms*
+**Sources**: [Lang 2002](https://doi.org/10.1007/978-1-4613-0041-0), *Algebra*; [Lazard & Rioboo 1990](https://doi.org/10.1016/s0747-7171(08)80026-0), *Integration of rational functions: Rational computation of the logarithmic part*; [Risch 1969](https://doi.org/10.1090/s0002-9947-1969-0237477-8), *The Problem of Integration in Finite Terms*
 
 
 ### Base-Case Examples and Hypothesis-Sharpness Counterexamples for Critical-Set Bounds

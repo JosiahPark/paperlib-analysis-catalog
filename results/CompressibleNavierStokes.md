@@ -1,6 +1,6 @@
 # Compressible Navier Stokes
 
-Area `PaperLib.Analysis.CompressibleNavierStokes` of DeepMind's PaperLib: 21 modules, 449 public theorems, 77 definitions.
+Area `PaperLib.Analysis.CompressibleNavierStokes` of DeepMind's PaperLib: 21 modules, 432 public theorems, 77 definitions.
 
 [← All areas](../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -12,7 +12,7 @@ Area `PaperLib.Analysis.CompressibleNavierStokes` of DeepMind's PaperLib: 21 mod
 | `EntropyBounds` | 3 | Unified Flux-Dissipation Closure and Uniform Basic Energy Bound |
 | `EulerianPotential` | 42 | Eulerian Barotropic Relative Potential and $L^2$ Pressure-Deviation Equivalences |
 | `EulerianTools` | 17 | Eulerian Coordinate Tools and Slab Energy Helpers |
-| `GeneralBarotropic` | 33 | General Barotropic Potentials, Effective Flux Antiderivatives, and Quotient Bounds |
+| `GeneralBarotropic` | 16 | General Barotropic Potentials, Effective Flux Antiderivatives, and Quotient Bounds |
 | `HalfLineSpace` | 25 | Affine Half-Line Function Spaces and Whole-Line Calculus |
 | `HolderShift` | 24 | Embeddings, Exponent Lowering, Spatial Shifts, and Difference Quotients |
 | `HolderSlab` | 31 | One-Dimensional Parabolic Hölder Slab Calculus |
@@ -127,7 +127,7 @@ This module provides Eulerian coordinate pullback utilities, exact change-of-var
 
 ### General Barotropic Potentials, Effective Flux Antiderivatives, and Quotient Bounds
 
-`PaperLib.Analysis.CompressibleNavierStokes.GeneralBarotropic` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/CompressibleNavierStokes/GeneralBarotropic.lean) · 33 public theorems · 3 definitions · 829 lines
+`PaperLib.Analysis.CompressibleNavierStokes.GeneralBarotropic` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/CompressibleNavierStokes/GeneralBarotropic.lean) · 16 public theorems · 3 definitions · 829 lines
 
 Flags: 4 formalization caveats
 

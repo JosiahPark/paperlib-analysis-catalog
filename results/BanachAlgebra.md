@@ -1,6 +1,6 @@
 # Banach Algebra
 
-Area `PaperLib.Analysis.BanachAlgebra` of DeepMind's PaperLib: 52 modules, 1,977 public theorems, 461 definitions.
+Area `PaperLib.Analysis.BanachAlgebra` of DeepMind's PaperLib: 52 modules, 1,957 public theorems, 461 definitions.
 
 [← All areas](../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -10,7 +10,7 @@ Area `PaperLib.Analysis.BanachAlgebra` of DeepMind's PaperLib: 52 modules, 1,977
 | `ApproximateUnit` | 98 | One-Sided, Bounded, and Contractive Approximate Units |
 | `ArensPermanence` | 14 | Permanence Properties and Benchmarks for Arens Regularity |
 | `ArensRegularity` | 73 | Arens Regularity, Topological Centers, and Annihilator Banach Algebras |
-| `BanachHomology` | 20 | Quantitative Banach Homology: Projectivity, Injectivity, and Flatness |
+| `BanachHomology` | 0 | Quantitative Banach Homology: Projectivity, Injectivity, and Flatness |
 | `BanachModule` | 31 | Contractive Banach Modules, Conditional Unitization, and Essential–Faithful Duality |
 | `BanachModuleHom` | 52 | Banach Module and Bimodule Morphism Spaces and Quantitative Retractions |
 | `BeurlingWiener` | 85 | Weighted Beurling Algebras, Discrete Young Inequality, and Bochner–Phillips–Baskakov Theorem |
@@ -152,7 +152,7 @@ This module builds the foundational theory of Arens regularity, strong Arens irr
 
 ### Quantitative Banach Homology: Projectivity, Injectivity, and Flatness
 
-`PaperLib.Analysis.BanachAlgebra.BanachHomology` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/BanachAlgebra/BanachHomology.lean) · 20 public theorems · 21 definitions · 949 lines
+`PaperLib.Analysis.BanachAlgebra.BanachHomology` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/BanachAlgebra/BanachHomology.lean) · 0 public theorems · 21 definitions · 949 lines
 
 Relative, metric, and `C`-topological projectivity, injectivity, and flatness for contractive Banach `A`-modules under standard Lean axioms:
 

@@ -1,4 +1,4 @@
-# Analytic O Minimality — AnalyticCubeSkolem – PolynomialRootTerms
+# Analytic O-Minimality — AnalyticCubeSkolem – PolynomialRootTerms
 
 Area `PaperLib.Analysis.AnalyticOMinimality` of DeepMind's PaperLib: 176 modules, 3,663 public theorems, 995 definitions. This file is part 1 of 2 (89 modules).
 

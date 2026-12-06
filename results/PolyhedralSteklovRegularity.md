@@ -1,6 +1,6 @@
 # Polyhedral Steklov Regularity
 
-Area `PaperLib.Analysis.PolyhedralSteklovRegularity` of DeepMind's PaperLib: 47 modules, 721 public theorems, 122 definitions.
+Area `PaperLib.Analysis.PolyhedralSteklovRegularity` of DeepMind's PaperLib: 47 modules, 709 public theorems, 122 definitions.
 
 [← All areas](../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -19,7 +19,7 @@ Area `PaperLib.Analysis.PolyhedralSteklovRegularity` of DeepMind's PaperLib: 47 
 | `ConvexExhaustion` | 2 | Smooth Convex Exhaustions and Simultaneous Radial Boundary Charts |
 | `ConvexSteklovShift` | 2 | Convex Steklov `H²` and `H^{1+s}` Shift Regularity |
 | `ConvexTraceLimit` | 3 | Trace and collar `L²` convergence along smooth convex exhaustions |
-| `CornerResonance` | 21 | Inhomogeneous Steklov Corner Step and Logarithmic-Power Resonance Dichotomy |
+| `CornerResonance` | 9 | Inhomogeneous Steklov Corner Step and Logarithmic-Power Resonance Dichotomy |
 | `CostabelTraceProof` | 1 | Costabel–Grisvard Fractional Trace Theorem on Bounded Lipschitz Domains |
 | `DgjkHalfTrace` | 47 | Half-Space Trace Estimates and Normal Second Derivative Recovery |
 | `DivergenceRegularity` | 7 | De Giorgi continuity for divergence-form right-hand sides |
@@ -318,7 +318,7 @@ Given a bounded convex open domain `Ω` with `B(0, r) ⊆ Ω ⊆ B(0, R)` and an
 
 ### Inhomogeneous Steklov Corner Step and Logarithmic-Power Resonance Dichotomy
 
-`PaperLib.Analysis.PolyhedralSteklovRegularity.CornerResonance` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/PolyhedralSteklovRegularity/CornerResonance.lean) · 21 public theorems · 4 definitions · 566 lines
+`PaperLib.Analysis.PolyhedralSteklovRegularity.CornerResonance` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/PolyhedralSteklovRegularity/CornerResonance.lean) · 9 public theorems · 4 definitions · 566 lines
 
 Flags: 4 formalization caveats
 

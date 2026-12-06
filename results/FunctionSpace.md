@@ -1796,7 +1796,7 @@ This module introduces Nursultanov's net spaces $N_{p, q}(M)$ on $\mathbb{R}^n$ 
 
 - *theorem, close match* — Monotonicity, quasi-triangle inequalities, Hardy-Littlewood-type endpoint bounds, Hausdorff definiteness over dyadic nets, and normed-space structure of NetSpace for q >= 1. (84 declarations; Nursultanov 1998; Nursultanov & Tikhonov 2011; Bergh & Löfström 1976)
 
-**Sources**: [Nursultanov 1998](https://doi.org/10.1070/sm1998v189n03abeh000309), *Net spaces and inequalities of Hardy-Littlewood type*; [Nursultanov & Tikhonov 2011](https://doi.org/10.1007/s12220-010-9175-7), *Net Spaces and Boundedness of Integral Operators*; Bergh & Löfström 1976, *Interpolation Spaces*; [Bennett & Sharpley 1988](https://doi.org/10.1016/s0079-8169(08)x6053-2), *Interpolation of Operators*
+**Sources**: [Nursultanov 1998](https://doi.org/10.1070/sm1998v189n03abeh000309), *Net spaces and inequalities of Hardy-Littlewood type*; [Nursultanov & Tikhonov 2011](https://doi.org/10.1007/s12220-010-9175-7), *Net Spaces and Boundedness of Integral Operators*; [Bergh & Löfström 1976](https://doi.org/10.1007/978-3-642-66451-9), *Interpolation Spaces*; [Bennett & Sharpley 1988](https://doi.org/10.1016/s0079-8169(08)x6053-2), *Interpolation of Operators*
 
 
 ### Extended Peetre $K$-Functionals, Quasilinear Interpolation, and General Net Embeddings
@@ -1826,7 +1826,7 @@ This module develops the real interpolation machinery for extended quasi-norms a
 - *theorem, close match* — Properties of the extended Peetre K-functional, subadditive and quasilinear interpolation bounds for extended quasi-norms, and real-interpolation operator continuity theorems. (39 declarations; Nursultanov 1998; Nursultanov & Tikhonov 2011; Bergh & Löfström 1976)
 - *theorem, close match* — Nursultanov's general net-space real interpolation embedding bounding eNetNorm in terms of the real interpolation quasi-norm. (1 declaration; Nursultanov 1998)
 
-**Sources**: [Nursultanov 1998](https://doi.org/10.1070/sm1998v189n03abeh000309), *Net spaces and inequalities of Hardy-Littlewood type*; Bergh & Löfström 1976, *Interpolation Spaces*; [Nursultanov & Tikhonov 2011](https://doi.org/10.1007/s12220-010-9175-7), *Net Spaces and Boundedness of Integral Operators*; [Bennett & Sharpley 1988](https://doi.org/10.1016/s0079-8169(08)x6053-2), *Interpolation of Operators*
+**Sources**: [Nursultanov 1998](https://doi.org/10.1070/sm1998v189n03abeh000309), *Net spaces and inequalities of Hardy-Littlewood type*; [Bergh & Löfström 1976](https://doi.org/10.1007/978-3-642-66451-9), *Interpolation Spaces*; [Nursultanov & Tikhonov 2011](https://doi.org/10.1007/s12220-010-9175-7), *Net Spaces and Boundedness of Integral Operators*; [Bennett & Sharpley 1988](https://doi.org/10.1016/s0079-8169(08)x6053-2), *Interpolation of Operators*
 
 
 ### Quasi-Banach Reiteration and Power-Weighted Hardy Inequalities on `(0, ∞)`
@@ -1849,7 +1849,7 @@ This module establishes the continuous power-weighted Hardy inequalities on `((0
 
 - *theorem, close match* — Continuous power-weighted Hardy inequalities on ((0, infinity), dt/t) for Lq quasi-norms and the quasi-Banach reiteration embedding for extended Peetre interpolation spaces. (6 declarations; Bergh & Löfström 1976)
 
-**Sources**: Bergh & Löfström 1976, *Interpolation Spaces*; [Holmstedt 1970](https://doi.org/10.7146/math.scand.a-10976), *Interpolation of Quasi-Normed Spaces*; [Bennett & Sharpley 1988](https://doi.org/10.1016/s0079-8169(08)x6053-2), *Interpolation of Operators*
+**Sources**: [Bergh & Löfström 1976](https://doi.org/10.1007/978-3-642-66451-9), *Interpolation Spaces*; [Holmstedt 1970](https://doi.org/10.7146/math.scand.a-10976), *Interpolation of Quasi-Normed Spaces*; [Bennett & Sharpley 1988](https://doi.org/10.1016/s0079-8169(08)x6053-2), *Interpolation of Operators*
 
 
 ### Quadratic Orlicz $N$-Functions, Legendre--Fenchel Conjugacy, and Stretched-Exponential Series

@@ -1,4 +1,4 @@
-# C* Algebra — ProjectionSum – ZeroProduct
+# C*-Algebra — ProjectionSum – ZeroProduct
 
 Area `PaperLib.Analysis.CStarAlgebra` of DeepMind's PaperLib: 242 modules, 9,079 public theorems, 2,511 definitions. This file is part 3 of 3 (87 modules).
 

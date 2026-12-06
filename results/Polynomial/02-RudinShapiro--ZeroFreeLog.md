@@ -1,6 +1,6 @@
 # Polynomial — RudinShapiro – ZeroFreeLog
 
-Area `PaperLib.Analysis.Polynomial` of DeepMind's PaperLib: 112 modules, 3,245 public theorems, 419 definitions. This file is part 2 of 2 (25 modules).
+Area `PaperLib.Analysis.Polynomial` of DeepMind's PaperLib: 112 modules, 3,238 public theorems, 419 definitions. This file is part 2 of 2 (25 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 

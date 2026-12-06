@@ -1,4 +1,4 @@
-# C* Algebra — Groupoid – ProjectionSpan
+# C*-Algebra — Groupoid – ProjectionSpan
 
 Area `PaperLib.Analysis.CStarAlgebra` of DeepMind's PaperLib: 242 modules, 9,079 public theorems, 2,511 definitions. This file is part 2 of 3 (82 modules).
 

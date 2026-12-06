@@ -146,7 +146,7 @@ This module connects abstract convexity in `PaperLib.Analysis.AbstractConvexity.
 
 - *theorem, close match* — Establishes the Minkowski-type duality order isomorphism, compact-domain convexity extension theorem, and failure of convexity extension on noncompact domains. (63 declarations; Rubinov & Singer 2001)
 
-**Sources**: Boyd & Vandenberghe 2004, *Convex Optimization*; [van de Vel 1993](https://doi.org/10.1016/s0924-6509(09)x7015-7), *Theory of Convex Structures*; [Rubinov & Singer 2001](https://doi.org/10.1080/02331930108844567), *Topical and sub-topical functions, downward sets and abstract convexity*
+**Sources**: [Boyd & Vandenberghe 2004](https://doi.org/10.1017/cbo9780511804441), *Convex Optimization*; [van de Vel 1993](https://doi.org/10.1016/s0924-6509(09)x7015-7), *Theory of Convex Structures*; [Rubinov & Singer 2001](https://doi.org/10.1080/02331930108844567), *Topical and sub-topical functions, downward sets and abstract convexity*
 
 
 ### Quasiaffine Supremal Generators of Lower Semicontinuous Quasiconvex Functions

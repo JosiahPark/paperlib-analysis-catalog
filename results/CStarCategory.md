@@ -1,4 +1,4 @@
-# C* Category
+# C*-Category
 
 Area `PaperLib.Analysis.CStarCategory` of DeepMind's PaperLib: 16 modules, 1,512 public theorems, 385 definitions.
 

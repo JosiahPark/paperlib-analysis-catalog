@@ -1,6 +1,6 @@
 # Special Functions — Hypergeometric
 
-Area `PaperLib.Analysis.SpecialFunctions` of DeepMind's PaperLib: 925 modules, 24,980 public theorems, 2,699 definitions. This file is part 7 of 12 (36 modules).
+Area `PaperLib.Analysis.SpecialFunctions` of DeepMind's PaperLib: 925 modules, 24,958 public theorems, 2,699 definitions. This file is part 7 of 12 (36 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -39,7 +39,7 @@ Area `PaperLib.Analysis.SpecialFunctions` of DeepMind's PaperLib: 925 modules, 2
 | `Hypergeometric/WilsonContour` | 11 | Regularized Wilson Integral, Analytic Continuation, and Shift Step |
 | `Hypergeometric/WilsonRectangle` | 4 | Rectangle Contour Residue Evaluation for the Complex de Branges--Wilson Integrand |
 | `Hypergeometric/WilsonResidues` | 7 | Dougall Pole Summation and Full Parameter Reduction for the de Branges--Wilson Integral |
-| `Hypergeometric/Wronskian` | 23 | Contiguous Derivative Shifts, Second Frobenius Solution, and Wronskian for `₂F₁` |
+| `Hypergeometric/Wronskian` | 1 | Contiguous Derivative Shifts, Second Frobenius Solution, and Wronskian for `₂F₁` |
 | `Hypergeometric/ZeroBalanced` | 4 | Zero-Balanced Gauss Hypergeometric Logarithmic Expansion and Boundary Asymptotics |
 | `Hypergeometric/ZwillingerIntegral` | 14 | Zwillinger Trigonometric-Beta Integrals and Diagonal Vandermonde `₃F₂` Summation |
 
@@ -854,7 +854,7 @@ This module combines the regularized Dougall `${}_5F_4(1)` summation (`Hypergeom
 
 ### Contiguous Derivative Shifts, Second Frobenius Solution, and Wronskian for `₂F₁`
 
-`PaperLib.Analysis.SpecialFunctions.Hypergeometric.Wronskian` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/SpecialFunctions/Hypergeometric/Wronskian.lean) · 23 public theorems · 1 definitions · 756 lines
+`PaperLib.Analysis.SpecialFunctions.Hypergeometric.Wronskian` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/SpecialFunctions/Hypergeometric/Wronskian.lean) · 1 public theorems · 1 definitions · 756 lines
 
 This module develops local differential and Wronskian theory around `z = 0` for Gauss's ordinary hypergeometric function `ordinaryHypergeometric` (`₂F₁`):
 

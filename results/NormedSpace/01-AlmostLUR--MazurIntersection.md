@@ -1,6 +1,6 @@
 # Normed Space — AlmostLUR – MazurIntersection
 
-Area `PaperLib.Analysis.NormedSpace` of DeepMind's PaperLib: 107 modules, 3,487 public theorems, 542 definitions. This file is part 1 of 2 (63 modules).
+Area `PaperLib.Analysis.NormedSpace` of DeepMind's PaperLib: 107 modules, 3,464 public theorems, 542 definitions. This file is part 1 of 2 (63 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -28,7 +28,7 @@ Area `PaperLib.Analysis.NormedSpace` of DeepMind's PaperLib: 107 modules, 3,487 
 | `BourgainSlice` | 24 | Bourgain's Lemma on Weakly Open Slices of the Unit Ball |
 | `BregmanDistance` | 36 | Bregman Distances and Bregman Balls on Smooth Normed Spaces |
 | `BregmanTikhonov` | 32 | Bregman-Regularized Tikhonov Minimization on Smooth Banach Spaces |
-| `CasazzaChristensen` | 34 | Closed-Range Coercivity and Hilding–Casazza–Christensen Perturbation Invertibility |
+| `CasazzaChristensen` | 11 | Closed-Range Coercivity and Hilding–Casazza–Christensen Perturbation Invertibility |
 | `CompactOperatorDual` | 26 | Dual Extreme Points of Compact Operators and Multi-Smoothness Restriction |
 | `CompactOperatorEmbedding` | 7 | Compact-Operator Embedding into Continuous Functions and Nontrivial Ruess--Stegall Theorem |
 | `ContinuousMapOrthogonality` | 42 | Directional Birkhoff--James Half-Spaces, `C(U, X)` Norm Attainment, and Sphere Restriction |
@@ -558,7 +558,7 @@ This module develops the general Bregman-regularized Tikhonov variational proble
 
 ### Closed-Range Coercivity and Hilding–Casazza–Christensen Perturbation Invertibility
 
-`PaperLib.Analysis.NormedSpace.CasazzaChristensen` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/NormedSpace/CasazzaChristensen.lean) · 34 public theorems · 5 definitions · 952 lines
+`PaperLib.Analysis.NormedSpace.CasazzaChristensen` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/NormedSpace/CasazzaChristensen.lean) · 11 public theorems · 5 definitions · 952 lines
 
 This module develops Banach-space closed-range lower-norm coercivity and the asymmetric operator perturbation theorem of Hilding (1947) and Casazza–Christensen (1997) over `RCLike` scalar fields (`ℝ` and `ℂ`) under standard Lean axioms:
 

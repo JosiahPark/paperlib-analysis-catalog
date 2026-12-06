@@ -1,6 +1,6 @@
 # Matrix — BlockSparse – EigenvalueSubspaceContinuity
 
-Area `PaperLib.Analysis.Matrix` of DeepMind's PaperLib: 658 modules, 22,658 public theorems, 2,550 definitions. This file is part 2 of 10 (70 modules).
+Area `PaperLib.Analysis.Matrix` of DeepMind's PaperLib: 658 modules, 22,652 public theorems, 2,550 definitions. This file is part 2 of 10 (70 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 

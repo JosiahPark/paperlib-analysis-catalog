@@ -1,4 +1,4 @@
-# C* Algebra — AlgebraicTensorProduct – GroupPosDef
+# C*-Algebra — AlgebraicTensorProduct – GroupPosDef
 
 Area `PaperLib.Analysis.CStarAlgebra` of DeepMind's PaperLib: 242 modules, 9,079 public theorems, 2,511 definitions. This file is part 1 of 3 (73 modules).
 

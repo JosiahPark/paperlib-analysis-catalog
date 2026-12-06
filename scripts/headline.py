@@ -7,7 +7,7 @@ per area for the README table. The scoring is a heuristic that prefers eponymous
 special cases, restatements). It never looks at the mathematics: it ranks titles, nothing more.
 
 Input records (one per module):
-  {"path": "Gabor/BalianLow", "title": <module title>, "megacor": [names],
+  {"path": "Interpolation/BochnerRieszThorin", "title": <module title>, "megacor": [names],
    "named": [[kw, name, title, line, is_private, is_megacor, rest], ...],
    "ann": {"records": [{"kind","rel","roles","decls"}, ...]}}
 """
@@ -18,7 +18,7 @@ import re
 WORD = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿĀ-ž]+(?:['’][a-z]+)?")
 COMP = re.compile(r"[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿā-ž'’]+(?:\s?(?:–|--|-)\s?[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿā-ž'’]+)+")
 POSS = re.compile(r"\b([A-ZÀ-ÖØ-Þ][a-zà-öø-ÿā-ž]+)['’]s?\s")
-# adjectival eponyms ("Laplacian", "Euclidean") name objects, not results; surnames such as Balian or Tian are kept
+# adjectival eponyms ("Laplacian", "Euclidean") name objects, not results; surnames ending the same way are kept
 ADJ_SET = set(
     "Laplacian Hessian Jacobian Gaussian Hamiltonian Lagrangian Euclidean Abelian Hermitian Riemannian Wronskian "
     "Lorentzian Cartesian Eulerian Newtonian Boolean Archimedean Pythagorean Gramian Grassmannian Lipschitzian "
@@ -191,7 +191,7 @@ class Selector:
             parts = re.split(r"\s?(?:–|--|-)\s?", m.group())
             parts = [re.sub(r"['’]s?$", "", p) for p in parts]
             ok = [self.namelike(p, strict=False) for p in parts]
-            # a surname that is also an English word ("Low", "Bell") is accepted beside a clear surname
+            # a surname that is also an English word ("Bell", "Young") is accepted beside a clear surname
             if sum(ok) * 2 >= len(parts) and not any(p in STOP_HARD or p in COMMON_PARTS or ADJ.search(p) for p in parts):
                 cand = ("compound", "–".join(parts), m.start() - offset <= 2)
                 if best is None or len(parts) > best[1].count("–") + 1:

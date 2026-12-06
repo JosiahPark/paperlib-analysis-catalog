@@ -1,4 +1,4 @@
-# M Isometry
+# m-Isometry
 
 Area `PaperLib.Analysis.MIsometry` of DeepMind's PaperLib: 4 modules, 147 public theorems, 16 definitions.
 

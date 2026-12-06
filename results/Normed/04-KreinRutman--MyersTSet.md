@@ -532,7 +532,7 @@ This module develops the theory of intersection properties of closed balls in me
 
 `PairwiseIntersectingBalls`, `HasN2IP`, `HasAlmostN2IP`, `HasRestrictedN2IP`, `HasFiniteBinaryIP`, `HasBinaryIP`, `hasN2IP_of_hasAlmostN2IP`, `hasBinaryIP_of_hasFiniteBinaryIP`, `hasBinaryIP_real`, `hasBinaryIP_piLp_top`, `hasBinaryIP_lp_top_real`, `completeSpace_of_hasBinaryIP`, `exists_extension_of_hasBinaryIP`, `HasExtensionProperty`, `evalLinearIsometry`, `hasBinaryIP_iff_hasExtensionProperty`, `hasBinaryIP_iff_exists_norm_one_retraction_lp_top`, `not_hasN2IP_three_euclidean_fin2`
 
-**Sources**: [Lindenstrauss 1964](https://zbmath.org/0141.12001), *Extension of compact operators*; [Nachbin 1950](https://zbmath.org/0037.20602), *A theorem of the Hahn-Banach type for linear transformations*
+**Sources**: [Lindenstrauss 1964](https://doi.org/10.1090/memo/0048), *Extension of compact operators*; [Nachbin 1950](https://doi.org/10.1090/s0002-9947-1950-0032932-3), *A theorem of the Hahn-Banach type for linear transformations*
 
 
 ### Foundations of $L_1$-Preduals and Operator Extension Properties

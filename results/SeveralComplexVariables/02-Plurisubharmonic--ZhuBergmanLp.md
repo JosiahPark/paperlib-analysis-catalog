@@ -1,6 +1,6 @@
 # Several Complex Variables — Plurisubharmonic – ZhuBergmanLp
 
-Area `PaperLib.Analysis.SeveralComplexVariables` of DeepMind's PaperLib: 152 modules, 3,613 public theorems, 594 definitions. This file is part 2 of 2 (63 modules).
+Area `PaperLib.Analysis.SeveralComplexVariables` of DeepMind's PaperLib: 152 modules, 3,548 public theorems, 594 definitions. This file is part 2 of 2 (63 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -55,7 +55,7 @@ Area `PaperLib.Analysis.SeveralComplexVariables` of DeepMind's PaperLib: 152 mod
 | `ToroidalCompactification/KoecherPrinciple` | 51 | Fourier–Jacobi Series, Cuspidal Ray Decay, and the Toroidal Koecher Principle |
 | `ToroidalCompactification/LogarithmicVolume` | 36 | Logarithmic Volume Forms and Poincaré Cusp Integrability on Punctured Polydiscs |
 | `ToroidalCompactification/TubeUniformization` | 46 | Tube Uniformization, Tropical Torus Valuations, and Siegel Tube Regions |
-| `TubeDomain` | 69 | Tube and Generalized Tube Domains in Euclidean Complex Space |
+| `TubeDomain` | 4 | Tube and Generalized Tube Domains in Euclidean Complex Space |
 | `UnitBall/BoundaryZeroSet` | 49 | Boundary Zero Sets, Peak-Interpolation Sets, and Complex Tangentiality on the Unit Ball |
 | `UnitBall/ComplexTangential` | 54 | Complex-Tangential Geometry on the Unit Sphere in $\mathbb{C}^n$ |
 | `UnitBall/DirichletSpace` | 30 | Weighted Dirichlet-Type Spaces on the Euclidean Unit Ball |
@@ -1233,7 +1233,7 @@ For an integral lattice `i : N →+ V` (`TauCeti.Toric.IsIntegralLattice i`), `V
 
 ### Tube and Generalized Tube Domains in Euclidean Complex Space
 
-`PaperLib.Analysis.SeveralComplexVariables.TubeDomain` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/SeveralComplexVariables/TubeDomain.lean) · 69 public theorems · 8 definitions · 868 lines
+`PaperLib.Analysis.SeveralComplexVariables.TubeDomain` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/SeveralComplexVariables/TubeDomain.lean) · 4 public theorems · 8 definitions · 868 lines
 
 Euclidean geometry and complex analysis of tube domains $T(D) = D + i \mathbb{R}^n$ and generalized tube domains $T(D_1, D_2) = D_1 + i D_2$ in `EuclideanSpace ℂ (Fin n)` associated with subsets of `EuclideanSpace ℝ (Fin n)`:
 

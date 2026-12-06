@@ -1,6 +1,6 @@
 # Pseudodifferential Hyperbolic
 
-Area `PaperLib.Analysis.PseudodifferentialHyperbolic` of DeepMind's PaperLib: 78 modules, 1,556 public theorems, 394 definitions.
+Area `PaperLib.Analysis.PseudodifferentialHyperbolic` of DeepMind's PaperLib: 78 modules, 1,555 public theorems, 394 definitions.
 
 [← All areas](../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -15,7 +15,7 @@ Area `PaperLib.Analysis.PseudodifferentialHyperbolic` of DeepMind's PaperLib: 78
 | `FeffermanProof` | 2 | Proof of the Fefferman–Phong Lower Bound (1978) |
 | `FrequencyPartition` | 53 | Littlewood–Paley Frequency Decomposition for the Fefferman–Phong Bound |
 | `FrequencyRemainder` | 3 | Littlewood–Paley Spatial-Convolution Remainder Bounds |
-| `FriedrichsKato` | 2 | Friedrichs–Kato Global `H^s` Well-Posedness for Linear Symmetric Hyperbolic Systems |
+| `FriedrichsKato` | 1 | Friedrichs–Kato Global `H^s` Well-Posedness for Linear Symmetric Hyperbolic Systems |
 | `FriedrichsMollifier` | 17 | Friedrichs Mollifiers, Global Linear Banach ODEs, and Hermitian IBP |
 | `GaborBounds` | 28 | Gabor Transform, Anti-Wick Positivity, and Uniform `S^0_{0,0}` Calderón–Vaillancourt Bounds |
 | `GaborCalderon` | 2 | Uniform-in-`τ ∈ [0, 1]` `S^0_{0,0}` Calderón–Vaillancourt Theorem |
@@ -278,7 +278,7 @@ This file proves the uniform-in-`N` `S⁰₀,₀` bounds for the Littlewood–Pa
 
 ### Friedrichs–Kato Global `H^s` Well-Posedness for Linear Symmetric Hyperbolic Systems
 
-`PaperLib.Analysis.PseudodifferentialHyperbolic.FriedrichsKato` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/PseudodifferentialHyperbolic/FriedrichsKato.lean) · 2 public theorems · 1 definitions · 1,388 lines
+`PaperLib.Analysis.PseudodifferentialHyperbolic.FriedrichsKato` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/PseudodifferentialHyperbolic/FriedrichsKato.lean) · 1 public theorems · 1 definitions · 1,388 lines
 
 This module completes the proof of the Friedrichs–Kato theorem on `[0, T] × ℝ^d` for uniformly coercive smooth linear symmetric hyperbolic systems `(A₀, A, B)` at arbitrary real Sobolev regularity `s ≥ 1`:
 

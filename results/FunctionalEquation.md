@@ -1,13 +1,13 @@
 # Functional Equation
 
-Area `PaperLib.Analysis.FunctionalEquation` of DeepMind's PaperLib: 38 modules, 1,248 public theorems, 143 definitions.
+Area `PaperLib.Analysis.FunctionalEquation` of DeepMind's PaperLib: 38 modules, 1,225 public theorems, 143 definitions.
 
 [← All areas](../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
 | Module | Public theorems | Title |
 |---|---:|---|
 | `AdditiveMonomialIndependence` | 2 | Algebraic Independence of Monomials of Additive Functions |
-| `AdditiveSubgradient` | 31 | Darboux Boundedness for Additive Maps and Rational Subgradients of Midpoint-Convex Functions |
+| `AdditiveSubgradient` | 8 | Darboux Boundedness for Additive Maps and Rational Subgradients of Midpoint-Convex Functions |
 | `AlmostAdditive` | 25 | Almost-Additive and Almost-Pexider Functional Equations |
 | `Associativity` | 18 | Maksa's Special Associativity Equation on Positive Cones |
 | `BiadditiveStability` | 24 | Local and Multivariate Stability of Biadditive Functional Equations |
@@ -65,7 +65,7 @@ This module formalizes Székelyhidi's lemma on the algebraic and linear independ
 
 ### Darboux Boundedness for Additive Maps and Rational Subgradients of Midpoint-Convex Functions
 
-`PaperLib.Analysis.FunctionalEquation.AdditiveSubgradient` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FunctionalEquation/AdditiveSubgradient.lean) · 31 public theorems · 2 definitions · 961 lines
+`PaperLib.Analysis.FunctionalEquation.AdditiveSubgradient` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/FunctionalEquation/AdditiveSubgradient.lean) · 8 public theorems · 2 definitions · 961 lines
 
 Foundational real-analytic and convex-analytic theory of **Cauchy's additive functional equation** (`ℝ →+ ℝ`) and **midpoint-convex** (Jensen-convex) functions on intervals of `ℝ`:
 

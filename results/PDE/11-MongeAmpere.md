@@ -1,6 +1,6 @@
 # PDE — MongeAmpere
 
-Area `PaperLib.Analysis.PDE` of DeepMind's PaperLib: 1,823 modules, 47,457 public theorems, 9,470 definitions. This file is part 11 of 21 (126 modules).
+Area `PaperLib.Analysis.PDE` of DeepMind's PaperLib: 1,823 modules, 47,452 public theorems, 9,470 definitions. This file is part 11 of 21 (126 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -117,7 +117,7 @@ Area `PaperLib.Analysis.PDE` of DeepMind's PaperLib: 1,823 modules, 47,457 publi
 | `MongeAmpere/Sb/OddReflection` | 19 | McShane–Whitney Hölder extension and classical `C²` odd reflection across a hyperplane |
 | `MongeAmpere/Sb/OneDim` | 25 | One-Dimensional Linear Elliptic and Monge–Ampère Dirichlet Solvers |
 | `MongeAmpere/Sb/PartialRegularity` | 25 | Local `C^{k,α}` regularity algebra, partial-derivative assembly, and global patching |
-| `MongeAmpere/Sb/PoissonBoundary` | 10 | Global `C^{2,α}(closure Ω)` solvability of the Dirichlet Poisson problem |
+| `MongeAmpere/Sb/PoissonBoundary` | 5 | Global `C^{2,α}(closure Ω)` solvability of the Dirichlet Poisson problem |
 | `MongeAmpere/Sb/SbvpBox` | 19 | Domain Boxes, Extension Bounds, and Fixed-Point Upgrades for Fourth-Order Continuation |
 | `MongeAmpere/Sb/SbvpContinuation` | 1 | Two-Stage Leray–Schauder Continuation for Fourth-Order Monge–Ampère SBVPs |
 | `MongeAmpere/Sb/SbvpSetup` | 27 | Setup and Continuity Infrastructure for Fourth-Order Monge–Ampère Continuation |
@@ -2222,7 +2222,7 @@ Reusable higher-regularity infrastructure for bootstrapping `C^{2,α}` solutions
 
 ### Global `C^{2,α}(closure Ω)` solvability of the Dirichlet Poisson problem
 
-`PaperLib.Analysis.PDE.MongeAmpere.Sb.PoissonBoundary` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/PDE/MongeAmpere/Sb/PoissonBoundary.lean) · 10 public theorems · 8 definitions · 397 lines
+`PaperLib.Analysis.PDE.MongeAmpere.Sb.PoissonBoundary` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/PDE/MongeAmpere/Sb/PoissonBoundary.lean) · 5 public theorems · 8 definitions · 397 lines
 
 This module constructs the negative Laplacian `-Δ` as a continuous linear operator on `PaperLib.PDE.DomainCkHolderSpace` and proves global `C^{2,α}` Dirichlet solvability and bijectivity on arbitrary bounded `C^{2,α}` domains, all under standard Lean axioms.
 

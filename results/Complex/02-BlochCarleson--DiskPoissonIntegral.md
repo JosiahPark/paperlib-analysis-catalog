@@ -1,6 +1,6 @@
 # Complex — BlochCarleson – DiskPoissonIntegral
 
-Area `PaperLib.Analysis.Complex` of DeepMind's PaperLib: 910 modules, 28,757 public theorems, 4,356 definitions. This file is part 2 of 12 (95 modules).
+Area `PaperLib.Analysis.Complex` of DeepMind's PaperLib: 910 modules, 28,750 public theorems, 4,356 definitions. This file is part 2 of 12 (95 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -1995,7 +1995,7 @@ Extended-valued interior Dirichlet integral `E(u) = (2π)⁻¹ ∬_𝔻 ‖∇u(
 - `PaperLib.Complex.eqOn_diskPoissonIntegral_of_diskDirichletEnergy_eq`: uniqueness of the Dirichlet-energy-minimizing extension for finite-energy continuous boundary data.
 - `PaperLib.Complex.diskDirichletEnergy_add_of_eq_zero_on_sphere`: exact Pythagorean orthogonality `E(P[f] + g) = E(P[f]) + E(g)` for all `g ∈ M(0)`.
 
-**Sources**: [Saksman & Sundberg 2006](https://doi.org/10.1090/conm/393/07379), *Comparing topologies on the space of composition operators*; [Evans 2010](https://doi.org/10.1090/gsm/019), *Partial Differential Equations*; Evans 2010, *Partial Differential Equations*; [Douglas 1931](https://doi.org/10.1090/s0002-9947-1931-1501590-9), *Solution of the Problem of Plateau*
+**Sources**: [Saksman & Sundberg 2006](https://doi.org/10.1090/conm/393/07379), *Comparing topologies on the space of composition operators*; [Evans 2010](https://doi.org/10.1090/gsm/019), *Partial Differential Equations*; [Douglas 1931](https://doi.org/10.1090/s0002-9947-1931-1501590-9), *Solution of the Problem of Plateau*
 
 
 ### Foundations for Gagliardo's Trace Extension Theorem on the Unit Disk
@@ -2192,6 +2192,6 @@ Classical polar Poisson kernel, Fourier cosine expansion, Poisson integral solut
 - `PaperLib.Complex.abs_realCosCoeff_le_two_mul_norm`, `PaperLib.Complex.abs_realSinCoeff_le_two_mul_norm`, `PaperLib.Complex.abs_realCosCoeff_le_two_mul_Lp_norm`, `PaperLib.Complex.abs_realSinCoeff_le_two_mul_Lp_norm`: uniform and `L²` Fourier coefficient bounds.
 - `PaperLib.Complex.radialFourierCoeff_diskPoissonIntegral`: exact formula `A₀(r) = a₀(f)`, `Aₙ(r) = rⁿ aₙ(f)`, `Bₙ(r) = rⁿ bₙ(f)` for `r ∈ [0, 1]`.
 
-**Sources**: [Evans 2010](https://doi.org/10.1090/gsm/019), *Partial Differential Equations*; Rudin 1987, *Real and Complex Analysis*; Evans 2010, *Partial Differential Equations*
+**Sources**: [Evans 2010](https://doi.org/10.1090/gsm/019), *Partial Differential Equations*; Rudin 1987, *Real and Complex Analysis*
 
 

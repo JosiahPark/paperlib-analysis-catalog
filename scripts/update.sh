@@ -36,19 +36,21 @@ cp -r "$WORK/out/site/data" "$HERE/docs/data"
 cp "$WORK/out/site/index.html" "$HERE/docs/index.html"
 touch "$HERE/docs/.nojekyll"
 
-# Replace the results table in README.md (the text between the two results-table markers).
-python3 - "$HERE/README.md" "$WORK/out/repo/README.table.md" <<'PY'
-import re, sys
-readme, table = sys.argv[1], sys.argv[2]
+# Replace the numbers table and the results table in README.md (the text between their markers).
+python3 - "$HERE/README.md" "$WORK/out/repo" <<'PY'
+import os, sys
+readme, out = sys.argv[1], sys.argv[2]
 text = open(readme, encoding="utf-8").read()
-start, end = "<!-- results-table:start -->", "<!-- results-table:end -->"
-if start not in text or end not in text:
-    sys.exit("error: README.md has lost its results-table markers; the table was not updated")
-body = open(table, encoding="utf-8").read().rstrip("\n")
-text = text[:text.index(start) + len(start)] + "\n" + body + "\n" + text[text.index(end):]
+for name, fragment in (("stats", "README.stats.md"), ("results-table", "README.table.md")):
+    start, end = f"<!-- {name}:start -->", f"<!-- {name}:end -->"
+    if start not in text or end not in text:
+        sys.exit(f"error: README.md has lost its {name} markers; it was not updated")
+    body = open(os.path.join(out, fragment), encoding="utf-8").read().rstrip("\n")
+    text = text[:text.index(start) + len(start)] + "\n" + body + "\n" + text[text.index(end):]
 open(readme, "w", encoding="utf-8").write(text)
 PY
 
 echo
 echo "Done. Rebuilt against $SHA ($DATE)."
-echo "Outside its results table, README.md still names the previous commit and its counts, as do INSTRUCTIONS.md and NOTICE: update them by hand."
+echo "The prose of README.md and INSTRUCTIONS.md, and NOTICE, still name the previous commit and its counts."
+echo "Update them by hand, then run: python3 scripts/check.py $UP"

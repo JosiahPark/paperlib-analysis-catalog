@@ -1,6 +1,6 @@
 # Spectral — PolyharmonicWeighted – TikhonovSource
 
-Area `PaperLib.Analysis.Spectral` of DeepMind's PaperLib: 356 modules, 11,778 public theorems, 2,196 definitions. This file is part 4 of 5 (88 modules).
+Area `PaperLib.Analysis.Spectral` of DeepMind's PaperLib: 356 modules, 11,732 public theorems, 2,196 definitions. This file is part 4 of 5 (88 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -17,7 +17,7 @@ Area `PaperLib.Analysis.Spectral` of DeepMind's PaperLib: 356 modules, 11,778 pu
 | `RayleighEnvelope` | 75 | Variational Envelopes of Parameter-Dependent Rayleigh Quotients |
 | `RayleighExtremal` | 30 | Extremal Spectral Bounds, Rayleigh Quotients, and Inner-Product Invariance |
 | `RayleighRitzCluster` | 29 | Cluster-Robust Rayleigh–Ritz Eigenvalue Bounds |
-| `RayleighSpectrum` | 48 | Rayleigh-Quotient Extremal Characterization of Self-Adjoint Spectra |
+| `RayleighSpectrum` | 2 | Rayleigh-Quotient Extremal Characterization of Self-Adjoint Spectra |
 | `RealSpectralMeasure` | 42 | Projection Order, Self-Adjoint Real Spectral PVMs, and Finite-Additive Constructors |
 | `Reflectionless/AveragedFourier` | 8 | Averaged Fourier Decay from Endpoint-Residue Pole Expansions |
 | `Reflectionless/BorelTransform` | 28 | Borel Transforms, Gap Dirichlet Zeros, and Boundary Non-Vanishing |
@@ -377,7 +377,7 @@ Variational projection theory and cluster-robust relative eigenvalue error bound
 
 ### Rayleigh-Quotient Extremal Characterization of Self-Adjoint Spectra
 
-`PaperLib.Analysis.Spectral.RayleighSpectrum` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Spectral/RayleighSpectrum.lean) · 48 public theorems · 3 definitions · 880 lines
+`PaperLib.Analysis.Spectral.RayleighSpectrum` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Spectral/RayleighSpectrum.lean) · 2 public theorems · 3 definitions · 880 lines
 
 For a bounded self-adjoint operator `A : E →L[𝕜] E` on a complete Hilbert space `E` over `RCLike 𝕜`, the real spectrum `spectrum ℝ A` (with respect to `ContinuousLinearMap.realAlgebra`) is compact, and nonempty whenever `E` is nontrivial. Its infimum and supremum coincide with the infimum and supremum of the Rayleigh quotient `A.rayleighQuotient` on the unit sphere (and on `E \ {0}`), yielding the sharp quadratic-form envelope `sInf (spectrum ℝ A) * ‖x‖ ^ 2 ≤ RCLike.re ⟪A x, x⟫_𝕜 ≤ sSup (spectrum ℝ A) * ‖x‖ ^ 2`.
 

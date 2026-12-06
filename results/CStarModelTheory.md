@@ -1,4 +1,4 @@
-# C* Model Theory
+# C*-Model Theory
 
 Area `PaperLib.Analysis.CStarModelTheory` of DeepMind's PaperLib: 22 modules, 713 public theorems, 296 definitions.
 

@@ -1,6 +1,6 @@
 # Approximation — L2SamplingWidth – SparseReLUNetwork
 
-Area `PaperLib.Analysis.Approximation` of DeepMind's PaperLib: 233 modules, 7,552 public theorems, 1,379 definitions. This file is part 2 of 3 (86 modules).
+Area `PaperLib.Analysis.Approximation` of DeepMind's PaperLib: 233 modules, 7,525 public theorems, 1,379 definitions. This file is part 2 of 3 (86 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 

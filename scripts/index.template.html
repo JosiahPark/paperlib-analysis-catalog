@@ -52,7 +52,7 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
   </div>
   <div class="search">
     <label for="q" hidden>Search the catalog</label>
-    <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search titles, declaration names, authors: Balian-Low, isGaborFrame, Daubechies">
+    <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search titles, declaration names, authors: Riesz-Thorin, lpOfFinsupp, Hörmander">
     <small id="ftstatus" aria-live="polite"></small>
   </div>
   <nav class="views" role="tablist" aria-label="Views">
@@ -202,7 +202,7 @@ let results = [], shown = 0, terms = [], hlRe = null, moduleByName = null;
 const escMap = {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'};
 const escHtml = s => s.replace(/[&<>"]/g, c => escMap[c]);
 const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-// Search ignores case, accents and dash style, so "hormander" finds Hörmander and "balian-low" finds Balian–Low.
+// Search ignores case, accents and dash style, so "hormander" finds Hörmander and "riesz-thorin" finds Riesz–Thorin.
 const FOLD = {'ł':'l','ø':'o','đ':'d','ı':'i','ß':'ss','æ':'ae','œ':'oe'};
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u2010-\u2015\u2212]/g, '-').replace(/[łøđıßæœ]/g, c => FOLD[c]);
 const VAR = {a:'àáâãäåāăą',c:'çćč',e:'èéêëēėęě',i:'ìíîïīı',l:'ł',n:'ñńň',o:'òóôõöøōő',s:'śšş',u:'ùúûüūůű',y:'ýÿ',z:'źżž',g:'ğ',r:'ř',d:'đ','-':'‐‑‒–—―−'};
@@ -460,14 +460,14 @@ function renderAbout(){
   listEl.innerHTML = '<div class="about-body">' +
     '<h2>What this is</h2><p>A searchable index of <code>PaperLib/Analysis</code>, the analysis part of PaperLib, the shared Lean 4 library behind Google DeepMind\'s <a href="' + up + '" target="_blank" rel="noopener">formal-papers</a> project. It covers the repository as of commit <a href="' + up + '/tree/' + TOT.sha + '" target="_blank" rel="noopener"><code>' + TOT.sha.slice(0, 7) + '</code></a> (' + TOT.sha_date + ').</p>' +
     '<dl><dt>' + fmt(TOT.modules) + '</dt><dd>Lean modules in ' + fmt(TOT.areas) + ' areas, ' + fmt(TOT.lines) + ' lines</dd>' +
-    '<dt>' + fmt(TOT.thm_pub) + '</dt><dd>public theorems and lemmas (' + fmt(TOT.thm_tot) + ' counting private helpers)</dd>' +
+    '<dt>' + fmt(TOT.thm_pub) + '</dt><dd>public theorems and lemmas (' + fmt(TOT.thm_tot) + ' counting private ones)</dd>' +
     '<dt>' + fmt(TOT.defs) + '</dt><dd>definitions, structures and classes</dd>' +
     '<dt>' + fmt(TOT.works) + '</dt><dd>distinct books and papers cited in the literature annotations</dd>' +
     '<dt>' + fmt(TOT.mega) + '</dt><dd>megatheorems, with ' + fmt(TOT.megacor) + ' tagged dependent results</dd>' +
     '<dt>' + fmt(TOT.caveats) + '</dt><dd>formalization caveats across ' + fmt(TOT.caveat_modules) + ' modules</dd></dl>' +
     '<h2>How to read an entry</h2><p>Each entry is one Lean module. The title, description and main declarations come from the module\'s own header comment. Literature notes, cited works and caveats come from the repository\'s annotation files, which link declarations to books and papers. Open a module to copy its import line or jump to the source.</p>' +
     '<h2>Read this before relying on anything</h2><p>PaperLib\'s formalizations, documentation and annotations were generated autonomously by AI systems, and its maintainers say plainly that they expect mistakes. Lean checks the proofs, but a definition or statement can still differ from the mathematics it is named after. Megatheorems are not proved at all. Check the statement in the source before you cite or build on a result.</p>' +
-    '<p>The counts here come from scanning the source text for declarations. Nothing was compiled, so they can differ slightly from what Lean itself would report.</p>' +
+    '<p>The counts here come from scanning the source text for declarations. Nothing was compiled, so they can differ slightly from what Lean itself would report. A theorem counts as public when its module exports it: it is marked <code>public</code>, or it sits in a <code>public section</code> and is not marked <code>private</code>.</p>' +
     '<h2>Provenance</h2><p>This catalog is unofficial and is not affiliated with Google or Google DeepMind. PaperLib is licensed under Apache 2.0; the excerpts shown here are reproduced under that license.</p></div>';
 }
 

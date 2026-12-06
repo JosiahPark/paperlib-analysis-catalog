@@ -1,10 +1,10 @@
 id,authors,year,title,venue,type,doi,link,modules_citing
 10.1007/978-0-387-70914-7,"Brezis, Haim",2010,"Functional Analysis, Sobolev Spaces and Partial Differential Equations",Springer,book,10.1007/978-0-387-70914-7,https://doi.org/10.1007/978-0-387-70914-7,848
-10.1090/gsm/019,"Evans, Lawrence Craig",2010,Partial Differential Equations,American Mathematical Society,book,10.1090/gsm/019,https://doi.org/10.1090/gsm/019,800
+10.1090/gsm/019,"Evans, Lawrence Craig",2010,Partial Differential Equations,American Mathematical Society,book,10.1090/gsm/019,https://doi.org/10.1090/gsm/019,801
 10.1007/978-3-642-61798-0,"Gilbarg, David; Trudinger, Neil S.",2001,Elliptic Partial Differential Equations of Second Order,Springer,book,10.1007/978-3-642-61798-0,https://doi.org/10.1007/978-3-642-61798-0,694
 10.1007/978-1-4939-1194-3,"Grafakos, Loukas",2014,Classical Fourier Analysis,"Springer, New York",book,10.1007/978-1-4939-1194-3,https://doi.org/10.1007/978-1-4939-1194-3,645
 10.1017/cbo9781107325937,"Andrews, G.; Askey, R.; Roy, Ranjan",1999,Special Functions,Cambridge University Press,book,10.1017/cbo9781107325937,https://doi.org/10.1017/cbo9781107325937,504
-10.1007/978-3-642-61497-2,"Hörmander, Lars",2003,The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis,Springer,book,10.1007/978-3-642-61497-2,https://doi.org/10.1007/978-3-642-61497-2,500
+10.1007/978-3-642-61497-2,"Hörmander, Lars",2003,The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis,Springer,book,10.1007/978-3-642-61497-2,https://doi.org/10.1007/978-3-642-61497-2,504
 10.1090/gsm/181,"Leoni, Giovanni",2017,A First Course in Sobolev Spaces,American Mathematical Society,book,10.1090/gsm/181,https://doi.org/10.1090/gsm/181,390
 10.1007/978-3-642-66282-9,"Kato, Tosio",1995,Perturbation Theory for Linear Operators,Springer,book,10.1007/978-3-642-66282-9,https://doi.org/10.1007/978-3-642-66282-9,353
 10.1007/978-1-4939-1230-8,"Grafakos, Loukas",2014,Modern Fourier Analysis,Springer,book,10.1007/978-1-4939-1230-8,https://doi.org/10.1007/978-1-4939-1230-8,335
@@ -30,8 +30,8 @@ id,authors,year,title,venue,type,doi,link,modules_citing
 10.1007/978-3-540-34514-5,"Bogachev, Vladimir I.",2007,Measure Theory,Springer,book,10.1007/978-3-540-34514-5,https://doi.org/10.1007/978-3-540-34514-5,197
 10.1201/b18333,"Evans, Lawrence Craig; Gariepy, Ronald F.",2015,"Measure Theory and Fine Properties of Functions, Revised Edition",Chapman and Hall/CRC,book,10.1201/b18333,https://doi.org/10.1201/b18333,197
 10.1090/coll/023,"Szegő, Gábor",1939,Orthogonal Polynomials,American Mathematical Society,book,10.1090/coll/023,https://doi.org/10.1090/coll/023,196
+10.1007/978-3-319-31557-7,"Albiac, Fernando; Kalton, Nigel J.",2016,Topics in Banach Space Theory,Springer,book,10.1007/978-3-319-31557-7,https://doi.org/10.1007/978-3-319-31557-7,196
 10.1017/cbo9781107325982,"Ismail, Mourad E. H.",2005,Classical and Quantum Orthogonal Polynomials in One Variable,Cambridge University Press,book,10.1017/cbo9781107325982,https://doi.org/10.1017/cbo9781107325982,192
-10.1007/978-3-319-31557-7,"Albiac, Fernando; Kalton, Nigel J.",2016,Topics in Banach Space Theory,Springer,book,10.1007/978-3-319-31557-7,https://doi.org/10.1007/978-3-319-31557-7,192
 10.1007/978-3-319-48520-1,"Hytönen, Tuomas; van Neerven, Jan; Veraar, Mark; Weis, Lutz",2016,Analysis in Banach Spaces,Springer,book,10.1007/978-3-319-48520-1,https://doi.org/10.1007/978-3-319-48520-1,190
 10.1017/cbo9780511840371,"Horn, Roger A.; Johnson, Charles R.",1991,Topics in Matrix Analysis,Cambridge University Press,book,10.1017/cbo9780511840371,https://doi.org/10.1017/cbo9780511840371,188
 10.1007/978-3-322-90559-8,"Jarchow, Hans",1981,Locally Convex Spaces,B. G. Teubner,book,10.1007/978-3-322-90559-8,https://doi.org/10.1007/978-3-322-90559-8,187
@@ -52,9 +52,9 @@ id,authors,year,title,venue,type,doi,link,modules_citing
 10.1090/mmono/023,"Ladyzhenskaya, Olga A.; Solonnikov, Vsevolod A.; Ural'tseva, Nina N.",1968,Linear and Quasi-linear Equations of Parabolic Type,American Mathematical Society,book,10.1090/mmono/023,https://doi.org/10.1090/mmono/023,150
 10.1016/c2013-0-11254-8,"Olver, Frank W. J.",1974,Asymptotics and Special Functions,"Academic Press, New York",book,10.1016/c2013-0-11254-8,https://doi.org/10.1016/c2013-0-11254-8,149
 10.1007/978-1-4612-6313-5,"Conway, John B.",1978,Functions of One Complex Variable I,Springer,book,10.1007/978-1-4612-6313-5,https://doi.org/10.1007/978-1-4612-6313-5,148
+10.1007/978-1-4612-6027-1,"Weidmann, Joachim",1980,Linear Operators in Hilbert Spaces,Springer,book,10.1007/978-1-4612-6027-1,https://doi.org/10.1007/978-1-4612-6027-1,140
 10.1090/gsm/088,"Brown, Nathanial; Ozawa, Narutaka",2008,C*-Algebras and Finite-Dimensional Approximations,American Mathematical Society,book,10.1090/gsm/088,https://doi.org/10.1090/gsm/088,139
 10.1007/978-3-662-11761-3,"Magnus, Wilhelm; Oberhettinger, Fritz; Soni, Raj Pal",1966,Formulas and Theorems for the Special Functions of Mathematical Physics,Springer,book,10.1007/978-3-662-11761-3,https://doi.org/10.1007/978-3-662-11761-3,139
-10.1007/978-1-4612-6027-1,"Weidmann, Joachim",1980,Linear Operators in Hilbert Spaces,Springer,book,10.1007/978-1-4612-6027-1,https://doi.org/10.1007/978-1-4612-6027-1,136
 10.1017/cbo9780511525919,"van den Dries, Lou",1998,Tame Topology and O-minimal Structures,Cambridge University Press,book,10.1017/cbo9780511525919,https://doi.org/10.1017/cbo9780511525919,134
 10.1007/978-3-0346-0416-1,"Triebel, Hans",1983,Theory of Function Spaces,Birkhäuser,book,10.1007/978-3-0346-0416-1,https://doi.org/10.1007/978-3-0346-0416-1,131
 10.1007/978-3-662-02770-7,"Pommerenke, Christian",1992,Boundary Behaviour of Conformal Maps,"Springer, Berlin",book,10.1007/978-3-662-02770-7,https://doi.org/10.1007/978-3-662-02770-7,130
@@ -66,7 +66,7 @@ id,authors,year,title,venue,type,doi,link,modules_citing
 10.1093/oso/9780198534938.001.0001,"Rahman, Qazi Ibadur; Schmeisser, Gerhard",2002,Analytic Theory of Polynomials,Oxford University Press,book,10.1093/oso/9780198534938.001.0001,https://doi.org/10.1093/oso/9780198534938.001.0001,124
 10.1007/978-3-642-66557-8,"Lindenstrauss, Joram; Tzafriri, Lior",1977,Classical Banach Spaces I,Springer,book,10.1007/978-3-642-66557-8,https://doi.org/10.1007/978-3-642-66557-8,123
 10.1093/oso/9780198514855.001.0001,"Meise, Reinhold; Vogt, Dietmar",1997,Introduction to Functional Analysis,Oxford University Press,book,10.1093/oso/9780198514855.001.0001,https://doi.org/10.1093/oso/9780198514855.001.0001,123
-10.1007/978-1-4613-0131-8,"Heinonen, Juha",2001,Lectures on Analysis on Metric Spaces,Springer,book,10.1007/978-1-4613-0131-8,https://doi.org/10.1007/978-1-4613-0131-8,122
+10.1007/978-1-4613-0131-8,"Heinonen, Juha",2001,Lectures on Analysis on Metric Spaces,Springer,book,10.1007/978-1-4613-0131-8,https://doi.org/10.1007/978-1-4613-0131-8,123
 10.1215/s0012-7094-04-12734-4,"Meyer, Ralf",2005,On a representation of the idele class group related to primes and zeros of L-functions,Duke Mathematical Journal,article-journal,10.1215/s0012-7094-04-12734-4,https://doi.org/10.1215/s0012-7094-04-12734-4,122
 10.1090/coll/043,"Caffarelli, Luis; Cabré, Xavier",1995,Fully Nonlinear Elliptic Equations,American Mathematical Society,book,10.1090/coll/043,https://doi.org/10.1090/coll/043,120
 10.1007/b97696,"Engel, Klaus-Jochen; Nagel, Rainer J.",2000,One-Parameter Semigroups for Linear Evolution Equations,Springer Nature,book,10.1007/b97696,https://doi.org/10.1007/b97696,120
@@ -98,11 +98,11 @@ id,authors,year,title,venue,type,doi,link,modules_citing
 10.1017/cbo9780511526251,"Gasper, George; Rahman, Mizan",2004,Basic Hypergeometric Series,Cambridge University Press,book,10.1017/cbo9780511526251,https://doi.org/10.1017/cbo9780511526251,93
 10.1017/cbo9781107786134,"Dunkl, Charles F.; Xu, Yuan",2014,Orthogonal Polynomials of Several Variables,Cambridge University Press,book,10.1017/cbo9781107786134,https://doi.org/10.1017/cbo9781107786134,93
 10.1007/978-1-4612-0793-1,"Borwein, Peter; Erdélyi, Tamás",1995,Polynomials and Polynomial Inequalities,Springer,book,10.1007/978-1-4612-0793-1,https://doi.org/10.1007/978-1-4612-0793-1,93
+10.1090/cln/010,"Cazenave, Thierry",2003,Semilinear Schrödinger Equations,American Mathematical Society,book,10.1090/cln/010,https://doi.org/10.1090/cln/010,93
 10.4007/annals.2015.182.1.9,"Bourgain, Jean; Demeter, Ciprian",2015,The proof of the l^2 Decoupling Conjecture,Annals of Mathematics,article-journal,10.4007/annals.2015.182.1.9,https://doi.org/10.4007/annals.2015.182.1.9,93
 10.1090/fim/006,"Davidson, Kenneth R.",1996,C*-Algebras by Example,American Mathematical Society,book,10.1090/fim/006,https://doi.org/10.1090/fim/006,92
 10.1007/978-3-642-52814-9,"Yosida, Kôsaku",1965,Functional Analysis,"Springer, Berlin",book,10.1007/978-3-642-52814-9,https://doi.org/10.1007/978-3-642-52814-9,92
 10.7208/chicago/9780226764320.001.0001,"Constantin, Peter; Foias, Ciprian",1988,Navier-Stokes Equations,University of Chicago Press,book,10.7208/chicago/9780226764320.001.0001,https://doi.org/10.7208/chicago/9780226764320.001.0001,92
-10.1090/cln/010,"Cazenave, Thierry",2003,Semilinear Schrödinger Equations,American Mathematical Society,book,10.1090/cln/010,https://doi.org/10.1090/cln/010,92
 10.1007/bfb0077279,"Schober, Glenn",1975,Univalent Functions-Selected Topics,Springer Berlin Heidelberg,book,10.1007/bfb0077279,https://doi.org/10.1007/bfb0077279,92
 10.1007/978-3-662-03282-4,"Adams, David R.; Hedberg, Lars Inge",1996,Function Spaces and Potential Theory,Springer,book,10.1007/978-3-662-03282-4,https://doi.org/10.1007/978-3-662-03282-4,91
 10.1017/cbo9780511613203,"Majda, Andrew J.; Bertozzi, Andrea L.",2001,Vorticity and Incompressible Flow,Cambridge University Press,book,10.1017/cbo9780511613203,https://doi.org/10.1017/cbo9780511613203,91
@@ -129,12 +129,13 @@ id,authors,year,title,venue,type,doi,link,modules_citing
 10.1017/cbo9780511623721,"Davies, E. Brian",1995,Spectral Theory and Differential Operators,Cambridge University Press,book,10.1017/cbo9780511623721,https://doi.org/10.1017/cbo9780511623721,77
 10.1007/bf02392268,"Gehring, F. W.",1973,The Lp-integrability of the partial derivatives of A quasiconformal mapping,Acta Mathematica,article-journal,10.1007/bf02392268,https://doi.org/10.1007/bf02392268,77
 10.1215/s0012-7094-96-08416-1,"van den Dries, Lou; Miller, Chris",1996,Geometric categories and o-minimal structures,Duke Mathematical Journal,article-journal,10.1215/s0012-7094-96-08416-1,https://doi.org/10.1215/s0012-7094-96-08416-1,76
+10.1007/978-3-662-00547-7,"Deimling, Klaus",1985,Nonlinear Functional Analysis,Springer,book,10.1007/978-3-662-00547-7,https://doi.org/10.1007/978-3-662-00547-7,76
 10.1515/9783110560961,"Thomas, Derek K.; Tuneski, Nikola; Vasudevarao, Allu",2018,Univalent Functions,De Gruyter,book,10.1515/9783110560961,https://doi.org/10.1515/9783110560961,76
+10.1017/cbo9780511804441,"Boyd, Stephen; Vandenberghe, Lieven",2004,Convex Optimization,Cambridge University Press,book,10.1017/cbo9780511804441,https://doi.org/10.1017/cbo9780511804441,75
 10.1007/978-1-4612-0005-5,"Gracia-Bondía, José M; Várilly, Joseph C; Figueroa, Héctor",2001,Elements of Noncommutative Geometry,Birkhäuser,book,10.1007/978-1-4612-0005-5,https://doi.org/10.1007/978-1-4612-0005-5,75
-10.1007/978-3-662-00547-7,"Deimling, Klaus",1985,Nonlinear Functional Analysis,Springer,book,10.1007/978-3-662-00547-7,https://doi.org/10.1007/978-3-662-00547-7,75
+10.1007/978-3-642-66451-9,"Bergh, Jöran; Löfström, Jörgen",1976,Interpolation Spaces,Springer,book,10.1007/978-3-642-66451-9,https://doi.org/10.1007/978-3-642-66451-9,75
 10.1007/bf01393835,"DiPerna, Ronald J.; Lions, Pierre-Louis",1989,"Ordinary differential equations, transport theory and Sobolev spaces",Inventiones Mathematicae,article-journal,10.1007/bf01393835,https://doi.org/10.1007/bf01393835,75
 10.1016/s0079-8169(08)x6067-2,"Garnett, John B.",1981,Bounded Analytic Functions,Academic Press,book,10.1016/s0079-8169(08)x6067-2,https://doi.org/10.1016/s0079-8169(08)x6067-2,74
-10.1017/cbo9780511804441,"Boyd, Stephen; Vandenberghe, Lieven",2004,Convex Optimization,Cambridge University Press,book,10.1017/cbo9780511804441,https://doi.org/10.1017/cbo9780511804441,74
 10.1007/978-1-4612-2968-1,"Kadison, Richard V.; Ringrose, John R.",1992,Fundamentals of the Theory of Operator Algebras,American Mathematical Society,book,10.1007/978-1-4612-2968-1,https://doi.org/10.1007/978-1-4612-2968-1,74
 10.1007/978-3-030-14501-9,"Lindqvist, Peter",2019,Notes on the Stationary p-Laplace Equation,Springer,book,10.1007/978-3-030-14501-9,https://doi.org/10.1007/978-3-030-14501-9,74
 10.1007/978-1-4612-0497-8,"Hedenmalm, Haakan; Korenblum, Boris; Zhu, Kehe",2000,Theory of Bergman Spaces,Springer,book,10.1007/978-1-4612-0497-8,https://doi.org/10.1007/978-1-4612-0497-8,74
@@ -142,7 +143,6 @@ id,authors,year,title,venue,type,doi,link,modules_citing
 10.1007/978-1-4471-0233-5,"Armitage, David H.; Gardiner, Stephen J.",2001,Classical Potential Theory,Springer,book,10.1007/978-1-4471-0233-5,https://doi.org/10.1007/978-1-4471-0233-5,73
 10.1007/978-3-642-65690-3,"Doetsch, Gustav",1974,Introduction to the Theory and Application of the Laplace Transformation,Springer Berlin Heidelberg,book,10.1007/978-3-642-65690-3,https://doi.org/10.1007/978-3-642-65690-3,73
 10.1007/bf02392215,"Fefferman, Charles; Stein, Elias M.",1972,Hp spaces of several variables,Acta Mathematica,article-journal,10.1007/bf02392215,https://doi.org/10.1007/bf02392215,72
-10.1007/978-3-642-66451-9,"Bergh, Jöran; Löfström, Jörgen",1976,Interpolation Spaces,Springer,book,10.1007/978-3-642-66451-9,https://doi.org/10.1007/978-3-642-66451-9,72
 10.1007/978-3-662-10451-4,"Takesaki, Masamichi",2003,Theory of Operator Algebras II,Springer,book,10.1007/978-3-662-10451-4,https://doi.org/10.1007/978-3-662-10451-4,72
 10.1007/978-1-4757-1918-5,"Range, R. Michael",1986,Holomorphic Functions and Integral Representations in Several Complex Variables,"Springer, New York",book,10.1007/978-1-4757-1918-5,https://doi.org/10.1007/978-1-4757-1918-5,71
 10.1007/978-3-662-43930-2,"Gorenflo, Rudolf; Kilbas, Anatoly A.; Mainardi, Francesco; Rogosin, Sergei V.",2014,"Mittag-Leffler Functions, Related Topics and Applications",Springer,book,10.1007/978-3-662-43930-2,https://doi.org/10.1007/978-3-662-43930-2,71
@@ -385,6 +385,7 @@ functionalanalysis1991,"Rudin, Walter",1991,Functional Analysis,McGraw-Hill,book
 10.1002/cpa.3160140317,"John, F.; Nirenberg, L.",1961,On functions of bounded mean oscillation,Communications on Pure and Applied Mathematics,article-journal,10.1002/cpa.3160140317,https://doi.org/10.1002/cpa.3160140317,35
 10.2307/1971120,"Diederich, Klas; Fornaess, John E.",1978,Pseudoconvex Domains with Real-Analytic Boundary,The Annals of Mathematics,article-journal,10.2307/1971120,https://doi.org/10.2307/1971120,35
 10.1007/978-1-4612-1146-4,"Beardon, Alan F.",1983,The Geometry of Discrete Groups,"Springer-Verlag, New York",book,10.1007/978-1-4612-1146-4,https://doi.org/10.1007/978-1-4612-1146-4,35
+10.1007/978-1-4613-8652-0,"Lehto, Olli",1987,Univalent Functions and Teichmüller Spaces,Springer,book,10.1007/978-1-4613-8652-0,https://doi.org/10.1007/978-1-4613-8652-0,35
 10.1007/978-1-4757-4383-8,"Conway, John B.",2007,A Course in Functional Analysis,Springer,book,10.1007/978-1-4757-4383-8,https://doi.org/10.1007/978-1-4757-4383-8,34
 10.1137/1.9781611971446,"Demmel, James W.",1997,Applied Numerical Linear Algebra,Society for Industrial and Applied Mathematics,book,10.1137/1.9781611971446,https://doi.org/10.1137/1.9781611971446,34
 10.1017/s0962492900002919,"Pinkus, Allan",1999,Approximation theory of the MLP model in neural networks,Acta Numerica,article-journal,10.1017/s0962492900002919,https://doi.org/10.1017/s0962492900002919,34
@@ -395,7 +396,6 @@ functionalanalysis1991,"Rudin, Walter",1991,Functional Analysis,McGraw-Hill,book
 10.1007/b97645,"Chicone, Carmen",1999,Ordinary Differential Equations with Applications,"Springer, New York",book,10.1007/b97645,https://doi.org/10.1007/b97645,34
 10.4064/sm-19-2-209-228,"Pełczyński, A.",1960,Projections in certain Banach spaces,Studia Mathematica,article-journal,10.4064/sm-19-2-209-228,https://doi.org/10.4064/sm-19-2-209-228,34
 10.1016/s0377-0427(00)00635-x,"Elbert, Á.",2001,Some recent results on the zeros of Bessel functions and orthogonal polynomials,Journal of Computational and Applied Mathematics,article-journal,10.1016/s0377-0427(00)00635-x,https://doi.org/10.1016/s0377-0427(00)00635-x,34
-10.1007/978-1-4613-8652-0,"Lehto, Olli",1987,Univalent Functions and Teichmüller Spaces,Springer,book,10.1007/978-1-4613-8652-0,https://doi.org/10.1007/978-1-4613-8652-0,34
 10.1017/cbo9780511623820,"Meyer, Yves; Salinger, D. H.",1989,Wavelets and Operators,Cambridge University Press,book,10.1017/cbo9780511623820,https://doi.org/10.1017/cbo9780511623820,34
 10.1007/978-0-387-72476-8,"Kaniuth, Eberhard",2009,A Course in Commutative Banach Algebras,Springer,book,10.1007/978-0-387-72476-8,https://doi.org/10.1007/978-0-387-72476-8,33
 10.1090/gsm/021,"Conway, John",1999,A Course in Operator Theory,American Mathematical Society,book,10.1090/gsm/021,https://doi.org/10.1090/gsm/021,33
@@ -471,6 +471,7 @@ functionalanalysis1991,"Rudin, Walter",1991,Functional Analysis,McGraw-Hill,book
 10.1007/978-1-4419-6950-7,"Dudley, Richard M.; Norvaiša, Rimas",2010,Concrete Functional Calculus,Springer New York,book,10.1007/978-1-4419-6950-7,https://doi.org/10.1007/978-1-4419-6950-7,29
 10.1016/s0764-4442(97)88893-3,"Dal Maso, Gianni; Murat, François; Orsina, Luigi; Prignet, Alain",1997,Definition and existence of renormalized solutions of elliptic equations with general measure data,Comptes Rendus de l'Académie des Sciences - Series I - Mathematics,article-journal,10.1016/s0764-4442(97)88893-3,https://doi.org/10.1016/s0764-4442(97)88893-3,29
 10.1007/978-1-4612-9976-9,"Graham, Colin C.; McGehee, O. Carruth",1979,Essays in Commutative Harmonic Analysis,"Springer, New York",book,10.1007/978-1-4612-9976-9,https://doi.org/10.1007/978-1-4612-9976-9,29
+10.1090/memo/0048,"Lindenstrauss, Joram",1964,Extension of compact operators,Memoirs of the American Mathematical Society,article-journal,10.1090/memo/0048,https://doi.org/10.1090/memo/0048,29
 10.1002/cpa.3160100406,"Lax, P. D.",1957,Hyperbolic systems of conservation laws II,Communications on Pure and Applied Mathematics,article-journal,10.1002/cpa.3160100406,https://doi.org/10.1002/cpa.3160100406,29
 10.1515/9780691213033,"Folland, Gerald B.",1976,Introduction to Partial Differential Equations,Princeton University Press,book,10.1515/9780691213033,https://doi.org/10.1515/9780691213033,29
 10.1090/s0002-9939-1988-0929421-x,"Brislawn, Chris",1988,Kernels of trace class operators,Proceedings of the American Mathematical Society,article-journal,10.1090/s0002-9939-1988-0929421-x,https://doi.org/10.1090/s0002-9939-1988-0929421-x,29
@@ -489,7 +490,6 @@ functionalanalysis1991,"Rudin, Walter",1991,Functional Analysis,McGraw-Hill,book
 10.1515/9781400826483,"Ouhabaz, El Maati",2004,Analysis of Heat Equations on Domains,"Princeton University Press, Princeton, NJ",book,10.1515/9781400826483,https://doi.org/10.1515/9781400826483,28
 10.1007/978-94-017-1043-5,"Mitrinović, D. S.; Pečarić, J. E.; Fink, A. M.",1993,Classical and New Inequalities in Analysis,Springer,book,10.1007/978-94-017-1043-5,https://doi.org/10.1007/978-94-017-1043-5,28
 10.1016/0022-1236(73)90051-7,"Ambrosetti, Antonio; Rabinowitz, Paul H",1973,Dual variational methods in critical point theory and applications,Journal of Functional Analysis,article-journal,10.1016/0022-1236(73)90051-7,https://doi.org/10.1016/0022-1236(73)90051-7,28
-10.1090/memo/0048,"Lindenstrauss, Joram",1964,Extension of compact operators,Memoirs of the American Mathematical Society,article-journal,10.1090/memo/0048,https://doi.org/10.1090/memo/0048,28
 10.1007/978-1-4684-9369-6,"Holmes, Richard B.",1975,Geometric Functional Analysis and its Applications,Springer,book,10.1007/978-1-4684-9369-6,https://doi.org/10.1007/978-1-4684-9369-6,28
 10.1090/amsip/047,"Grigor’yan, Alexander",2012,Heat Kernel and Analysis on Manifolds,American Mathematical Society,book,10.1090/amsip/047,https://doi.org/10.1090/amsip/047,28
 10.1006/jfan.2001.3925,"Trudinger, Neil S.; Wang, Xu-Jia",2002,Hessian Measures III,Journal of Functional Analysis,article-journal,10.1006/jfan.2001.3925,https://doi.org/10.1006/jfan.2001.3925,28
@@ -569,6 +569,7 @@ acourseinfunctionalanalysis1990,"Conway, John B.",1990,A Course in Functional An
 10.1090/s0002-9947-1949-0032833-2,"Fine, N. J.",1949,On the Walsh functions,Transactions of the American Mathematical Society,article-journal,10.1090/s0002-9947-1949-0032833-2,https://doi.org/10.1090/s0002-9947-1949-0032833-2,25
 10.1007/bf02546524,"Stein, Elias M.; Weiss, Guido",1960,On the theory of harmonic functions of several variables: I. The theory of Hp-spaces,Acta Mathematica,article-journal,10.1007/bf02546524,https://doi.org/10.1007/bf02546524,25
 10.1016/s0022-247x(02)00455-9,"Buffa, A.; Costabel, M.; Sheen, D.",2002,"On traces for H(curl, Omega) in Lipschitz domains",Journal of Mathematical Analysis and Applications,article-journal,10.1016/s0022-247x(02)00455-9,https://doi.org/10.1016/s0022-247x(02)00455-9,25
+10.1515/9781400886104,"Taylor, Michael Eugene",1981,Pseudodifferential Operators,Princeton University Press,book,10.1515/9781400886104,https://doi.org/10.1515/9781400886104,25
 10.1007/978-3-540-32902-2,"Dumortier, Freddy; Llibre, Jaume; Artés, Joan C.",2006,Qualitative Theory of Planar Differential Systems,Springer Berlin Heidelberg,book,10.1007/978-3-540-32902-2,https://doi.org/10.1007/978-3-540-32902-2,25
 10.1090/mmono/092,"Nikishin, E.; Sorokin, V.",1991,Rational Approximations and Orthogonality,American Mathematical Society,book,10.1090/mmono/092,https://doi.org/10.1090/mmono/092,25
 10.1137/060676040,"Groves, M. D.; Wahlén, E.",2007,Spatial Dynamics Methods for Solitary Gravity-Capillary Water Waves with an Arbitrary Distribution of Vorticity,SIAM Journal on Mathematical Analysis,article-journal,10.1137/060676040,https://doi.org/10.1137/060676040,25
@@ -594,7 +595,6 @@ acourseinfunctionalanalysis1990,"Conway, John B.",1990,A Course in Functional An
 10.4007/annals.2010.172.713,"Ozawa, Narutaka; Popa, Sorin",2010,On a class of II_1 factors with at most one Cartan subalgebra,Annals of Mathematics,article-journal,10.4007/annals.2010.172.713,https://doi.org/10.4007/annals.2010.172.713,24
 10.1002/cpa.3160100201,"Kato, Tosio",1957,On the eigenfunctions of many-particle systems in quantum mechanics,Communications on Pure and Applied Mathematics,article-journal,10.1002/cpa.3160100201,https://doi.org/10.1002/cpa.3160100201,24
 10.1007/978-1-4615-9966-1,"John, Fritz",1971,Partial Differential Equations,Springer US,book,10.1007/978-1-4615-9966-1,https://doi.org/10.1007/978-1-4615-9966-1,24
-10.1515/9781400886104,"Taylor, Michael Eugene",1981,Pseudodifferential Operators,Princeton University Press,book,10.1515/9781400886104,https://doi.org/10.1515/9781400886104,24
 10.1017/cbo9780511662195,"Dimassi, Mouez; Sjöstrand, Johannes",1999,Spectral Asymptotics in the Semi-Classical Limit,Cambridge University Press,book,10.1017/cbo9780511662195,https://doi.org/10.1017/cbo9780511662195,24
 10.1007/bf01166225,"Grüter, Michael; Widman, Kjell-Ove",1982,The Green function for uniformly elliptic equations,Manuscripta Mathematica,article-journal,10.1007/bf01166225,https://doi.org/10.1007/bf01166225,24
 10.1002/cpa.3160320304,"Hörmander, L.",1979,The Weyl calculus of pseudo-differential operators,Communications on Pure and Applied Mathematics,article-journal,10.1002/cpa.3160320304,https://doi.org/10.1002/cpa.3160320304,24
@@ -800,6 +800,7 @@ acourseinfunctionalanalysis1990,"Conway, John B.",1990,A Course in Functional An
 10.1088/0951-7715/27/12/2909,"Kyed, Mads",2014,The existence and regularity of time-periodic solutions to the three-dimensional Navier–Stokes equations in the whole space,Nonlinearity,article-journal,10.1088/0951-7715/27/12/2909,https://doi.org/10.1088/0951-7715/27/12/2909,19
 10.1007/978-1-4612-0939-3,"Remmert, Reinhold",1991,Theory of Complex Functions,Springer Nature,book,10.1007/978-1-4612-0939-3,https://doi.org/10.1007/978-1-4612-0939-3,19
 10.1007/978-4-431-53938-4,"Aomoto, Kazuhiko; Kita, Michitake",2011,Theory of Hypergeometric Functions,Springer,book,10.1007/978-4-431-53938-4,https://doi.org/10.1007/978-4-431-53938-4,19
+10.4153/cjm-1955-032-1,"Bartle, R. G.; Dunford, N.; Schwartz, J.",1955,Weak Compactness and Vector Measures,Canadian Journal of Mathematics,article-journal,10.4153/cjm-1955-032-1,https://doi.org/10.4153/cjm-1955-032-1,19
 10.2307/1968331,"von Neumann, John",1932,Über adjungierte Funktionaloperatoren,The Annals of Mathematics,article-journal,10.2307/1968331,https://doi.org/10.2307/1968331,19
 10.1215/ijm/1256051007,"Choi, Man-Duen",1974,A Schwarz inequality for positive linear maps on C*-algebras,Illinois Journal of Mathematics,article-journal,10.1215/ijm/1256051007,https://doi.org/10.1215/ijm/1256051007,18
 10.4310/mrl.2000.v7.n4.a1,"Lacey, Michael; Thiele, Christoph",2000,A proof of boundedness of the Carleson operator,Mathematical Research Letters,article-journal,10.4310/mrl.2000.v7.n4.a1,https://doi.org/10.4310/mrl.2000.v7.n4.a1,18
@@ -855,7 +856,6 @@ acourseinfunctionalanalysis1990,"Conway, John B.",1990,A Course in Functional An
 10.1007/978-94-017-3626-8,"Yang, Chung-Chun; Yi, Hong-Xun",2003,Uniqueness Theory of Meromorphic Functions,"Kluwer Academic Publishers, Dordrecht",book,10.1007/978-94-017-3626-8,https://doi.org/10.1007/978-94-017-3626-8,18
 10.1007/bf02773786,"Kalton, N. J.; Leranoz, C.; Wojtaszczyk, P.",1990,Uniqueness of unconditional bases in quasi-banach spaces with applications to Hardy spaces,Israel Journal of Mathematics,article-journal,10.1007/bf02773786,https://doi.org/10.1007/bf02773786,18
 10.1017/cbo9781316282397,"Molica Bisci, Giovanni; Radulescu, Vicentiu D.; Servadei, Raffaella",2016,Variational Methods for Nonlocal Fractional Problems,Cambridge University Press,book,10.1017/cbo9781316282397,https://doi.org/10.1017/cbo9781316282397,18
-10.4153/cjm-1955-032-1,"Bartle, R. G.; Dunford, N.; Schwartz, J.",1955,Weak Compactness and Vector Measures,Canadian Journal of Mathematics,article-journal,10.4153/cjm-1955-032-1,https://doi.org/10.4153/cjm-1955-032-1,18
 10.1090/s0002-9904-1967-11761-0,"Opial, Zdzisław",1967,Weak convergence of the sequence of successive approximations for nonexpansive mappings,Bulletin of the American Mathematical Society,article-journal,10.1090/s0002-9904-1967-11761-0,https://doi.org/10.1090/s0002-9904-1967-11761-0,18
 10.1017/cbo9780511755149,"Tao, Terence; Vu, Van H.",2006,Additive Combinatorics,Cambridge University Press,book,10.1017/cbo9780511755149,https://doi.org/10.1017/cbo9780511755149,17
 10.1512/iumj.1959.8.58061,"Gårding, Lars",1959,An Inequality for Hyperbolic Polynomials,Indiana University Mathematics Journal,article-journal,10.1512/iumj.1959.8.58061,https://doi.org/10.1512/iumj.1959.8.58061,17
@@ -885,6 +885,7 @@ acourseinfunctionalanalysis1990,"Conway, John B.",1990,A Course in Functional An
 10.1017/cbo9781316480588,"Pisier, Gilles",2016,Martingales in Banach Spaces,Cambridge University Press,book,10.1017/cbo9781316480588,https://doi.org/10.1017/cbo9781316480588,17
 10.1515/9781400881628,"Giaquinta, Mariano",1984,Multiple Integrals in the Calculus of Variations and Nonlinear Elliptic Systems,Princeton University Press,book,10.1515/9781400881628,https://doi.org/10.1515/9781400881628,17
 10.1017/9781108689687,"Temlyakov, V.",2018,Multivariate Approximation,Cambridge University Press,book,10.1017/9781108689687,https://doi.org/10.1017/9781108689687,17
+10.1007/978-3-663-11336-2_1,"Amann, Herbert",1993,Nonhomogeneous Linear and Quasilinear Elliptic and Parabolic Boundary Value Problems,Teubner-Texte zur Mathematik,chapter,10.1007/978-3-663-11336-2_1,https://doi.org/10.1007/978-3-663-11336-2_1,17
 10.1017/cbo9780511618260,"Ambrosetti, Antonio; Malchiodi, Andrea",2007,Nonlinear Analysis and Semilinear Elliptic Problems,Cambridge University Press,book,10.1017/cbo9780511618260,https://doi.org/10.1017/cbo9780511618260,17
 10.1007/bf01199965,"Hardy, G. H.",1920,Note on a theorem of Hilbert,Mathematische Zeitschrift,article-journal,10.1007/bf01199965,https://doi.org/10.1007/bf01199965,17
 10.1142/8679,"Lieberman, Gary M",2012,Oblique Derivative Problems for Elliptic Equations,World Scientific,book,10.1142/8679,https://doi.org/10.1142/8679,17
@@ -996,7 +997,6 @@ topologicalvectorspacesdistributionsandkernels1967,"Trèves, François",1967,"To
 10.1080/00029890.2006.11920367,"Anderson, Glen; Vamanamurthy, Mavina; Vuorinen, Matti",2006,Monotonicity Rules in Calculus,The American Mathematical Monthly,article-journal,10.1080/00029890.2006.11920367,https://doi.org/10.1080/00029890.2006.11920367,15
 10.1090/s0894-0347-99-00309-4,"Carbery, Anthony; Christ, Michael; Wright, James",1999,Multidimensional van der Corput and sublevel set estimates,Journal of the American Mathematical Society,article-journal,10.1090/s0894-0347-99-00309-4,https://doi.org/10.1090/s0894-0347-99-00309-4,15
 10.1007/978-94-017-9162-5,"van Suijlekom, Walter D.",2015,Noncommutative Geometry and Particle Physics,"Springer, Dordrecht",book,10.1007/978-94-017-9162-5,https://doi.org/10.1007/978-94-017-9162-5,15
-10.1007/978-3-663-11336-2_1,"Amann, Herbert",1993,Nonhomogeneous Linear and Quasilinear Elliptic and Parabolic Boundary Value Problems,Teubner-Texte zur Mathematik,chapter,10.1007/978-3-663-11336-2_1,https://doi.org/10.1007/978-3-663-11336-2_1,15
 10.1007/978-3-030-60220-8,"Ambrosio, Vincenzo",2021,Nonlinear Fractional Schrödinger Equations in R^N,Springer International Publishing,book,10.1007/978-3-030-60220-8,https://doi.org/10.1007/978-3-030-60220-8,15
 10.1090/surv/165,"Andreu-Vaillo, Fuensanta; Mazón, José; Rossi, Julio; Toledo-Melero, J. Julián",2010,Nonlocal Diffusion Problems,American Mathematical Society,book,10.1090/surv/165,https://doi.org/10.1090/surv/165,15
 10.1137/1.9780898719574,"Trefethen, Lloyd N.; Bau, David",1997,Numerical Linear Algebra,Society for Industrial and Applied Mathematics,book,10.1137/1.9780898719574,https://doi.org/10.1137/1.9780898719574,15
@@ -1143,6 +1143,7 @@ topologicalvectorspacesdistributionsandkernels1967,"Trèves, François",1967,"To
 10.1016/0022-0396(85)90125-1,"Pucci, Patrizia; Serrin, James",1985,A mountain pass theorem,Journal of Differential Equations,article-journal,10.1016/0022-0396(85)90125-1,https://doi.org/10.1016/0022-0396(85)90125-1,13
 10.1016/s0001-8708(79)80002-x,"Berenstein, Carlos A.; Taylor, B.A.",1979,A new look at interpolation theory for entire functions of one variable,Advances in Mathematics,article-journal,10.1016/s0001-8708(79)80002-x,https://doi.org/10.1016/s0001-8708(79)80002-x,13
 10.1090/s0002-9904-1975-13790-6,"Tomas, Peter A.",1975,A restriction theorem for the Fourier transform,Bulletin of the American Mathematical Society,article-journal,10.1090/s0002-9904-1975-13790-6,https://doi.org/10.1090/s0002-9904-1975-13790-6,13
+10.1007/978-3-662-03983-0,"Neukirch, Jürgen",1999,Algebraic number theory,"Springer-Verlag, Berlin",book,10.1007/978-3-662-03983-0,https://doi.org/10.1007/978-3-662-03983-0,13
 10.1007/978-1-4757-3110-1,"Elaydi, Saber",1999,An Introduction to Difference Equations,Springer,book,10.1007/978-1-4757-3110-1,https://doi.org/10.1007/978-1-4757-3110-1,13
 10.1007/978-1-4612-5775-2,"Walters, Peter",1982,An Introduction to Ergodic Theory,Springer New York,book,10.1007/978-1-4612-5775-2,https://doi.org/10.1007/978-1-4612-5775-2,13
 10.1017/9781009166164,"Boumal, Nicolas",2023,An Introduction to Optimization on Smooth Manifolds,Cambridge University Press,book,10.1017/9781009166164,https://doi.org/10.1017/9781009166164,13
@@ -1960,7 +1961,6 @@ boundaryvaluesofanalyticfunctionsinseveralvariablesandofalmostperiodicfunctions1
 10.1142/s0129167x04002417,"Ozawa, Narutaka",2004,About the QWEP conjecture,International Journal of Mathematics,article-journal,10.1142/s0129167x04002417,https://doi.org/10.1142/s0129167x04002417,8
 10.1093/imanum/draa038,"Blanchard, Pierre; Higham, Desmond J; Higham, Nicholas J",2020,Accurately computing the log-sum-exp and softmax functions,IMA Journal of Numerical Analysis,article-journal,10.1093/imanum/draa038,https://doi.org/10.1093/imanum/draa038,8
 10.1215/s0012-7094-98-09301-2,"Kirillov, Anatol N.; Noumi, Masatoshi",1998,Affine Hecke algebras and raising operators for Macdonald polynomials,Duke Mathematical Journal,article-journal,10.1215/s0012-7094-98-09301-2,https://doi.org/10.1215/s0012-7094-98-09301-2,8
-10.1007/978-3-662-03983-0,"Neukirch, Jürgen",1999,Algebraic number theory,"Springer-Verlag, Berlin",book,10.1007/978-3-662-03983-0,https://doi.org/10.1007/978-3-662-03983-0,8
 10.1007/978-3-662-05355-3,"Basu, Saugata; Pollack, Richard; Roy, Marie-Françoise",2003,Algorithms in Real Algebraic Geometry,Springer,book,10.1007/978-3-662-05355-3,https://doi.org/10.1007/978-3-662-05355-3,8
 10.1093/oso/9780198565543.001.0001,"Cioranescu, Doina; Donato, Patrizia",1999,An Introduction to Homogenization,Oxford University Press,book,10.1093/oso/9780198565543.001.0001,https://doi.org/10.1093/oso/9780198565543.001.0001,8
 10.4171/jems/1,"Ponce, Augusto C.",2004,An estimate in the spirit of Poincaré's inequality,Journal of the European Mathematical Society,article-journal,10.4171/jems/1,https://doi.org/10.4171/jems/1,8
@@ -3133,7 +3133,6 @@ totalpositivityabsorptionprobabilitiesandapplications1964,"Karlin, Samuel",1964,
 10.1007/b13355,"Teufel, Stefan",2003,Adiabatic Perturbation Theory in Quantum Dynamics,Springer,book,10.1007/b13355,https://doi.org/10.1007/b13355,5
 10.1017/cbo9780511542824,"Macdonald, I. G.",2003,Affine Hecke Algebras and Orthogonal Polynomials,Cambridge University Press,book,10.1017/cbo9780511542824,https://doi.org/10.1017/cbo9780511542824,5
 10.1619/fesi.52.139,"Vidūnas, Raimundas",2009,Algebraic Transformations of Gauss Hypergeometric Functions,Funkcialaj Ekvacioj,article-journal,10.1619/fesi.52.139,https://doi.org/10.1619/fesi.52.139,5
-algebraicnumbertheory1999,"Neukirch, Jürgen",1999,Algebraic number theory,Springer-Verlag,book,,,5
 10.1007/3-540-33099-2,"Basu, Saugata; Pollack, Richard; Roy, Marie-Françoise",2006,Algorithms in Real Algebraic Geometry,Springer,book,10.1007/3-540-33099-2,https://doi.org/10.1007/3-540-33099-2,5
 10.1007/978-1-4757-4482-8,"N’Guerekata, Gaston M.",2001,Almost Automorphic and Almost Periodic Functions in Abstract Spaces,Springer US,book,10.1007/978-1-4757-4482-8,https://doi.org/10.1007/978-1-4757-4482-8,5
 10.1007/978-94-007-1073-3,"Zhang, Chuanyi",2003,Almost Periodic Type Functions and Ergodicity,Springer Netherlands,book,10.1007/978-94-007-1073-3,https://doi.org/10.1007/978-94-007-1073-3,5
@@ -3786,6 +3785,7 @@ urn:math:foundation:dag_pisier_projection,,,,,,,,4
 10.1007/bfb0089147,"Banaszczyk, Wojciech",1991,Additive Subgroups of Topological Vector Spaces,Springer,book,10.1007/bfb0089147,https://doi.org/10.1007/bfb0089147,4
 10.1007/978-1-4757-3069-2,"Bender, C.; Orszag, S.",1999,Advanced Mathematical Methods for Scientists and Engineers I,Springer,book,10.1007/978-1-4757-3069-2,https://doi.org/10.1007/978-1-4757-3069-2,4
 10.1006/jfan.1996.3079,"Ron, Amos; Shen, Zuowei",1997,Affine Systems in L^2(R^d): The Analysis of the Analysis Operator,Journal of Functional Analysis,article-journal,10.1006/jfan.1996.3079,https://doi.org/10.1006/jfan.1996.3079,4
+10.1007/978-1-4613-0041-0,"Lang, Serge",2002,Algebra,"Springer New York, NY",book,10.1007/978-1-4613-0041-0,https://doi.org/10.1007/978-1-4613-0041-0,4
 10.1515/crll.1964.213.89,"Halmos, P. R.; Brown, Arlen",1964,Algebraic Properties of Toeplitz operators.,Journal für die reine und angewandte Mathematik,article-journal,10.1515/crll.1964.213.89,https://doi.org/10.1515/crll.1964.213.89,4
 10.1016/j.jmaa.2013.10.085,"Chen, Jin Xi; Chen, Zi Li; Ji, Guo Xing",2014,Almost limited sets in Banach lattices,Journal of Mathematical Analysis and Applications,article-journal,10.1016/j.jmaa.2013.10.085,https://doi.org/10.1016/j.jmaa.2013.10.085,4
 10.1080/00036818308839426,"Lorch, Lee",1983,Alternative Proof of a Sharpened Form of Bernstein's Inequality for Legendre Polynomials,Applicable Analysis,article-journal,10.1080/00036818308839426,https://doi.org/10.1080/00036818308839426,4
@@ -4146,7 +4146,6 @@ ellipticpartialdifferentialequationsandquasiconformalmappingsintheplane2009,"Ast
 10.1007/978-1-4612-1090-0,"Wasow, Wolfgang",1985,Linear Turning Point Theory,Springer New York,book,10.1007/978-1-4612-1090-0,https://doi.org/10.1007/978-1-4612-1090-0,4
 10.1088/0264-9381/12/4/007,"Mourad, J",1995,Linear connections in non-commutative geometry,Classical and Quantum Gravity,article-journal,10.1088/0264-9381/12/4/007,https://doi.org/10.1088/0264-9381/12/4/007,4
 10.1090/s0002-9939-96-03346-1,"Heil, C.; Ramanathan, J.; Topiwala, P.",1996,Linear independence of time-frequency translates,Proceedings of the American Mathematical Society,article-journal,10.1090/s0002-9939-96-03346-1,https://doi.org/10.1090/s0002-9939-96-03346-1,4
-linearoperatorsinhilbertspaces1980,"Weidmann, Joachim",1980,Linear operators in Hilbert spaces,Springer,book,,,4
 10.1007/bf02819446,"Garofalo, Nicola; Nhieu, Duy-Minh",1998,"Lipschitz continuity, global smooth approximations and extension theorems for Sobolev functions in Carnot-Carathéodory spaces",Journal d'Analyse Mathématique,article-journal,10.1007/bf02819446,https://doi.org/10.1007/bf02819446,4
 10.1088/0266-5611/14/5/009,"Imanuvilov, Oleg Yu; Yamamoto, Masahiro",1998,Lipschitz stability in inverse parabolic problems by the Carleman estimate,Inverse Problems,article-journal,10.1088/0266-5611/14/5/009,https://doi.org/10.1088/0266-5611/14/5/009,4
 10.24033/asens.1703,"Parusiński, Adam",1994,Lipschitz stratification of subanalytic sets,Annales scientifiques de l'École normale supérieure,article-journal,10.24033/asens.1703,https://doi.org/10.24033/asens.1703,4
@@ -4566,7 +4565,6 @@ thepoissonintegralforgeneralizedhalfplanesandboundedsymmetricdomains1965,"Korany
 10.1023/a:1021350103925,"Liu, Youming; Wang, Yang",2003,The Uniformity of Non-Uniform Gabor Bases,Advances in Computational Mathematics,article-journal,10.1023/a:1021350103925,https://doi.org/10.1023/a:1021350103925,4
 10.1016/s0096-3003(02)00320-x,"Mainardi, Francesco; Pagnini, Gianni",2003,The Wright functions as solutions of the time-fractional diffusion equation,Applied Mathematics and Computation,article-journal,10.1016/s0096-3003(02)00320-x,https://doi.org/10.1016/s0096-3003(02)00320-x,4
 10.1112/plms/s2-25.1.283,"Titchmarsh, E. C.",1926,The Zeros of Certain Integral Functions,Proceedings of the London Mathematical Society,article-journal,10.1112/plms/s2-25.1.283,https://doi.org/10.1112/plms/s2-25.1.283,4
-theanalysisoflinearpartialdifferentialoperatorsidistributiontheoryandfourieranalysis2003,"Hörmander, Lars",2003,The analysis of linear partial differential operators. I: Distribution theory and Fourier analysis,Springer,book,,,4
 10.1070/rm1967v022n06abeh003763,"Vitushkin, A. G.",1967,The analytic capacity of sets in problems of approximation theory,Russian Mathematical Surveys,article-journal,10.1070/rm1967v022n06abeh003763,https://doi.org/10.1070/rm1967v022n06abeh003763,4
 10.1016/s0377-0427(00)00267-3,"Becken, W.; Schmelcher, P.",2000,"The analytic continuation of the Gaussian hypergeometric function 2F1(a,b;c;z) for arbitrary parameters",Journal of Computational and Applied Mathematics,article-journal,10.1016/s0377-0427(00)00267-3,https://doi.org/10.1016/s0377-0427(00)00267-3,4
 10.1215/kjm/1250522506,"Uchiyama, Kōhei",1978,The behavior of solutions of some non-linear diffusion equations for large time,Kyoto Journal of Mathematics,article-journal,10.1215/kjm/1250522506,https://doi.org/10.1215/kjm/1250522506,4
@@ -4609,7 +4607,6 @@ theanalysisoflinearpartialdifferentialoperatorsidistributiontheoryandfourieranal
 10.1007/s00365-004-0560-y,"Vale, Richard; Waldron, Shayne",2005,Tight Frames and Their Symmetries,Constructive Approximation,article-journal,10.1007/s00365-004-0560-y,https://doi.org/10.1007/s00365-004-0560-y,4
 10.1515/forum.2006.026,"Kolountzakis, Mihail N; Matolcsi, Máté",2006,Tiles with no spectra,Forum Mathematicum,article-journal,10.1515/forum.2006.026,https://doi.org/10.1515/forum.2006.026,4
 10.1109/18.9761,"Daubechies, Ingrid",1988,Time-frequency localization operators: a geometric phase space approach,IEEE Transactions on Information Theory,article-journal,10.1109/18.9761,https://doi.org/10.1109/18.9761,4
-topicsinbanachspacetheory2016,"Albiac, Fernando; Kalton, Nigel J.",2016,Topics in Banach Space Theory,Springer,book,,,4
 10.1007/978-3-642-55483-4,"Ainsworth, Mark; Davies, Penny; Duncan, Dugald; Rynne, Bryan; Martin, Paul",2003,Topics in Computational Wave Propagation,Springer,book,10.1007/978-3-642-55483-4,https://doi.org/10.1007/978-3-642-55483-4,4
 10.1090/qam/26817,"Pólya, George",1948,"Torsional rigidity, principal frequency, electrostatic capacity and symmetrization",Quarterly of Applied Mathematics,article-journal,10.1090/qam/26817,https://doi.org/10.1090/qam/26817,4
 10.1038/s42256-019-0087-3,"Bergomi, Mattia G.; Frosini, Patrizio; Giorgi, Daniela; Quercioli, Nicola",2019,Towards a topological–geometrical theory of group equivariant non-expansive operators for data analysis and machine learning,Nature Machine Intelligence,article-journal,10.1038/s42256-019-0087-3,https://doi.org/10.1038/s42256-019-0087-3,4
@@ -4785,6 +4782,7 @@ topicsinbanachspacetheory2016,"Albiac, Fernando; Kalton, Nigel J.",2016,Topics i
 10.1090/s0002-9939-2012-11640-5,"Galdi, Giovanni; Kyed, Mads",2012,A simple proof of L^q-estimates for the steady-state Oseen and Stokes equations in a rotating frame. Part II: Weak solutions,Proceedings of the American Mathematical Society,article-journal,10.1090/s0002-9939-2012-11640-5,https://doi.org/10.1090/s0002-9939-2012-11640-5,3
 10.2140/apde.2017.10.1255,"Conde-Alonso, José M.; Culiuc, Amalia; Di Plinio, Francesco; Ou, Yumeng",2017,A sparse domination principle for rough singular integrals,Analysis & PDE,article-journal,10.2140/apde.2017.10.1255,https://doi.org/10.2140/apde.2017.10.1255,3
 10.1515/fca-2016-0044,"Wang, JinRong; Fečkan, Michal",2016,A survey on impulsive fractional differential equations,Fractional Calculus and Applied Analysis,article-journal,10.1515/fca-2016-0044,https://doi.org/10.1515/fca-2016-0044,3
+10.1090/s0002-9947-1950-0032932-3,"Nachbin, Leopoldo",1950,A theorem of the Hahn-Banach type for linear transformations,Transactions of the American Mathematical Society,article-journal,10.1090/s0002-9947-1950-0032932-3,https://doi.org/10.1090/s0002-9947-1950-0032932-3,3
 10.1007/bf02591622,"Beurling, Arne; Livingston, A. E.",1962,A theorem on duality mappings in Banach spaces,Arkiv för Matematik,article-journal,10.1007/bf02591622,https://doi.org/10.1007/bf02591622,3
 10.1215/s0012-7094-48-01554-3,"Hsu, L.",1948,A theorem on the asymptotic behavior of a multiple integral,Duke Mathematical Journal,article-journal,10.1215/s0012-7094-48-01554-3,https://doi.org/10.1215/s0012-7094-48-01554-3,3
 10.3150/14-bej603,"Bentkus, Vidmantas Kastytis; Dzindzalieta, Dainius",2015,A tight Gaussian bound for weighted sums of Rademacher random variables,Bernoulli,article-journal,10.3150/14-bej603,https://doi.org/10.3150/14-bej603,3
@@ -4801,7 +4799,6 @@ topicsinbanachspacetheory2016,"Albiac, Fernando; Kalton, Nigel J.",2016,Topics i
 10.1007/pl00001010,"Kunze, M.; Spohn, H.",2000,Adiabatic Limit for the Maxwell-Lorentz Equations,Annales Henri Poincaré,article-journal,10.1007/pl00001010,https://doi.org/10.1007/pl00001010,3
 10.1007/bf01308629,"Grabowski, Piotr; Callier, Frank M.",1996,Admissible observation operators. Semigroup criteria of admissibility,Integral Equations and Operator Theory,article-journal,10.1007/bf01308629,https://doi.org/10.1007/bf01308629,3
 10.1142/p345,"Vallée, Olivier; Soares, Manuel",2004,Airy Functions and Applications to Physics,"Imperial College Press, London",book,10.1142/p345,https://doi.org/10.1142/p345,3
-algebra2002,"Lang, Serge",2002,Algebra,Springer,book,,,3
 10.1016/j.fss.2019.04.006,"Chalco-Cano, Y.; Maqui-Huamán, Gino G.; Silva, G.N.; Jiménez-Gamero, M.D.",2019,Algebra of generalized Hukuhara differentiable interval-valued functions: review and new properties,Fuzzy Sets and Systems,article-journal,10.1016/j.fss.2019.04.006,https://doi.org/10.1016/j.fss.2019.04.006,3
 10.1109/tsp.2008.2006152,"Voronenko, Y.; Puschel, M.",2008,Algebraic Signal Processing Theory: Cooley–Tukey Type Algorithms for Real DFTs,IEEE Transactions on Signal Processing,article-journal,10.1109/tsp.2008.2006152,https://doi.org/10.1109/tsp.2008.2006152,3
 10.1090/s0002-9947-1971-0275312-1,"Chen, Kuo-tsai",1971,Algebras of iterated path integrals and fundamental groups,Transactions of the American Mathematical Society,article-journal,10.1090/s0002-9947-1971-0275312-1,https://doi.org/10.1090/s0002-9947-1971-0275312-1,3
@@ -5298,7 +5295,6 @@ incidenceestimatesfordimensionaltubesanddimensionalballsin2024,"Fu, Yuqiu; Ren, 
 10.2977/prims/1201011782,"Banica, Teodor; Collins, Benoît",2007,Integration over Compact Quantum Groups,Publications of the Research Institute for Mathematical Sciences,article-journal,10.2977/prims/1201011782,https://doi.org/10.2977/prims/1201011782,3
 10.4064/fm-20-1-262-176,"Bochner, Salomon",1933,"Integration von Funktionen, deren Werte die Elemente eines Vektorraumes sind",Fundamenta Mathematicae,article-journal,10.4064/fm-20-1-262-176,https://doi.org/10.4064/fm-20-1-262-176,3
 10.1007/s00220-006-1554-3,"Collins, Benoît; Śniady, Piotr",2006,"Integration with Respect to the Haar Measure on Unitary, Orthogonal and Symplectic Group",Communications in Mathematical Physics,article-journal,10.1007/s00220-006-1554-3,https://doi.org/10.1007/s00220-006-1554-3,3
-interpolationspaces1976,"Bergh, Jöran; Löfström, Jörgen",1976,Interpolation Spaces,Springer Berlin,book,,,3
 10.1007/978-3-0348-7709-1,"Ball, Joseph A.; Gohberg, Israel; Rodman, Leiba",1990,Interpolation of Rational Matrix Functions,Birkhäuser,book,10.1007/978-3-0348-7709-1,https://doi.org/10.1007/978-3-0348-7709-1,3
 10.1007/bf01893414,"Micchelli, Charles A.",1986,Interpolation of scattered data: Distance matrices and conditionally positive definite functions,Constructive Approximation,article-journal,10.1007/bf01893414,https://doi.org/10.1007/bf01893414,3
 10.1007/bf01389898,"Knapp, A. W.; Stein, E. M.",1980,"Intertwining operators for semisimple groups, II",Inventiones Mathematicae,article-journal,10.1007/bf01389898,https://doi.org/10.1007/bf01389898,3
@@ -5669,7 +5665,6 @@ onthesummabilityofdoublefourierseries1939,"Marcinkiewicz, J.; Zygmund, Antoni",1
 10.1007/bf02388505,"Hörmander, Lars",1973,Oscillatory integrals and multipliers on FLp,Arkiv för Matematik,article-journal,10.1007/bf02388505,https://doi.org/10.1007/bf02388505,3
 10.1515/9783110198096,"Gromak, Valerii I.; Laine, Ilpo; Shimomura, Shun",2002,Painlevé Differential Equations in the Complex Plane,De Gruyter,book,10.1515/9783110198096,https://doi.org/10.1515/9783110198096,3
 10.1007/bf02384806,"Flensted-Jensen, Mogens",1972,Paley-Wiener type theorems for a differential operator connected with symmetric spaces,Arkiv för Matematik,article-journal,10.1007/bf02384806,https://doi.org/10.1007/bf02384806,3
-partialdifferentialequations2010,"Evans, Lawrence C.",2010,Partial Differential Equations,American Mathematical Society,book,,,3
 10.2140/pjm.1972.41.81,"Davie, Alexander; Oksendal, Bernt",1972,Peak interpolation sets for some algebras of analytic functions,Pacific Journal of Mathematics,article-journal,10.2140/pjm.1972.41.81,https://doi.org/10.2140/pjm.1972.41.81,3
 10.1109/18.868487,"Venkataramani, R.; Bresler, Y.",2000,Perfect reconstruction formulas and bounds on aliasing error in sub-Nyquist nonuniform sampling of multiband signals,IEEE Transactions on Information Theory,article-journal,10.1109/18.868487,https://doi.org/10.1109/18.868487,3
 10.1002/cpa.3160310203,"Rabinowitz, Paul H.",1978,Periodic solutions of hamiltonian systems,Communications on Pure and Applied Mathematics,article-journal,10.1002/cpa.3160310203,https://doi.org/10.1002/cpa.3160310203,3
@@ -6384,7 +6379,6 @@ amaximalfunctioncharacterizationoftheclassh1971,"Burkholder, D. L.; Gundy, R. F.
 10.1112/blms/bdl030,"Morris, I. D.",2007,A sufficient condition for the subordination principle in ergodic optimization,Bulletin of the London Mathematical Society,article-journal,10.1112/blms/bdl030,https://doi.org/10.1112/blms/bdl030,2
 10.1017/s0004972700037916,"Kulkarni, Rekha P.",2003,A superconvergence result for solutions of compact operator equations,Bulletin of the Australian Mathematical Society,article-journal,10.1017/s0004972700037916,https://doi.org/10.1017/s0004972700037916,2
 10.1016/s0024-3795(01)00534-1,"Freiling, Gerhard",2002,A survey of nonsymmetric Riccati equations,Linear Algebra and its Applications,article-journal,10.1016/s0024-3795(01)00534-1,https://doi.org/10.1016/s0024-3795(01)00534-1,2
-10.1090/s0002-9947-1950-0032932-3,"Nachbin, Leopoldo",1950,A theorem of the Hahn-Banach type for linear transformations,Transactions of the American Mathematical Society,article-journal,10.1090/s0002-9947-1950-0032932-3,https://doi.org/10.1090/s0002-9947-1950-0032932-3,2
 10.1090/s0002-9947-1955-0069405-2,"Blum, E. K.",1955,A theory of analytic functions in Banach algebras,Transactions of the American Mathematical Society,article-journal,10.1090/s0002-9947-1955-0069405-2,https://doi.org/10.1090/s0002-9947-1955-0069405-2,2
 10.1016/0001-8708(82)90034-2,"Coifman, R.R; Cwikel, M; Rochberg, R; Sagher, Y; Weiss, G",1982,A theory of complex interpolation for families of Banach spaces,Advances in Mathematics,article-journal,10.1016/0001-8708(82)90034-2,https://doi.org/10.1016/0001-8708(82)90034-2,2
 10.1016/0315-0860(80)90036-1,"Russ, S.B",1980,A translation of Bolzano's paper on the intermediate value theorem,Historia Mathematica,article-journal,10.1016/0315-0860(80)90036-1,https://doi.org/10.1016/0315-0860(80)90036-1,2
@@ -7349,7 +7343,6 @@ measuretheoryvoliii2007,"Bogachev, V. I.",2007,"Measure theory. Vol. I, II",Spri
 10.1007/bf01181619,"Hedberg, Lars Inge",1972,Non-linear potentials and approximation in the mean by analytic functions,Mathematische Zeitschrift,article-journal,10.1007/bf01181619,https://doi.org/10.1007/bf01181619,2
 10.1017/s1474748014000309,"Ozawa, Narutaka",2014,Noncommutative Real Algebraic Geometry of Kazhdan's Property (T),Journal of the Institute of Mathematics of Jussieu,article-journal,10.1017/s1474748014000309,https://doi.org/10.1017/s1474748014000309,2
 10.4310/atmp.2014.v18.n3.a1,"Aschieri, Paolo; Schenkel, Alexander",2014,Noncommutative connections on bimodules and Drinfeld twist deformation,Advances in Theoretical and Mathematical Physics,article-journal,10.4310/atmp.2014.v18.n3.a1,https://doi.org/10.4310/atmp.2014.v18.n3.a1,2
-nonhomogeneouslinearandquasilinearellipticandparabolicboundaryvalueproblems1993,"Amann, Herbert",1993,Nonhomogeneous linear and quasilinear elliptic and parabolic boundary value problems,"Function Spaces, Differential Operators and Nonlinear Analysis",chapter,,https://zbmath.org/?q=an:0819.35001,2
 10.1162/089976698300017467,"Schölkopf, Bernhard; Smola, Alexander; Müller, Klaus-Robert",1998,Nonlinear Component Analysis as a Kernel Eigenvalue Problem,Neural Computation,article-journal,10.1162/089976698300017467,https://doi.org/10.1162/089976698300017467,2
 10.1201/9780429492563,"Strogatz, Steven H.",2018,Nonlinear Dynamics and Chaos,CRC Press,book,10.1201/9780429492563,https://doi.org/10.1201/9780429492563,2
 10.1007/bf02505905,"Iwaniec, T.; Scott, C.; Stroffolini, B.",1999,Nonlinear Hodge theory on manifolds with boundary,Annali di Matematica Pura ed Applicata,article-journal,10.1007/bf02505905,https://doi.org/10.1007/bf02505905,2
@@ -8810,7 +8803,6 @@ areciprocityformulaforacotangentsum2013,"Bettin, Sandro; Conrey, John Brian",201
 10.3934/dcds.2014.34.1533,"Léonard, Christian",2014,A survey of the Schrödinger problem and some of its connections with optimal transport,Discrete and Continuous Dynamical Systems,article-journal,10.3934/dcds.2014.34.1533,https://doi.org/10.3934/dcds.2014.34.1533,1
 10.14232/actasm-018-255-0,"Peralta, Antonio M.",2018,A survey on Tingley’s problem for operator algebras,Acta Scientiarum Mathematicarum,article-journal,10.14232/actasm-018-255-0,https://doi.org/10.14232/actasm-018-255-0,1
 10.1007/bf01078277,"Zabreiko, P. P.",1969,A theorem for semiadditive functionals,Functional Analysis and Its Applications,article-journal,10.1007/bf01078277,https://doi.org/10.1007/bf01078277,1
-atheoremofthehahnbanachtypeforlineartransformations1950,"Nachbin, Leopoldo",1950,A theorem of the Hahn-Banach type for linear transformations,Transactions of the American Mathematical Society,article-journal,,https://zbmath.org/0037.20602,1
 10.1016/0022-247x(69)90031-6,"Meir, A; Keeler, Emmett",1969,A theorem on contraction mappings,Journal of Mathematical Analysis and Applications,article-journal,10.1016/0022-247x(69)90031-6,https://doi.org/10.1016/0022-247x(69)90031-6,1
 10.1090/s0002-9939-1977-0457836-8,"Levit, S.; Smilansky, U.",1977,A theorem on infinite products of eigenvalues of Sturm-Liouville type operators,Proceedings of the American Mathematical Society,article-journal,10.1090/s0002-9939-1977-0457836-8,https://doi.org/10.1090/s0002-9939-1977-0457836-8,1
 10.1007/s11081-007-9001-7,"Boyd, Stephen; Kim, Seung-Jean; Vandenberghe, Lieven; Hassibi, Arash",2007,A tutorial on geometric programming,Optimization and Engineering,article-journal,10.1007/s11081-007-9001-7,https://doi.org/10.1007/s11081-007-9001-7,1
@@ -8844,7 +8836,6 @@ atheoremofthehahnbanachtypeforlineartransformations1950,"Nachbin, Leopoldo",1950
 10.1080/00401706.1960.10489880,"Greenwood, J. Arthur; Durand, David",1960,Aids for Fitting the Gamma Distribution by Maximum Likelihood,Technometrics,article-journal,10.1080/00401706.1960.10489880,https://doi.org/10.1080/00401706.1960.10489880,1
 10.1142/p709,"Vallée, Olivier; Soares, Manuel",2010,Airy Functions and Applications to Physics,Imperial College Press,book,10.1142/p709,https://doi.org/10.1142/p709,1
 10.1016/j.crma.2009.09.009,"Dávila, Gonzalo; Felmer, Patricio; Quaas, Alexander",2009,Alexandroff–Bakelman–Pucci estimate for singular or degenerate fully nonlinear elliptic equations,Comptes Rendus. Mathématique,article-journal,10.1016/j.crma.2009.09.009,https://doi.org/10.1016/j.crma.2009.09.009,1
-10.1007/978-1-4613-0041-0,"Lang, Serge",2002,Algebra,"Springer New York, NY",book,10.1007/978-1-4613-0041-0,https://doi.org/10.1007/978-1-4613-0041-0,1
 10.1007/978-1-4613-0163-9,"Godsil, Chris; Royle, Gordon",2001,Algebraic Graph Theory,Springer,book,10.1007/978-1-4613-0163-9,https://doi.org/10.1007/978-1-4613-0163-9,1
 10.21136/cmj.1973.101168,"Fiedler, Miroslav",1973,Algebraic connectivity of graphs,Czechoslovak Mathematical Journal,article-journal,10.21136/cmj.1973.101168,https://doi.org/10.21136/cmj.1973.101168,1
 10.1016/0024-3795(75)90050-6,"Rothblum, Uriel G.",1975,Algebraic eigenspaces of nonnegative matrices,Linear Algebra and its Applications,article-journal,10.1016/0024-3795(75)90050-6,https://doi.org/10.1016/0024-3795(75)90050-6,1
@@ -9373,7 +9364,6 @@ conformalinvariantstopicsingeometricfunctiontheory1973,"Ahlfors, Lars V.",1973,C
 10.1155/s1085337503207065,"Ibaraki, Takanori; Kimura, Yasunori; Takahashi, Wataru",2003,Convergence theorems for generalized projections and maximal monotone operators in Banach spaces,Abstract and Applied Analysis,article-journal,10.1155/s1085337503207065,https://doi.org/10.1155/s1085337503207065,1
 10.1007/978-1-4757-2809-5,"Tụy, Hoàng",1998,Convex Analysis and Global Optimization,Springer,book,10.1007/978-1-4757-2809-5,https://doi.org/10.1007/978-1-4757-2809-5,1
 10.1090/s0002-9947-1971-0274734-2,"Brickman, L.; MacGregor, T. H.; Wilken, D. R.",1971,Convex Hulls of Some Classical Families of Univalent Functions,Transactions of the American Mathematical Society,article-journal,10.1090/s0002-9947-1971-0274734-2,https://doi.org/10.1090/s0002-9947-1971-0274734-2,1
-convexoptimization2004,"Boyd, Stephen P.; Vandenberghe, Lieven",2004,Convex Optimization,Cambridge University Press,book,,,1
 10.1007/978-94-011-5206-8,"Gong, Sheng",1998,Convex and Starlike Mappings in Several Complex Variables,Springer,book,10.1007/978-94-011-5206-8,https://doi.org/10.1007/978-94-011-5206-8,1
 10.1090/s0002-9947-1969-0232920-2,"Bernardi, S. D.",1969,Convex and starlike univalent functions,Transactions of the American Mathematical Society,article-journal,10.1090/s0002-9947-1969-0232920-2,https://doi.org/10.1090/s0002-9947-1969-0232920-2,1
 10.1016/0016-0032(85)90057-2,"Białas, S.; Garloff, J.",1985,Convex combinations of stable polynomials,Journal of the Franklin Institute,article-journal,10.1016/0016-0032(85)90057-2,https://doi.org/10.1016/0016-0032(85)90057-2,1
@@ -9705,7 +9695,6 @@ dmonstrationduthormedeweierstrassfondesurlecalculdesprobabilits1912,"Bernstein, 
 10.1007/978-3-0348-7701-5_5,"Dritschel, Michael A.; Rovnyak, James",1990,Extension Theorems for Contraction Operators on Krein Spaces,Operator Theory: Advances and Applications,chapter,10.1007/978-3-0348-7701-5_5,https://doi.org/10.1007/978-3-0348-7701-5_5,1
 10.4310/mrl.2000.v7.n5.a10,"Kato, Tosio; Mitrea, Marius; Ponce, Gustavo; Taylor, Michael",2000,Extension and Representation of Divergence-free Vector Fields on Bounded Domains,Mathematical Research Letters,article-journal,10.4310/mrl.2000.v7.n5.a10,https://doi.org/10.4310/mrl.2000.v7.n5.a10,1
 10.1155/jia/2006/80878,"Al Zhour, Zeyad Abdel Aziz; Kilicman, Adem",2006,Extension and generalization inequalities involving the Khatri-Rao product of several positive matrices,Journal of Inequalities and Applications,article-journal,10.1155/jia/2006/80878,https://doi.org/10.1155/jia/2006/80878,1
-extensionofcompactoperators1964,"Lindenstrauss, Joram",1964,Extension of compact operators,American Mathematical Society,book,,https://zbmath.org/0141.12001,1
 10.1016/j.jmaa.2012.06.031,"Kadets, Vladimir; Martín, Miguel",2012,Extension of isometries between unit spheres of finite-dimensional polyhedral Banach spaces,Journal of Mathematical Analysis and Applications,article-journal,10.1016/j.jmaa.2012.06.031,https://doi.org/10.1016/j.jmaa.2012.06.031,1
 10.1515/crelle.2007.005,"Frerick, Leonhard",2007,Extension operators for spaces of infinite differentiable Whitney jets,Journal für die reine und angewandte Mathematik (Crelles Journal),article-journal,10.1515/crelle.2007.005,https://doi.org/10.1515/crelle.2007.005,1
 10.1515/9781400827268.295,"Coifman, Ronald R.; Weiss, Guido",2009,Extensions of Hardy Spaces and Their Use in Analysis,Fundamental Papers in Wavelet Theory,chapter,10.1515/9781400827268.295,https://doi.org/10.1515/9781400827268.295,1
@@ -10277,7 +10266,6 @@ introductiontothetheoryofpartiallyorderedspaces1967,"Vulikh, Boris Z.",1967,Intr
 10.1007/978-1-4757-4090-5,"Berberian, Sterling K.",1974,Lectures in Functional Analysis and Operator Theory,Springer New York,book,10.1007/978-1-4757-4090-5,https://doi.org/10.1007/978-1-4757-4090-5,1
 10.1007/978-1-4613-0039-7,"Matoušek, Jiří",2002,Lectures on Discrete Geometry,"Springer, New York",book,10.1007/978-1-4613-0039-7,https://doi.org/10.1007/978-1-4613-0039-7,1
 10.1007/978-3-642-58158-8,"Benedetti, Riccardo; Petronio, Carlo",1992,Lectures on Hyperbolic Geometry,Springer,book,10.1007/978-3-642-58158-8,https://doi.org/10.1007/978-3-642-58158-8,1
-lecturesonanalysisonmetricspaces2001,"Heinonen, Juha",2001,Lectures on analysis on metric spaces,Springer-Verlag,book,,,1
 10.1103/physrevlett.24.1409,"Asano, Taro",1970,Lee-Yang Theorem and the Griffiths Inequality for the Anisotropic Heisenberg Ferromagnet,Physical Review Letters,article-journal,10.1103/physrevlett.24.1409,https://doi.org/10.1103/physrevlett.24.1409,1
 10.1007/s11139-013-9502-2,"Zhou, Yajun",2013,"Legendre functions, spherical rotations, and multiple elliptic integrals",The Ramanujan Journal,article-journal,10.1007/s11139-013-9502-2,https://doi.org/10.1007/s11139-013-9502-2,1
 10.1016/j.jmaa.2015.11.061,"Dilworth, S. J.; Kutzarova, Denka; Randrianarivony, N. Lovasoa; Revalski, J. P.; Zhivkov, N. V.",2015,Lenses and asymptotic midpoint uniform convexity,Journal of Mathematical Analysis and Applications,article-journal,10.1016/j.jmaa.2015.11.061,https://doi.org/10.1016/j.jmaa.2015.11.061,1
@@ -10569,7 +10557,6 @@ noncommutativegeometry1994,"Connes, Alain",1994,Noncommutative Geometry,Academic
 10.1090/cbms/106,"Tao, Terence",2006,Nonlinear Dispersive Equations,American Mathematical Society,book,10.1090/cbms/106,https://doi.org/10.1090/cbms/106,1
 nonlineardispersiveequationslocalandglobalanalysis2006,"Tao, Terence",2006,Nonlinear Dispersive Equations: Local and Global Analysis,"American Mathematical Society, Providence, RI",book,,,1
 10.1090/gsm/171,"Han, Qing",2016,Nonlinear Elliptic Equations of the Second Order,American Mathematical Society,book,10.1090/gsm/171,https://doi.org/10.1090/gsm/171,1
-nonlinearfunctionalanalysis1985,"Deimling, Klaus",1985,Nonlinear Functional Analysis,Springer-Verlag,book,,,1
 10.1137/1.9781611971255,"Mangasarian, Olvi L.",1994,Nonlinear Programming,SIAM,book,10.1137/1.9781611971255,https://doi.org/10.1137/1.9781611971255,1
 10.1103/physrevlett.106.140601,"Nobre, Fernando D.; Rego-Monteiro, Marco Aurélio; Tsallis, Constantino",2011,Nonlinear Relativistic and Quantum Equations with a Common Type of Solution,Physical Review Letters,article-journal,10.1103/physrevlett.106.140601,https://doi.org/10.1103/physrevlett.106.140601,1
 10.24033/asens.2255,"Sauzin, D.",2015,Nonlinear analysis with resurgent functions,Annales Scientifiques de l'École Normale Supérieure,article-journal,10.24033/asens.2255,https://doi.org/10.24033/asens.2255,1
@@ -11324,7 +11311,6 @@ periodfunctionsandcotangentsums2013,"Bettin, Sandro; Conrey, John",2013,Period f
 10.1142/s0219887810004816,"Mostafazadeh, Ali",2010,Pseudo-Hermitian Representation of Quantum Mechanics,International Journal of Geometric Methods in Modern Physics,article-journal,10.1142/s0219887810004816,https://doi.org/10.1142/s0219887810004816,1
 10.1007/978-3-319-99537-3,"Buldygin, V.; Indlekofer, K.; Klesov, O.; Steinebach, J.",2018,Pseudo-Regularly Varying Functions and Generalized Renewal Processes,Springer,book,10.1007/978-3-319-99537-3,https://doi.org/10.1007/978-3-319-99537-3,1
 10.1090/s0002-9904-1978-14483-8,"Siu, Yum-Tong",1978,Pseudoconvexity and the problem of Levi,Bulletin of the American Mathematical Society,article-journal,10.1090/s0002-9904-1978-14483-8,https://doi.org/10.1090/s0002-9904-1978-14483-8,1
-pseudodifferentialoperators1981,"Taylor, Michael E.",1981,Pseudodifferential Operators,"Princeton University Press, Princeton, NJ",book,,,1
 10.1007/bf02614358,"Crouzeix, Jean-Pierre",1997,Pseudomonotone variational inequality problems: Existence of solutions,Mathematical Programming,article-journal,10.1007/bf02614358,https://doi.org/10.1007/bf02614358,1
 10.1002/cpa.20004,"Dencker, Nils; Sjöstrand, Johannes; Zworski, Maciej",2004,Pseudospectra of semiclassical (pseudo‐) differential operators,Communications on Pure and Applied Mathematics,article-journal,10.1002/cpa.20004,https://doi.org/10.1002/cpa.20004,1
 10.1137/0153002,"Reddy, Satish C.; Schmid, Peter J.; Henningson, Dan S.",1993,Pseudospectra of the Orr–Sommerfeld Operator,SIAM Journal on Applied Mathematics,article-journal,10.1137/0153002,https://doi.org/10.1137/0153002,1
@@ -11522,7 +11508,6 @@ pseudodifferentialoperators1981,"Taylor, Michael E.",1981,Pseudodifferential Ope
 10.1007/978-3-7091-6961-2,"Markowich, Peter A.; Ringhofer, Christian A.; Schmeiser, Christian",1990,Semiconductor Equations,Springer,book,10.1007/978-3-7091-6961-2,https://doi.org/10.1007/978-3-7091-6961-2,1
 10.1007/s10107-003-0387-5,"Parrilo, Pablo A.",2003,Semidefinite programming relaxations for semialgebraic problems,Mathematical Programming,article-journal,10.1007/s10107-003-0387-5,https://doi.org/10.1007/s10107-003-0387-5,1
 10.1307/mmj/1029002009,"Berkson, Earl; Porta, Horacio",1978,Semigroups of analytic functions and composition operators.,Michigan Mathematical Journal,article-journal,10.1307/mmj/1029002009,https://doi.org/10.1307/mmj/1029002009,1
-semilinearschrdingerequations2003,"Cazenave, Thierry",2003,Semilinear Schrödinger Equations,American Mathematical Society,book,,,1
 10.1016/j.laa.2020.01.015,"Moslehian, M.S.; Xu, Q.; Zamani, A.",2020,Seminorm and numerical radius inequalities of operators in semi-Hilbertian spaces,Linear Algebra and its Applications,article-journal,10.1016/j.laa.2020.01.015,https://doi.org/10.1016/j.laa.2020.01.015,1
 10.2307/1968433,"Eisenhart, Luther Pfahler",1934,Separable Systems of Stackel,Annals of Mathematics,article-journal,10.2307/1968433,https://doi.org/10.2307/1968433,1
 10.1215/s0012-7094-76-04328-3,"Choi, Man-Duen; Effros, Edward G.",1976,Separable nuclear C∗-algebras and injectivity,Duke Mathematical Journal,article-journal,10.1215/s0012-7094-76-04328-3,https://doi.org/10.1215/s0012-7094-76-04328-3,1
@@ -12335,7 +12320,6 @@ uniquenessofpositivesolutionstoscalarfieldequationswithharmonicpotential2007,"Hi
 10.1016/j.laa.2012.01.029,"Garcia, Stephan Ramon; Poore, Daniel E.; Tener, James E.",2012,Unitary equivalence to a complex symmetric matrix: Low dimensions,Linear Algebra and its Applications,article-journal,10.1016/j.laa.2012.01.029,https://doi.org/10.1016/j.laa.2012.01.029,1
 10.7153/oam-05-19,"Garcia, Stephan Ramon; Poore, Daniel E.; Wyse, Madeline K.",2011,Unitary equivalence to a complex symmetric matrix: a modulus criterion,Operators and Matrices,article-journal,10.7153/oam-05-19,https://doi.org/10.7153/oam-05-19,1
 10.1007/978-3-662-34447-7,"Jenkins, James A.",1958,Univalent Functions and Conformal Mapping,Springer,book,10.1007/978-3-662-34447-7,https://doi.org/10.1007/978-3-662-34447-7,1
-univalentfunctionsandteichmllerspaces1987,"Lehto, Olli",1987,Univalent Functions and Teichmüller Spaces,Springer,book,,https://doi.org/10.1007/978-1-4613-8652-0,1
 10.1007/s12220-009-9092-9,"González, Cristóbal; Peláez, José Ángel",2009,Univalent Functions in Hardy Spaces in Terms of the Growth of Arc-Length,Journal of Geometric Analysis,article-journal,10.1007/s12220-009-9092-9,https://doi.org/10.1007/s12220-009-9092-9,1
 10.1006/jmaa.1993.1302,"Gao, B.; Xu, Y.",1993,Univariant Approximation by Superpositions of a Sigmoidal Function,Journal of Mathematical Analysis and Applications,article-journal,10.1006/jmaa.1993.1302,https://doi.org/10.1006/jmaa.1993.1302,1
 10.1007/s00365-021-09546-1,"Yarotsky, Dmitry",2022,Universal Approximations of Invariant Maps by Neural Networks,Constructive Approximation,article-journal,10.1007/s00365-021-09546-1,https://doi.org/10.1007/s00365-021-09546-1,1
@@ -12380,7 +12364,6 @@ univalentfunctionsandteichmllerspaces1987,"Lehto, Olli",1987,Univalent Functions
 10.1016/j.jde.2005.07.019,"Wirth, Jens",2005,Wave equations with time-dependent dissipation I. Non-effective dissipation,Journal of Differential Equations,article-journal,10.1016/j.jde.2005.07.019,https://doi.org/10.1016/j.jde.2005.07.019,1
 10.1016/j.jde.2006.06.004,"Wirth, Jens",2006,Wave equations with time-dependent dissipation II. Effective dissipation,Journal of Differential Equations,article-journal,10.1016/j.jde.2006.06.004,https://doi.org/10.1016/j.jde.2006.06.004,1
 10.1142/s0218202500000252,"Grivet-Talocia, Stefano; Tabacco, Anita",2000,Wavelets on the Interval with Optimal Localization,Mathematical Models and Methods in Applied Sciences,article-journal,10.1142/s0218202500000252,https://doi.org/10.1142/s0218202500000252,1
-weakcompactnessandvectormeasures1955,"Bartle, Robert G.; Dunford, Nelson; Schwartz, Jacob T.",1955,Weak Compactness and Vector Measures,Canadian Journal of Mathematics,article-journal,,https://doi.org/10.4153/cjm-1955-032-1,1
 10.1137/0523001,"Kinderlehrer, David; Pedregal, Pablo",1992,Weak Convergence of Integrands and the Young Measure Representation,SIAM Journal on Mathematical Analysis,article-journal,10.1137/0523001,https://doi.org/10.1137/0523001,1
 10.1006/jfan.2001.3776,"Röckner, Michael; Wang, Feng-Yu",2001,Weak Poincaré Inequalities and L2-Convergence Rates of Markov Semigroups,Journal of Functional Analysis,article-journal,10.1006/jfan.2001.3776,https://doi.org/10.1006/jfan.2001.3776,1
 10.1137/0331063,"Burke, James V.; Ferris, Michael C.",1993,Weak Sharp Minima in Mathematical Programming,SIAM Journal on Control and Optimization,article-journal,10.1137/0331063,https://doi.org/10.1137/0331063,1

@@ -1,6 +1,6 @@
 # Convex — PseudoContinuity – Uniform
 
-Area `PaperLib.Analysis.Convex` of DeepMind's PaperLib: 246 modules, 9,974 public theorems, 932 definitions. This file is part 4 of 5 (72 modules).
+Area `PaperLib.Analysis.Convex` of DeepMind's PaperLib: 246 modules, 9,918 public theorems, 932 definitions. This file is part 4 of 5 (72 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -48,7 +48,7 @@ Area `PaperLib.Analysis.Convex` of DeepMind's PaperLib: 246 modules, 9,974 publi
 | `SimplexNorm` | 76 | Simplex-Generated Absolute Norms |
 | `SmoothExtension` | 5 | Smooth Convex Extensions, Breakpoint Gluing, and Exhaustions on `ℝ` |
 | `SmoothGauge` | 36 | Smooth Minkowski Gauges, Supporting Hyperplanes, and Reflexive Projections |
-| `SmoothMin` | 57 | Huber-Shifted Smooth Minimum, Exact Rational Evaluation, and Smooth Descent Bounds |
+| `SmoothMin` | 21 | Huber-Shifted Smooth Minimum, Exact Rational Evaluation, and Smooth Descent Bounds |
 | `SoftmaxLipschitz` | 6 | $\ell_2$-Lipschitz Continuity and Jacobian Norm Bound for Softmax |
 | `SortContraction` | 10 | Euclidean Contraction of Decreasing and Increasing Rearrangements |
 | `SparsePolytope` | 31 | Sparse Representation of $\ell_1$/$\ell_\infty$ Polytopes and Power-Sum Tail Majorization |
@@ -981,7 +981,7 @@ This module develops four reusable pillars of smooth convex geometry and reflexi
 
 ### Huber-Shifted Smooth Minimum, Exact Rational Evaluation, and Smooth Descent Bounds
 
-`PaperLib.Analysis.Convex.SmoothMin` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Convex/SmoothMin.lean) · 57 public theorems · 10 definitions · 759 lines
+`PaperLib.Analysis.Convex.SmoothMin` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Convex/SmoothMin.lean) · 21 public theorems · 10 definitions · 759 lines
 
 Flags: 2 formalization caveats
 

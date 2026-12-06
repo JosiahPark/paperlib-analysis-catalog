@@ -1,6 +1,6 @@
 # Operator Algebra Classification — AFAlgebra – NuclearDimension
 
-Area `PaperLib.Analysis.OperatorAlgebraClassification` of DeepMind's PaperLib: 237 modules, 5,679 public theorems, 1,773 definitions. This file is part 1 of 2 (127 modules).
+Area `PaperLib.Analysis.OperatorAlgebraClassification` of DeepMind's PaperLib: 237 modules, 5,675 public theorems, 1,773 definitions. This file is part 1 of 2 (127 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -86,7 +86,7 @@ Area `PaperLib.Analysis.OperatorAlgebraClassification` of DeepMind's PaperLib: 2
 | `FiberTowerMul` | 4 | Multiplicative Relations and Tower Compatibility for Glued Matrix Units |
 | `FiniteHypertrace` | 3 | Hypertrace on General Injective Finite Tracial von Neumann Algebras |
 | `FinitePaving` | 2 | Multi-Element Central-Corner Paving in Diffuse Finite Tracial Algebras |
-| `FolnerProjection` | 5 | Følner Orthonormal Families from a Hypertrace |
+| `FolnerProjection` | 1 | Følner Orthonormal Families from a Hypertrace |
 | `FourierPaving` | 7 | Fourier Matrix-Unit Paving in Type $\mathrm{II}_1$ Factors |
 | `FreeGroupWep` | 37 | Universal Full Free Group $C^*$-Algebra, QWEP Reduction, Finite-Dimensional Arveson Extension, |
 | `GlimmSupernatural` | 78 | Glimm's Supernatural UHF Dimension Invariant and Bratteli Diagrams |
@@ -1407,7 +1407,7 @@ This module proves Popa's multi-element equal-trace paving theorem in any diffus
 
 ### Følner Orthonormal Families from a Hypertrace
 
-`PaperLib.Analysis.OperatorAlgebraClassification.FolnerProjection` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/OperatorAlgebraClassification/FolnerProjection.lean) · 5 public theorems · 0 definitions · 997 lines
+`PaperLib.Analysis.OperatorAlgebraClassification.FolnerProjection` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/OperatorAlgebraClassification/FolnerProjection.lean) · 1 public theorems · 0 definitions · 997 lines
 
 This file implements Connes's Day trick and Connes–Namioka spectral slicing argument (Connes 1976, Theorem 5.1; Popa 1986) in pure Hilbert-space form: given finitely many unitaries $U_1, \dots, U_m \in \mathcal{B}(K)$, a positive operator $H_0 \in \mathcal{B}(K)$, and a state $\Phi : \mathcal{B}(K) \to_{\mathrm{p}} \mathbb{C}$ satisfying $\Phi(U_j S) = \Phi(S U_j)$, for every $\delta, \eta > 0$ there exists a nonempty finite orthonormal family $(\xi_1, \dots, \xi_k)$ in $K$ that is $\eta$-almost invariant under each $U_j$ in Hilbert–Schmidt norm and satisfies $\frac{1}{k} \sum_{s=1}^k \mathrm{Re}\,\langle \xi_s, H_0 \xi_s \rangle \le \mathrm{Re}\,\Phi(H_0) + \delta$.
 

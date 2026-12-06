@@ -1,6 +1,6 @@
 # Polynomial — Arestov – RootsUnityLagrange
 
-Area `PaperLib.Analysis.Polynomial` of DeepMind's PaperLib: 112 modules, 3,245 public theorems, 419 definitions. This file is part 1 of 2 (87 modules).
+Area `PaperLib.Analysis.Polynomial` of DeepMind's PaperLib: 112 modules, 3,238 public theorems, 419 definitions. This file is part 1 of 2 (87 modules).
 
 [← All areas](../../RESULTS.md) · snapshot of [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) at [`91adefe`](https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886) · AI-generated formalizations — statements may diverge from the cited literature.
 
@@ -92,7 +92,7 @@ Area `PaperLib.Analysis.Polynomial` of DeepMind's PaperLib: 112 modules, 3,245 p
 | `RestrictedZeros/WeightedTuran` | 9 | Babenko–Pichugov and Tyrygin Sharp Weighted Turán Inequalities |
 | `RootEvolution` | 25 | Root Evolution, Bivariate Diagonal Divisibility, and Double-Root Cubic Identities |
 | `RootLocation` | 61 | Polynomial Root Location: Eneström–Kakeya, Fujiwara–Kojima, Pellet, and Perron |
-| `RootsUnityLagrange` | 26 | Shifted Roots of Unity, Lagrange Basis Identities, and Newman's Unit-Circle Dual Norm |
+| `RootsUnityLagrange` | 19 | Shifted Roots of Unity, Lagrange Basis Identities, and Newman's Unit-Circle Dual Norm |
 
 ### Applications of Arestov's Integral Inequality
 
@@ -2054,7 +2054,7 @@ Explicit coefficient-driven root enclosures, Rouché disk/annulus root counts, a
 
 ### Shifted Roots of Unity, Lagrange Basis Identities, and Newman's Unit-Circle Dual Norm
 
-`PaperLib.Analysis.Polynomial.RootsUnityLagrange` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Polynomial/RootsUnityLagrange.lean) · 26 public theorems · 1 definitions · 866 lines
+`PaperLib.Analysis.Polynomial.RootsUnityLagrange` · [source](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Analysis/Polynomial/RootsUnityLagrange.lean) · 19 public theorems · 1 definitions · 866 lines
 
 Flags: 1 formalization caveat
 
