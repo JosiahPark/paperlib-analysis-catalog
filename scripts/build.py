@@ -630,6 +630,11 @@ def md_cell(s):
     return "".join(parts)
 
 
+def plain_title(t):
+    """Title for the README table: simple TeX as Unicode, because GitHub leaves TeX in link text untouched."""
+    return headline.detex(t) or t
+
+
 def write_named(mods):
     """Every public theorem whose docstring gives it a bold name, with a link to its source line."""
     n = 0
@@ -662,7 +667,7 @@ def write_front_table(mods, areas, sel):
         picks = sel.pick(a["name"], a["n"])
         cells = []
         for c in picks:
-            cells.append(f"[{md_cell(c['title'])}]({SRC_URL}{c['path']}.lean#L{c['line']})")
+            cells.append(f"[{md_cell(plain_title(c['title']))}]({SRC_URL}{c['path']}.lean#L{c['line']})")
         n_picks += len(picks)
         if not cells:
             megas = [(m, g) for m in ms for g in m["mega"]]
@@ -670,11 +675,11 @@ def write_front_table(mods, areas, sel):
                 for m, g in megas[:2]:
                     line = next((x[3] for x in m["named"] if x[0] == "megatheorem" and x[1] == g["name"]), None)
                     url = f"{SRC_URL}{m['path']}.lean" + (f"#L{line}" if line else "")
-                    cells.append(f"[{md_cell(headline.tidy(g['title']) or g['name'])}]({url}) ‡")
+                    cells.append(f"[{md_cell(plain_title(headline.tidy(g['title'])) or g['name'])}]({url}) ‡")
                 n_mega_rows += 1
             else:
                 m = max(ms, key=lambda m: (m["thm_pub"], -m["i"]))
-                cells.append(f"[{md_cell(headline.tidy(m['title']))}]({SRC_URL}{m['path']}.lean) *(module)*")
+                cells.append(f"[{md_cell(plain_title(headline.tidy(m['title'])))}]({SRC_URL}{m['path']}.lean) *(module)*")
                 n_title_rows += 1
         rows.append(f"| [**{a['human']}**]({target}) | {a['n']:,} | {a['thm_pub']:,} | " + "<br>".join(cells) + " |")
     L = []

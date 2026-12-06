@@ -84,6 +84,60 @@ SOFT = set(
     "Nevanlinna Schwarz Pick Koebe Bieberbach Loewner Löwner Teichmüller Beltrami Cayley Möbius Mobius".split())
 
 
+GREEK = dict(alpha="α", beta="β", gamma="γ", delta="δ", epsilon="ε", varepsilon="ε", zeta="ζ", eta="η", theta="θ",
+             vartheta="ϑ", iota="ι", kappa="κ", mu="μ", nu="ν", xi="ξ", pi="π", rho="ρ", sigma="σ", tau="τ",
+             upsilon="υ", phi="φ", varphi="φ", chi="χ", psi="ψ", omega="ω", Gamma="Γ", Delta="Δ", Theta="Θ", Xi="Ξ",
+             Pi="Π", Sigma="Σ", Phi="Φ", Psi="Ψ", Omega="Ω")
+GREEK["lambda"] = "λ"
+GREEK["Lambda"] = "Λ"
+SYMBOL = {"ell": "ℓ", "infty": "∞", "le": "≤", "leq": "≤", "ge": "≥", "geq": "≥", "times": "×", "cdot": "·",
+          "to": "→", "in": "∈", "subset": "⊂", "subseteq": "⊆", "cap": "∩", "cup": "∪", "partial": "∂",
+          "nabla": "∇", "pm": "±", "neq": "≠", "ne": "≠", "sim": "∼", "approx": "≈", "otimes": "⊗", "oplus": "⊕",
+          "wp": "℘", "hbar": "ℏ", "ldots": "…", "dots": "…", "cdots": "⋯", "circ": "∘", "ast": "*", "star": "⋆",
+          "log": "log", "exp": "exp", "sin": "sin", "cos": "cos", "ln": "ln", "det": "det", "dim": "dim",
+          "max": "max", "min": "min", "sup": "sup", "inf": "inf", "lim": "lim", "quad": " ", "colon": ":"}
+BLACKBOARD = dict(R="ℝ", C="ℂ", N="ℕ", Z="ℤ", Q="ℚ", T="𝕋", K="𝕂", H="ℍ", S="𝕊", D="𝔻", F="𝔽", P="ℙ", E="𝔼")
+SUP = dict(zip("0123456789+-=()nipkd", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱᵖᵏᵈ"))
+SUP["*"] = "*"          # C^* reads best as C*
+SUB = dict(zip("0123456789+-=()aeoxhklmnpstijruv", "₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎ₐₑₒₓₕₖₗₘₙₚₛₜᵢⱼᵣᵤᵥ"))
+WRAPPERS = r"\\(?:mathrm|mathcal|mathbf|mathfrak|mathscr|mathsf|operatorname|text|textrm|overline|widehat|widetilde|hat|tilde|bar|boldsymbol)\{([^{}]*)\}"
+
+
+def _script(table, mark):
+    def sub(m):
+        body = m.group(1) if m.group(1) is not None else m.group(2)
+        body = body.replace(" ", "")
+        if body and all(ch in table for ch in body):
+            return "".join(table[ch] for ch in body)
+        return mark + (body if len(body) == 1 else "(" + body + ")")
+    return sub
+
+
+def _detex_span(m):
+    t = m.group(1)
+    t = re.sub(r"\\mathbb\{([A-Za-z])\}", lambda x: BLACKBOARD.get(x.group(1), x.group(1)), t)
+    for _ in range(3):
+        t = re.sub(WRAPPERS, r"\1", t)
+    t = re.sub(r"\\[tdc]?frac\{([^{}]*)\}\{([^{}]*)\}", r"\1/\2", t)
+    t = re.sub(r"\\([A-Za-z]+)", lambda x: GREEK.get(x.group(1)) or SYMBOL.get(x.group(1)) or x.group(0), t)
+    t = re.sub(r"\\[,;:! ]", " ", t)
+    t = re.sub(r"\^(?:\{([^{}]*)\}|(\S))", _script(SUP, "^"), t)
+    t = re.sub(r"_(?:\{([^{}]*)\}|(\S))", _script(SUB, "_"), t)
+    t = t.replace("{", "").replace("}", "")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def detex(title):
+    """Plain-text form of a title with simple TeX ($\\ell_1$ becomes ℓ₁); None if something does not convert.
+
+    GitHub does not typeset TeX inside link text, so the README table shows this form instead.
+    """
+    if "$" not in title:
+        return title
+    out = re.sub(r"\$([^$]*)\$", _detex_span, title)
+    return None if ("\\" in strip_spans(out) or "$" in out) else out
+
+
 def strip_spans(t):
     return re.sub(r"`[^`]*`|\$[^$]*\$", " ", t)
 
@@ -158,7 +212,11 @@ class Selector:
     def base_score(self, title, kw, rel, mod_title):
         if "|" in title or "<" in title or title.count("[") != title.count("]"):
             return None, None          # would break a Markdown table cell
-        if title.count("`") % 2 or title.count("$") % 2 or DANGLING.search(tidy(title)):
+        if "$" in title:
+            if title.count("$") % 2 or detex(title) is None:
+                return None, None      # TeX that has no plain-text form would show raw in the README table
+            title = detex(title)
+        if title.count("`") % 2 or DANGLING.search(tidy(title)):
             return None, None          # the bold title was cut off mid-phrase
         s = 0.0
         ep = self.eponym(title)
@@ -180,7 +238,6 @@ class Selector:
         if "\\" in strip_spans(title):
             s -= 2
         s -= min(3, title.count("`") // 2) * 1.0
-        s -= min(2, title.count("$") // 2) * 1.5
         if re.search(r"\((?!\d{4}\))", title):
             s -= 1.5                   # parenthetical qualifier, e.g. "(operator form)"
         n = len(title)
