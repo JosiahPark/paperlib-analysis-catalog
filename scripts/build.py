@@ -5,14 +5,20 @@ Usage: python3 -I build.py <raw_jsonl> <out_dir> <commit_sha> <commit_date>
 Writes:
   <out>/site/data/idx-NN.json, det-NN.json, works.json, meta.json   (searchable page data)
   <out>/repo/RESULTS.md, results/**, MEGATHEOREMS.md, data/**        (lists + exports)
+  <out>/repo/README.table.md                                         (results table for the README)
 """
+import contextlib
 import csv
 import gzip
+import io
 import json
 import os
 import re
 import sys
 from collections import Counter, defaultdict
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import headline  # noqa: E402  (scripts/headline.py)
 
 RAW, OUT, SHA, SHA_DATE = sys.argv[1:5]
 UPSTREAM = "https://github.com/google-deepmind/formal-papers"
@@ -23,6 +29,15 @@ IDX_CHUNK = 1_400_000
 DET_CHUNK = 1_500_000
 MD_LIMIT = 280_000
 SUMMARY_CAP = 700
+
+
+@contextlib.contextmanager
+def gz_text(path):
+    """Text handle onto a gzip file with no timestamp in its header, so reruns give identical bytes."""
+    with open(path, "wb") as raw, \
+            gzip.GzipFile(filename="", fileobj=raw, mode="wb", compresslevel=9, mtime=0) as gz, \
+            io.TextIOWrapper(gz, encoding="utf-8", newline="") as fh:
+        yield fh
 
 
 def human(name):
@@ -177,6 +192,7 @@ def main():
             "records": records, "imports": r["imports"],
             "plib": [x[len("PaperLib."):] for x in r["paperlib_imports"]],
             "annotated_decls": ann["annotated_decls"],
+            "named": r.get("named", []),
         })
 
     # ---------- areas ----------
@@ -212,6 +228,8 @@ def main():
 
     write_site(mods, areas, wrows, totals)
     write_repo(mods, areas, works, wkeys, wcount, totals, short_cite)
+    write_named(mods)
+    write_front_table(mods, areas, headline.Selector(recs))
     print(json.dumps(totals, indent=1))
 
 
@@ -572,7 +590,7 @@ def write_repo(mods, areas, works, wkeys, wcount, totals, short_cite):
             x = works[k]
             w.writerow([k, "; ".join((a[0] + (", " + a[1] if a[1] else "")) for a in x["authors"]), x["year"] or "",
                         x["title"], x["venue"], x["type"], x["doi"], work_link(x), wcount[k]])
-    with gzip.open(os.path.join(data_dir, "modules.jsonl.gz"), "wt", encoding="utf-8", compresslevel=9) as fh:
+    with gz_text(os.path.join(data_dir, "modules.jsonl.gz")) as fh:
         for m in mods:
             fh.write(json.dumps({
                 "module": m["module"], "area": m["area"], "title": m["title"], "has_module_doc": m["has_doc"],
@@ -587,7 +605,7 @@ def write_repo(mods, areas, works, wkeys, wcount, totals, short_cite):
                 "paperlib_imports": ["PaperLib." + x for x in m["plib"]],
                 "import_counts": m["imports"], "source_url": SRC_URL + m["path"] + ".lean",
             }, ensure_ascii=False) + "\n")
-    with gzip.open(os.path.join(data_dir, "results.jsonl.gz"), "wt", encoding="utf-8", compresslevel=9) as fh:
+    with gz_text(os.path.join(data_dir, "results.jsonl.gz")) as fh:
         for m in mods:
             for x in m["records"]:
                 fh.write(json.dumps({
@@ -601,6 +619,94 @@ def write_repo(mods, areas, works, wkeys, wcount, totals, short_cite):
     md = {k: v for k, v in sizes.items() if k.startswith("results/")}
     print("repo: result files", len(md), "MB", round(sum(md.values()) / 1e6, 1), "largest KB",
           round(max(md.values()) / 1e3), "| data:", {k: round(v / 1e6, 2) for k, v in sizes.items() if k.startswith("data/")})
+
+
+# =====================================================================================
+def md_cell(s):
+    """Escape Markdown outside code and math spans so a title is safe as link text in a table cell."""
+    parts = SPAN.split(s)
+    for k in range(0, len(parts), 2):
+        parts[k] = re.sub(r"([\\*_\[\]~])", r"\\\1", parts[k]).replace("<", "&lt;")
+    return "".join(parts)
+
+
+def write_named(mods):
+    """Every public theorem whose docstring gives it a bold name, with a link to its source line."""
+    n = 0
+    with gz_text(os.path.join(REPO, "data", "named_results.csv.gz")) as fh:
+        w = csv.writer(fh)
+        w.writerow(["module", "declaration", "kind", "title", "line", "stated_not_proved", "depends_on_megatheorem",
+                    "source_url"])
+        for m in mods:
+            megacor = set(m["megacor"])
+            for kw, name, title, line, priv, mc, _rest in m["named"]:
+                if priv or kw not in ("theorem", "lemma", "megatheorem"):
+                    continue
+                w.writerow([m["module"], name, kw, headline.tidy(title), line, int(kw == "megatheorem"),
+                            int(bool(mc) or name in megacor), f"{SRC_URL}{m['path']}.lean#L{line}"])
+                n += 1
+    print("named results exported", n)
+    return n
+
+
+def write_front_table(mods, areas, sel):
+    by_area = defaultdict(list)
+    for m in mods:
+        by_area[m["area"]].append(m)
+    n_named = sum(1 for m in mods for x in m["named"] if not x[4] and x[0] in ("theorem", "lemma"))
+    rows, n_picks, n_mega_rows, n_title_rows = [], 0, 0, 0
+    for a in sorted(areas, key=lambda a: a["human"].lower()):
+        ms = by_area[a["name"]]
+        target = f"results/{a['name']}.md" if os.path.isfile(os.path.join(REPO, "results", a["name"] + ".md")) \
+            else f"results/{a['name']}"
+        picks = sel.pick(a["name"], a["n"])
+        cells = []
+        for c in picks:
+            cells.append(f"[{md_cell(c['title'])}]({SRC_URL}{c['path']}.lean#L{c['line']})")
+        n_picks += len(picks)
+        if not cells:
+            megas = [(m, g) for m in ms for g in m["mega"]]
+            if megas:
+                for m, g in megas[:2]:
+                    line = next((x[3] for x in m["named"] if x[0] == "megatheorem" and x[1] == g["name"]), None)
+                    url = f"{SRC_URL}{m['path']}.lean" + (f"#L{line}" if line else "")
+                    cells.append(f"[{md_cell(headline.tidy(g['title']) or g['name'])}]({url}) ‡")
+                n_mega_rows += 1
+            else:
+                m = max(ms, key=lambda m: (m["thm_pub"], -m["i"]))
+                cells.append(f"[{md_cell(headline.tidy(m['title']))}]({SRC_URL}{m['path']}.lean) *(module)*")
+                n_title_rows += 1
+        rows.append(f"| [**{a['human']}**]({target}) | {a['n']:,} | {a['thm_pub']:,} | " + "<br>".join(cells) + " |")
+    L = []
+    L.append(f"One row per area of `PaperLib.Analysis`, {len(areas)} in all. The area name links to its full list of "
+             f"modules and results.")
+    L.append("")
+    L.append(f"**Named results** shows up to five theorems per area, {n_picks:,} in total, each linked to its Lean "
+             f"statement at the indexed commit. They are drawn from the {n_named:,} public theorems that PaperLib's own "
+             f"docstrings give a name to. All of those, with source links, are in "
+             f"[`data/named_results.csv.gz`](data/named_results.csv.gz).")
+    L.append("")
+    L.append("How to read the selection:")
+    L.append("")
+    L.append("- **It is automatic.** A script ranks the docstring titles, preferring eponymous theorems to auxiliary "
+             "statements such as sharpness witnesses and special cases, and spreads the picks across an area's modules "
+             "([`scripts/headline.py`](scripts/headline.py)). It is a sample of what an area contains, not a ranking "
+             "by importance.")
+    L.append("- **The names are PaperLib's.** Whether a Lean statement matches the classical theorem of that name "
+             "has not been checked. Follow the link and read the statement.")
+    L.append("- **Listed theorems are proved in Lean** and are not tagged as depending on a megatheorem, with one "
+             f"exception: {n_mega_rows} area{'s' if n_mega_rows != 1 else ''} with no qualifying named theorem "
+             f"show{'' if n_mega_rows != 1 else 's'} a megatheorem instead, marked ‡, which is stated without proof. "
+             f"{n_title_rows} area{'s' if n_title_rows != 1 else ''} with neither show{'' if n_title_rows != 1 else 's'} "
+             "the title of a module instead, marked *(module)*.")
+    L.append("")
+    L.append("| Area | Modules | Public theorems | Named results |")
+    L.append("|---|---:|---:|---|")
+    L.extend(rows)
+    with open(os.path.join(REPO, "README.table.md"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(L) + "\n")
+    print("front table: rows", len(rows), "| picks", n_picks, "| megatheorem rows", n_mega_rows, "| title rows",
+          n_title_rows, "| KB", round(os.path.getsize(os.path.join(REPO, "README.table.md")) / 1e3, 1))
 
 
 if __name__ == "__main__":

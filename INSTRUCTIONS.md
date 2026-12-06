@@ -17,7 +17,9 @@ repository root.
 
 ## 1. Find a result
 
-There are three ways in. Pick by what you already know.
+For a first look, the table of results at the top of the [README](README.md#table-of-results) shows a
+few named theorems for every area, each linked to its Lean statement. Beyond that there are three
+ways in. Pick by what you already know.
 
 **You know the area.** Open [`RESULTS.md`](RESULTS.md), find the area in the table, and follow its
 link. Small areas are one file (`results/Gabor.md`); large ones are split into numbered files
@@ -164,6 +166,7 @@ what they print.
 | `results.jsonl.gz` | a literature-linked group of declarations | `module`, `kind`, `relation`, `note`, `declarations`, `works` |
 | `works.csv` | a cited book or paper | `id`, `authors`, `year`, `title`, `doi`, `modules_citing` |
 | `megatheorems.csv` | a megatheorem | `declaration`, `title`, `module`, `sources` |
+| `named_results.csv.gz` | a public theorem with a name in its docstring | `module`, `declaration`, `title`, `line`, `stated_not_proved`, `depends_on_megatheorem`, `source_url` |
 
 A work's `id` is its DOI where it has one, and is the key that links `works.csv` to the `works`
 fields of the two JSON files.
@@ -213,6 +216,21 @@ rows = list(csv.DictReader(open("data/modules.csv", encoding="utf-8")))
 risky = [r["module"] for r in rows if int(r["megatheorems"]) or int(r["megatheorem_corollaries"])]
 print(len(risky))                     # 109
 ```
+
+**Named theorems by title**, each with a link to the line where it is stated
+
+```python
+import csv, gzip
+with gzip.open("data/named_results.csv.gz", "rt", encoding="utf-8", newline="") as fh:
+    rows = list(csv.DictReader(fh))
+hits = [r for r in rows if "Balian" in r["title"]]
+print(len(rows), len(hits))           # 63013 5
+print(hits[0]["declaration"], hits[0]["title"])
+# not_memWienerAmalgamCont_of_isGaborFrame Wiener amalgam Balian–Low theorem
+```
+
+`stated_not_proved` is 1 for the 103 megatheorems in this file and `depends_on_megatheorem` is 1 for
+the 182 named theorems tagged as resting on one.
 
 A script or an automated agent that needs to answer "does PaperLib already have this?" can follow
 the same route: search `modules.csv` titles first, then `modules.jsonl.gz` for declaration names
@@ -264,13 +282,15 @@ git status        # review what changed
 ```
 
 The clone is large (about 168,000 files). `scripts/update.sh` replaces `results/`, `data/`,
-`docs/data/`, `docs/index.html`, `RESULTS.md` and `MEGATHEOREMS.md`. Running it against the commit
-this repository already describes reproduces the committed files exactly, which is a quick way to
+`docs/data/`, `docs/index.html`, `RESULTS.md`, `MEGATHEOREMS.md` and the table of results inside
+`README.md` (the text between its two `results-table` markers). Running it against the commit this
+repository already describes reproduces the committed files byte for byte, which is a quick way to
 confirm the scripts work on your machine.
 
 Afterwards, update by hand the things the script does not touch:
 
-- the commit hash, date and counts in `README.md`, `NOTICE` and this file;
+- the commit hash, date and counts in `README.md` outside its table of results, in `NOTICE` and in
+  this file;
 - the example numbers in section 5, by re-running the snippets;
 - the "about 41 MB" figure in `scripts/index.template.html` and section 6, if the data has grown.
 
@@ -279,10 +299,16 @@ To index a different part of PaperLib, change the two `Analysis` paths at the to
 `scripts/build.py`. The page template and the list headings also name "Analysis" and would need the
 same edit.
 
+The README table shows a few named theorems per area, chosen by `scripts/headline.py`. It ranks
+docstring titles: eponymous names and the word "theorem" score up, and words that mark an auxiliary
+statement (sharpness, witness, special case, corollary) score down. To change what the table shows,
+edit the word lists and weights there and rerun `scripts/update.sh`.
+
 What the scripts do, in order:
 
 | Script | Reads | Writes |
 |---|---|---|
 | `scripts/extract.py` | every `.lean` file and its annotation sidecar | one JSON record per module |
-| `scripts/build.py` | those records | the Markdown lists, the data exports, the page data |
+| `scripts/build.py` | those records | the Markdown lists, the data exports, the page data, the README table |
+| `scripts/headline.py` | the named theorems of each area | the few shown per area in the README table |
 | `scripts/assemble.py` | `scripts/index.template.html` and the page metadata | `docs/index.html` |

@@ -20,6 +20,38 @@ DECL = re.compile(
     r"(?P<kw>megatheorem|theorem|lemma|def|abbrev|structure|class|inductive|instance|axiom|opaque)\b[ \t]*(?P<name>[^\s:({\[]*)",
     re.M,
 )
+HDR = re.compile(r"\s*(?P<attrs>(?:@\[[^\]]*\]\s*)*)(?P<mods>(?:" + MODS + r"\s+)*)"
+                 r"(?P<kw>megatheorem|theorem|lemma|def|abbrev|structure|class|inductive|instance)\b[ \t]*(?P<name>[^\s:({\[]*)")
+BOLD = re.compile(r"\s*\*\*(.+?)\*\*", re.S)
+
+
+def named_decls(text):
+    """Declarations whose docstring opens with a bold title: [kw, name, title, line, private, megacor, rest]."""
+    out = []
+    pos = 0
+    line = 1
+    last = 0
+    while True:
+        i = text.find("/--", pos)
+        if i < 0:
+            break
+        j = text.find("-/", i + 3)
+        if j < 0:
+            break
+        m = HDR.match(text, j + 2)
+        if m:
+            b = BOLD.match(text, i + 3, j)
+            if b and len(b.group(1)) <= 220:
+                k = m.start("kw")
+                line += text.count("\n", last, k)
+                last = k
+                out.append([m.group("kw"), m.group("name").rstrip("."), clean(b.group(1)), line,
+                            "private" in m.group("mods"), "megatheorem_corollary" in m.group("attrs"),
+                            clean(text[b.end():j])[:300]])
+        pos = j + 2
+    return out
+
+
 HEAD = re.compile(r"^[ \t]*(#{1,4})[ \t]+(.*?)[ \t]*$", re.M)
 BTICK = re.compile(r"`([^`\n]+)`")
 
@@ -323,6 +355,7 @@ def process(rel):
         "imports": imp,
         "paperlib_imports": plib,
         "sorry": len(re.findall(r"\bsorry\b", code)),
+        "named": named_decls(text),
         "ann": ann,
     }
 
